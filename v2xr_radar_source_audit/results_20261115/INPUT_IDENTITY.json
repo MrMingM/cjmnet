@@ -1,0 +1,72 @@
+{
+  "weight": {
+    "path": "/data/cjm/datasets/logs/v2xr-radar-ra-rb-v1/F0/epochs/20/weights.pth",
+    "sha256": "a5e12d10cde649c5a198b814277134ae06f8069a5b8e4d32505438c19b1fe8b1",
+    "epoch": 20
+  },
+  "historical_ap70": {
+    "clean": 0.72522219989455,
+    "fog": 0.5307659208875415,
+    "snow": 0.5235366039277347
+  },
+  "f0_config": "4b8a3626d6fa94fd4ef841ba67dddb01f6030f2c964d0ed2d142c60eca8d59b9",
+  "f0_final": "167569795733df2f3eecaac50ff0fc9301ea958e2e0081c72a54bd876ba27562",
+  "frozen_gt": "b770335ba1bb44b850ff12cea3b369256567d2f1c0aced1e8ec1240edf3dc58c",
+  "frozen_predictions": "22cd4965a304d76f3d9980105e30a807693a3ccddbdb259ab44010d4d18d41cd",
+  "d2_contract": "d3800b8d6fe0a32405ce60ebc42c1486fec4bd1d9cb61d0f86940f963c733d40",
+  "d2_files": {
+    "BASELINE_REPLAY.json": "693d5e3fe80c72518c6b3d5651ec4982d387134ca89b324215f9559a853ea88d",
+    "TARGET_LEVEL_RESULTS.json": "ed895ce088546ab7201409dd1983026e94b007bd86debe46c354c26314c160e9",
+    "RADAR_PAIRS.json": "c00da86822b2c560c0ee90794ef44c8e8650893a9e17ab28fbe3d4cf281f3667",
+    "D2_clean.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089",
+    "OBS_validate_clean.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089",
+    "D2_fog.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089",
+    "OBS_validate_fog.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089",
+    "D2_snow.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089",
+    "OBS_validate_snow.json": "ac5de7168ebc95cb0126922b9abe63c944a3c61fed938c12004de2985f1c6089"
+  },
+  "runtime_files": {
+    "/home/cjm/OpenCOOD-main/cjmnet/v2xr_protocol_audit/evaluate.py": "3cd4080aa39aad54235046938e20352c1295764304a9847e7180b8911f6cf92e",
+    "/data/cjm/datasets/v2xr-official-runtime-v1/opencood/data_utils/datasets/opv2v/intermediate_fusion_dataset.py": "34f4b69517616d29fe53dacc879e68bd9063e8b35bf949d6fc6ab73696c2118f",
+    "/data/cjm/datasets/v2xr-official-runtime-v1/opencood/models/point_pillar_intermediate_lrf.py": "fb89eed34bd9ff0f9d1fe565312c4e7f85487957d546bd8397245a1263dc8ce4",
+    "/data/cjm/datasets/v2xr-official-runtime-v1/opencood/models/common_modules/att_bev_backbone.py": "c068f5504d6ab57a2da76087d3b2aad9c7c79e90c05e9af81def67b13cdcca6e",
+    "/data/cjm/datasets/v2xr-official-runtime-v1/opencood/models/common_modules/self_attn.py": "21f1887ff377e108cb2c382583fc1dac8dbb9e85d8d2c3713b1d23eeb3f497c8",
+    "/data/cjm/datasets/v2xr-official-runtime-v1/opencood/utils/eval_utils_opv2v.py": "9b81d2bb3b8e7fa00884fe5ebd5e2b6263f58c0eb58ca801ddba533bd74babce"
+  },
+  "detector_runtime": "/data/cjm/datasets/v2xr-official-runtime-v1",
+  "reference": "/data/cjm/datasets/logs/v2xr-radar-gspr-complement-audit-v1",
+  "f0": "/data/cjm/datasets/logs/v2xr-radar-ra-rb-v1/F0",
+  "code": {
+    "EXPERIMENT_DESIGN.md": "44d881c0f2f5693ca0b4500b1bc4f9944378415a0a83cebc02f269709254eeeb",
+    "interventions.py": "2cf9fa2798d6f42e5a4a28c2af86104e6ce9aceebeb58e5ce62ad57cb92e9964",
+    "report.py": "6ca5b6ac2920dc588d851e7b5dfc1fea970855b38e627663bdcb503b22de714a",
+    "run.py": "3176b7f95b5ef6da14f5052b0a864c5ffc95eff6decd771d3852bc413af62fe9",
+    "run_all.sh": "4667da4b046b3807c550509e827a31083cfbb34efc60cc14782314f8e7b14eca",
+    "test_interventions.py": "9febbca5b69cd7bfea22937cbfd089899ad7cde8c2ef691076b395eb8ab73b09"
+  },
+  "reused_source": {
+    "v2xr_radar_gspr_complement_audit/collect.py": "cc889527ad4b982ca58a265084a380a4f8abb96880f0a6f787ecad2f57168cc6",
+    "v2xr_radar_gspr_complement_audit/common.py": "c776a3642e01b8670e9aa4cfdce23e1a1c600872f9d7d133ad8aebccd08260aa",
+    "v2xr_radar_gspr_complement_audit/observations.py": "82206b9660f2a53823052548f6fed1688067a602e4b96dda58ca983a75e7c5f1",
+    "v2xr_radar_gspr_complement_audit/multicar_radar.py": "e0a37673282939f8be869358af05a725ae6ed9dd9ec62b5a2f327bb0d928a84d",
+    "v2xr_radar_gspr_complement_audit/usage.py": "54e39a8799d9cea4551531bc3c587b828c930c7c7b13f7143a3be89f64b4eec8",
+    "v2xr_radar_evidence/collect.py": "bc3253599c1a68bafc17beb3da56d16d5626e179926098e89ea47f3b090defd5",
+    "v2xr_radar_evidence/context.py": "6ad23187d02d4b4e30b3885fd902064a35d8620591bcbd9cc2aac068b917c70d",
+    "v2xr_lr1/lr1_model.py": "df2dc9a96b4fd4e5c52946de453ce183416d4f8a1338a8c9d56ddab50b87bbec",
+    "v2xr_lidar_radar_baseline/empty_input.py": "17f395b21f0eeaa19d68a1bbe6ba6a744d8657956540d3550a947232e2b875e2"
+  },
+  "frames_per_weather": 829,
+  "fixed_targets": 6235,
+  "scenes": 6,
+  "protocol": {
+    "F": "fixed Clean",
+    "O": "native weather, exclude None",
+    "O*": "native weather, None counts as no predictions",
+    "iou": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "score_threshold": 0.2
+  }
+}
