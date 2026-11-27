@@ -1,0 +1,9 @@
+# For reference only. The complete author YAML is read from the pinned runtime.
+commit: f3ebbad95561444a53a17358735b0f0dc4ba89f7
+config: opencood/hypes_yaml/V2X-R/L_4DR_Fusion_with_MDD/V2XR_AttFuse.yaml
+batch_size: 2
+epochs: 30
+eval_freq: 4
+save_freq: 1
+use_DeLidar: true
+denoise_loss_epoch_argument: 1

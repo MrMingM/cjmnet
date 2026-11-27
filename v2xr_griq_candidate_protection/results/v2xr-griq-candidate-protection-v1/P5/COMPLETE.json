@@ -1,0 +1,15 @@
+{
+  "shared": "749a33e2876cbbe823473596d48e696682e692aa6e2d44d82540a459ff5d57ca",
+  "files": {
+    "clean.json": "ffff571a916d3add9198fac9c6c5a47c8886a1843235ba4a37af5d494a1de576",
+    "clean_TARGET_TRANSITIONS.jsonl.gz": "ddedc413ed525aa95bc01bbdf431d838450eafd7a0c03b9dbaa5ef9f2111c2d7",
+    "fog.json": "9e9aef0d811edb93fb30d937799b9da7cc0e2ade090b51ff2b8cd7b29fe70732",
+    "TRAIN_COMPLETE.json": "1a123b9b789ee7cca57cdcd6aac08970ae0e4983f94e53533aee9707286e1419",
+    "metrics.json": "aa21a4e561cee2df2363bd7988903f25b538031732633b8ee41d5c0ae373f77c",
+    "best.pt": "c504337f5d2e93a047a6399126e453ef0d963dd5bd55d040f2c1e80e4e38cbfc",
+    "snow.json": "27cf4e6e7848ef3099e072d89ee3fe99317f9bf7126567ff6a83efedc41106b4",
+    "fog_TARGET_TRANSITIONS.jsonl.gz": "5252c9385be8cfd2776b967b69b3686a25b432757c46b05e1845d0e3ebf6e804",
+    "snow_TARGET_TRANSITIONS.jsonl.gz": "5a46eb6768470518b8b457bee07dc5f4831d670865371b5f5d3d4204206d8113",
+    "history.json": "5927fff29b824ac71fd3b4873a4a2aa7e1f793b98b8f620624794e25ab2a25b9"
+  }
+}

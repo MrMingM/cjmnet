@@ -1,0 +1,42 @@
+{
+  "source": {
+    "DATA_AUDIT.json": "208d887b969b1b4ac7ba6e3c130a15d7e3d07c01ab10c06e025abbb2f0046a2e",
+    "CONTRACT.json": "3b9a11ae92f89525bd29284a5abbc3eff0617a7cd8b8978efdf5a79e140fdf3f",
+    "E1/COMPLETE.json": "996520ed35fd68b69a7c0676f708905b0e241f4f92481e7ae077125f3326795a",
+    "e1-attribution-v1/RESULTS.json": "e81e52d67da4b2733d785bc6a0be2998c84f6c335b3089fce02f8fa7b83f29df",
+    "E1/metrics.json": "6ea2f3dbc90bed9f6e479eff6bf9af80b10e24ec0ee36cc28dac7e72719fe283",
+    "E1/checkpoints/E1-2/best.pt": "86b7a195047540dae3fdd3f5e5a05892d78af3e546d1fec6dd17ba92caa7ef36",
+    "E1/CALIBRATION.json": "b7a52aff323caf3f35b8ff9dd393e9f327dcd60c05414c978d16315689d81a4f",
+    "E1/evaluations/E1-2.json": "93b9c651b3fadaeacfbd55dbdde971ad193666f91bac59b7263660be9d875207"
+  },
+  "f0": "a5e12d10cde649c5a198b814277134ae06f8069a5b8e4d32505438c19b1fe8b1",
+  "cutoff": 0.6,
+  "seed": 20261017,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "boost_odds": 2.0,
+  "score_thresholds": [
+    0.18,
+    0.15,
+    0.12,
+    0.1,
+    0.07,
+    0.05,
+    0.035
+  ],
+  "common_budget_rule": "P3-protected on calibration scenes; prefer <=0.5 pp AP30/50 loss and <=0.10 extra FP/frame at each IoU, fall back to k=0",
+  "code": {
+    "data.py": "12ae0dd53068375c82d25c9969d58a0967f1eebe316c83feff22a8874e2001a8",
+    "learning.py": "c347a50f94f02db95e9c33ec32b7dfb8af74ed812a3db8d6bb0c28227c7d1a3b",
+    "post.py": "97914e817e4c1f3325c62f8cc86b20190982dc57b1189925b5a52cdcf1ac3bf2",
+    "compare.py": "7ff52176b0e83d52f10f5c9af01efe4b7303b533a9abace1d161af432637da54",
+    "run_all.sh": "32947ce325692d655b8984ae152b03b70c306196970da998ac620426cfe7184d",
+    "worker.py": "c09ae93cc2b764c33ce4b8290cdf27787c6cb898d84ce69aeba4d465812ff053",
+    "launch.py": "d21063bf488a100e347a56257ebd918c4285512e316a1b066193238945480e0d"
+  }
+}

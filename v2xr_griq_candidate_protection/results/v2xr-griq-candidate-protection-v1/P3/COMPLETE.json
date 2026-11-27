@@ -1,0 +1,12 @@
+{
+  "shared": "749a33e2876cbbe823473596d48e696682e692aa6e2d44d82540a459ff5d57ca",
+  "files": {
+    "clean.json": "c2a79434b1d672b05ec616d7f4eaf88f158c92c231f95e18955c1d2062c7b76f",
+    "clean_TARGET_TRANSITIONS.jsonl.gz": "4caa16cf7c72e07de347533b41ff47da4e8f17eb9a6d62f9ccd673df45c08299",
+    "fog.json": "6cdbb43bbf06fd304fa2adb2edaa6602bb94e18f8671ac44b70e1248553f0cef",
+    "metrics.json": "ac08ac6483c035769c5f92d874808b160adcc4a38f4d0ae7a0e3be60964bd6db",
+    "snow.json": "72b34df676fafe21dc7a8111e66d16aee2090a111a722c9b3de60c02523d68e2",
+    "fog_TARGET_TRANSITIONS.jsonl.gz": "94e4f8921e7ab5ae927db34d80e2760017f0dde217a848b22705a392ef55d7b7",
+    "snow_TARGET_TRANSITIONS.jsonl.gz": "948532bdca0dc05fc2ce9999e48731eab1467ad06fc2e24d868b64942bdcb619"
+  }
+}

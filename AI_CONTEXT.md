@@ -1,6 +1,6 @@
 # 科研代码与实验上下文
 
-更新于 2026-11-12。第 1–7 节和第 45–69 节保留原编号及详细记录。第 8–44 节的旧实验详见 [AI_CONTEXT_ARCHIVE.md](AI_CONTEXT_ARCHIVE.md)。归档为整理前的完整原文，旧编号仍可查。
+更新于 2026-11-26。第 1–7 节和第 45–69 节保留原编号及详细记录。第 8–44 节的旧实验详见 [AI_CONTEXT_ARCHIVE.md](AI_CONTEXT_ARCHIVE.md)。归档为整理前的完整原文，旧编号仍可查。
 
 ## 当前状态与执行约束
 
@@ -34,11 +34,11 @@
 | 原版模拟器生成的 OPV2V validate | `/data/new_disk/opv2v-reference-weather-v1/{clean,fog,rain,snow}/validate`；1980协作帧，每条件10478个车辆点云；生成及AttFuse评测完成，详见§44；原目录 `/data/cjm/datasets/opv2v-reference-weather-v1` 通过绑定挂载保留（2026-11-11） |
 | 原版模拟器8帧检查数据 | `/data/cjm/datasets/opv2v-reference-weather-smoke-v1/{clean,fog,rain,snow}/validate`；8协作帧、每条件40个车辆点云；评测和独立几何检查完成 |
 | 原版模拟器资源 | `/data/cjm/datasets/reference-weather-assets-v1`；Fog积分表、LISA Mie系数、雪粒压缩包和所选64个雪粒文件；资源准备完成 |
-| V2X-R 原始下载 | `/data/cjm/datasets/V2X-R/{train,validate,test}`；按场景/车辆存放`.7z`；validate与train已提取，原包保留；test未报告提取 |
-| V2X-R 完整 train | 默认根目录`/data/cjm/datasets/v2xr-official-train-v2`，loader目录`train/`；2026-10-18回传全量提取完成，8083协作帧、32有数据场景、92场景-CAV组合、24088单车帧；详见§48 |
-| V2X-R 配对 LiDAR validate 子集 | `/data/cjm/datasets/v2xr-lidar-weather-validate-v1`；6场景、829协作帧，Clean/Fog/Snow各3041个PCD及3041份共享YAML；合计12164个提取文件，约12.661 GiB，已完成校验，详见§45 |
-| V2X-R 官方 Clean validate 视图 | `/data/cjm/datasets/v2xr-official-validate-v1/validate`；复用Clean/YAML链接，在独立`auxiliary/`补提取官方loader读取的真实雷达/四相机文件；D−1A已完成829帧，详见§46 |
-| V2X-R 官方源码/模型/结果 | runtime=`/data/cjm/datasets/v2xr-official-runtime-v1`；model_dir=`/data/cjm/datasets/logs/v2xr-official-attfuse-model-v1`；完整结果=`/data/cjm/datasets/logs/v2xr-official-attfuse-clean-repro-v1`；用户原始权重/YAML位于`/data/cjm/datasets/V2X-R/`，原权重文件名未回传，不推测 |
+| V2X-R 原始下载 | 物理目录`/data/new_disk/cjm/datasets/V2X-R/{train,validate,test}`；按场景/车辆存放`.7z`；旧路径`/data/cjm/datasets/V2X-R`保留为指向新目录的符号链接（2026-11-26迁移并完成校验）；validate与train已提取，原包保留；test未报告提取 |
+| V2X-R 完整 train | 默认物理根目录`/data/new_disk/cjm/datasets/v2xr-official-train-v2`，loader目录`train/`；旧路径`/data/cjm/datasets/v2xr-official-train-v2`为兼容符号链接；2026-10-18回传全量提取完成，8083协作帧、32有数据场景、92场景-CAV组合、24088单车帧；详见§48 |
+| V2X-R 配对 LiDAR validate 子集 | 物理目录`/data/new_disk/cjm/datasets/v2xr-lidar-weather-validate-v1`；旧路径`/data/cjm/datasets/v2xr-lidar-weather-validate-v1`为兼容符号链接；6场景、829协作帧，Clean/Fog/Snow各3041个PCD及3041份共享YAML；合计12164个提取文件，约12.661 GiB，已完成校验，详见§45 |
+| V2X-R 官方 Clean validate 视图 | 物理视图`/data/new_disk/cjm/datasets/v2xr-official-validate-v1/validate`；旧路径`/data/cjm/datasets/v2xr-official-validate-v1`为兼容符号链接；复用Clean/YAML链接，在独立`auxiliary/`补提取官方loader读取的真实雷达/四相机文件；D−1A已完成829帧，详见§46 |
+| V2X-R 官方源码/模型/结果 | runtime=`/data/cjm/datasets/v2xr-official-runtime-v1`；model_dir=`/data/cjm/datasets/logs/v2xr-official-attfuse-model-v1`；完整结果=`/data/cjm/datasets/logs/v2xr-official-attfuse-clean-repro-v1`；用户原始权重/YAML物理位置为`/data/new_disk/cjm/datasets/V2X-R/`，旧路径通过符号链接兼容；原权重文件名未回传，不推测 |
 | 历史 GSPR 逐点监督语料 | `/data/cjm/datasets/gspr_opv2v_weather_{smoke,development,full_v1}`；规模和用途见§7，属于已有派生语料 |
 | V2X-DGW 下载目录 | `/data/cjm/datasets/V2X-DGW`；目录存在，内容未进一步核验；用户确认官方仅发布OPV2V-W天气test，未提供本任务需要的天气train/validate，当前不作为训练来源 |
 | 其他历史数据目录 | `/data/cjm/datasets/counterroute_m7`、`/data/cjm/datasets/opv2v_synthetic_validation`；用户目录列表确认存在，本轮未核验内容或使用，不据名称推断可用训练规模 |
@@ -182,13 +182,13 @@ Fog F协议IoU≥0.7逐目标一对一匹配正确数：作者2866、C3031、D32
 
 ### 45.1 原始数据、选择范围与提取结果
 
-原始下载目录 `/data/cjm/datasets/V2X-R`，用户确认包含 `train/`、`validate/`、`test/`；各场景按车辆保存如 `-1.7z`、`200.7z` 的压缩包及 `data_protocol.yaml`。本轮只列出并提取validate，原始train/test压缩包保留，**尚未提取训练子集，训练规模未定**。官方说明提供Clean/Fog/Snow三种LiDAR版本，没有提供预生成Rain；若后续用LISA自行添加Rain，必须独立标注来源和开发参数，不能称为作者官方Rain。
+原始下载目录当前物理位置为 `/data/new_disk/cjm/datasets/V2X-R`；本轮执行时使用的 `/data/cjm/datasets/V2X-R` 现为兼容符号链接。用户确认该目录包含 `train/`、`validate/`、`test/`；各场景按车辆保存如 `-1.7z`、`200.7z` 的压缩包及 `data_protocol.yaml`。本轮只列出并提取validate，原始train/test压缩包保留，**尚未提取训练子集，训练规模未定**。官方说明提供Clean/Fog/Snow三种LiDAR版本，没有提供预生成Rain；若后续用LISA自行添加Rain，必须独立标注来源和开发参数，不能称为作者官方Rain。
 
 提取代码 `v2xr_subset/`，在服务器通过7-Zip合成选择检查后完成plan及20个车辆包的提取/哈希核验：
 
 | 项目 | 实际结果 |
 |---|---|
-| 输出根目录 | `/data/cjm/datasets/v2xr-lidar-weather-validate-v1` |
+| 输出根目录 | 当前物理位置`/data/new_disk/cjm/datasets/v2xr-lidar-weather-validate-v1`；历史路径`/data/cjm/datasets/v2xr-lidar-weather-validate-v1`现为兼容符号链接 |
 | 场景/协作帧/车辆包 | 6场景、829协作帧、20个车辆包；保留每帧所有协作车辆 |
 | 所选天气版本 | `fog_0.060`、`snow_2.5_2.0` |
 | 文件数 | Clean/Fog/Snow各3041个PCD，另有3041份共享逐帧YAML，共12164个提取文件 |
@@ -243,7 +243,7 @@ Rain仍需要单独的数据/物理模拟开发方案；V2X-R的Fog/Snow结果�
 
 ### 46.1 范围、代码与协议
 
-用户明确只做D−1A，使用放在`/data/cjm/datasets/V2X-R/`的官方LiDAR AttFuse checkpoint与V2XR_attfuse.yaml。
+用户明确只做D−1A，当时通过`/data/cjm/datasets/V2X-R/`读取官方LiDAR AttFuse checkpoint与V2XR_attfuse.yaml；该目录现物理位于`/data/new_disk/cjm/datasets/V2X-R/`，旧路径保留为兼容符号链接。
 独立代码`v2xr_official_repro/`，未修改§44/§45工具、原AttFuse、GSPR或既有实验；无branch/worktree运行前提。
 官方仓库`https://github.com/ylwhxht/V2X-R`，固定commit=`f3ebbad95561444a53a17358735b0f0dc4ba89f7`。
 完整源码快照328个文件与归档逐字节一致；源码SHA256见`UPSTREAM.json`、`source_snapshot.json`。
@@ -265,7 +265,7 @@ AP为BEV多边形IoU、逐帧分数排序贪心匹配、按帧累计、global_so
 ### 46.2 数据、权重与环境准备
 
 原始validate为压缩包，旧paired目录缺少官方loader即使纯LiDAR也要读取的真实radar.pcd与四张图片。
-新视图`/data/cjm/datasets/v2xr-official-validate-v1/validate/<scene>/<agent>/`链接Clean/YAML，
+新视图当前物理位置为`/data/new_disk/cjm/datasets/v2xr-official-validate-v1/validate/<scene>/<agent>/`；历史路径`/data/cjm/datasets/v2xr-official-validate-v1/`现为兼容符号链接。该视图链接Clean/YAML，
 缺失依赖从原validate包补提取至同根`auxiliary/`；原始数据与paired目录保留，不重复复制Clean点云。
 入口要求核对6场景、20个scene-agent、829协作帧及3041单agent帧，逐项比对官方loader实际ego、CAV与时间戳顺序。
 完整manifest及哈希在新视图根目录，实际JSON尚未回传本地。
@@ -354,8 +354,8 @@ D−1A既有包文件逐字节保留；顶层source_snapshot更新纳入新文�
 `TRAIN_DATA_ACCEPTANCE.json`记录此前用户已接受实际8083与公开8084相差1帧，固定原inventory身份和四份证据哈希；不认定官方数字错误或已确定缺帧身份，不补造/重复帧。
 空目录包和空场景通过内容确认、保留证据及CRC结果，不建立官方loader中的空目录；有内容但损坏/缺文件的包不适用此排除规则。
 
-默认数据根目录`/data/cjm/datasets/v2xr-official-train-v2`：`train/`、`manifest.json`、`plan.json`、`data_acceptance.json`、`records/`。
-用户此条日志未重复提供TRAIN_ROOT；此路径依据当前launcher/README默认值，若服务器使用自定义TRAIN_ROOT则沿用其实际值。
+默认数据物理根目录`/data/new_disk/cjm/datasets/v2xr-official-train-v2`：`train/`、`manifest.json`、`plan.json`、`data_acceptance.json`、`records/`。旧路径`/data/cjm/datasets/v2xr-official-train-v2`现为兼容符号链接。
+用户此条日志未重复提供TRAIN_ROOT；该路径依据当前launcher/README默认值，若服务器使用自定义TRAIN_ROOT则沿用其实际值。
 提取日志默认`/data/cjm/datasets/logs/v2xr_train_extract_full_v2.log`。
 
 现有`v2xr_train_attfuse/README.md`记录D−1B/C已完成（本地证据在`logs/D/D1/no1/`及`logs/D/D1/`），并已实现D−1D；§47“未运行”描述早期状态，不能作为最新授权或进度结论。
@@ -574,7 +574,7 @@ O为主结果：当前天气GT、None整帧跳过；O*/F仅保留审计，O repl
 新包文件：auditlib.py、integration.py、training.py、train_acceptance.py、evaluation.py、results.py、main.py、server_tests.py、run_server.sh、check_static.py、settings.json、PINS.json、source_snapshot.json、README.md。
 auditlib/训练/评测桥接只加载冻结D−1D模块，不在服务器复制/篡改旧源码。train_acceptance桥接将继承模块的POLICY_PATH明确指回原TRAIN_DATA_ACCEPTANCE.json，避免因新HERE误读不存在的新授权。
 新包snapshot+PINS固定GSPR、继承引擎与基线结果；服务器不依赖Git。
-数据：`/data/cjm/datasets/v2xr-official-train-v2/train`；正式输出：`/data/cjm/datasets/logs/v2xr-gspr-clean-train-v1`；基线：`/data/cjm/datasets/logs/v2xr-clean-attfuse-train-v1`。
+数据物理位置：`/data/new_disk/cjm/datasets/v2xr-official-train-v2/train`（旧路径`/data/cjm/datasets/v2xr-official-train-v2/train`为兼容符号链接）；正式输出：`/data/cjm/datasets/logs/v2xr-gspr-clean-train-v1`；基线：`/data/cjm/datasets/logs/v2xr-clean-attfuse-train-v1`。
 临时目录：`/data/cjm/datasets/tmp/v2xr_gspr_clean`；仅ROCR_VISIBLE_DEVICES设置GPU，unset HIP/CUDA_VISIBLE_DEVICES，POSIX sh/LF。
 先服务器MODE=self-test：合成体素检查共享权重/RNG、单位权重官方前向一致、检测损失到GSPR梯度、padding和严格模型/optimizer重载。
 随后MODE=train SMOKE=1、独立`v2xr-gspr-clean-train-smoke-v1`目录，2个训练batch、2个验证batch、12帧Clean AP。

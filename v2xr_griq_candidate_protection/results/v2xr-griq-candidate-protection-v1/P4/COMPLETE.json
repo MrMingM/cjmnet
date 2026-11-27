@@ -1,0 +1,15 @@
+{
+  "shared": "749a33e2876cbbe823473596d48e696682e692aa6e2d44d82540a459ff5d57ca",
+  "files": {
+    "clean.json": "a3e02917975aec1e2f09745eb340b9193efccadb41ff2b83fdb7e808fafef994",
+    "clean_TARGET_TRANSITIONS.jsonl.gz": "1860cfe219e860040bd6ee589336325fbe1afb9dee4f5964b90b566827ceeae9",
+    "fog.json": "a36e0bbe190d7a54ea1a5911f28b4a20942646ba3da47ef30e2e5afa95322b23",
+    "TRAIN_COMPLETE.json": "2a0718222d79667ddb4ffe6107a20500510e6950944bb188301f641f7faaa0ec",
+    "metrics.json": "25e15a26afcca4e3a87a87b0f235860d7ac74905627159855406b01aa816327a",
+    "best.pt": "e8c8211bf0cc5d0045d7622f27c1fa2d94ec5ac790e715cbe8764481c9c9d9db",
+    "snow.json": "31e04f34a0c1792a2374aecb94a071bd021c7680ea07f331ac13bbb8f7dce960",
+    "fog_TARGET_TRANSITIONS.jsonl.gz": "8f5260c3bd9a39382acafeed05802999f3ae7a983fe20643d057433473d1ea55",
+    "snow_TARGET_TRANSITIONS.jsonl.gz": "cf93cda05eb680446f7ea3d8c0dbbc00c3127c67377780f9208980cee666f15b",
+    "history.json": "bf33676da589d89ff71a203f512af3009c74f047648b207161f2fa5c7c4a225d"
+  }
+}

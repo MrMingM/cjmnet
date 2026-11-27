@@ -1,0 +1,12 @@
+name: V2XR_R1_Fair
+training_seed: 20261017
+inference_seeds: [20261016, 20261018, 20261019]
+batch_size: 8
+epochs: 20
+workers: 16
+train_frames: 8083
+validation_frames: 829
+fixed_targets: 6235
+physical_gpu: 1
+selection: Clean O AP70
+denoise_loss_epoch_argument: 1

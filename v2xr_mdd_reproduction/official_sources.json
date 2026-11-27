@@ -1,0 +1,24 @@
+{
+  "commit": "f3ebbad95561444a53a17358735b0f0dc4ba89f7",
+  "files": {
+    "opencood/models/point_pillar_intermediate_lrf_MDD.py": "76af0bc4dd0d80456e656008582fae0e040edfde4ca4c0b2c3993b00a644ffb4",
+    "opencood/models/mdd_modules/radar_cond_diff_denoise.py": "c26b74eadae7342e33216cf2445c9f400e7b095466f19f7049e8011a900f7390",
+    "opencood/models/mdd_modules/unet.py": "442aa5817a0ee3e6bd9c1f5ba9ff91cc6d6cc7bbc7cc0d2c333a557a39155218",
+    "opencood/utils/MDD_utils.py": "9990d3e471b0ea015432ac480d886a11606c86aeeda9592dd6f6efe85d4c2751",
+    "opencood/models/attresnet_modules/self_attn.py": "1e83d7e1236bcbb31cefa29bbf357e7587486d0aaef253aeb47ae408280ddf6a",
+    "opencood/models/attresnet_modules/auto_encoder.py": "9cbadbeef24f4e81813a68e6ef87c626549d82f6d3e9799dbe580306a92b3bff",
+    "opencood/models/common_modules/att_bev_backbone.py": "c068f5504d6ab57a2da76087d3b2aad9c7c79e90c05e9af81def67b13cdcca6e",
+    "opencood/loss/point_pillar_loss_mdd.py": "f210869e63b0d830196fac1309964734ede154d07c2620bfbebbe9c5d0d5bd77",
+    "opencood/hypes_yaml/V2X-R/L_4DR_Fusion_with_MDD/V2XR_AttFuse.yaml": "c87640ad04fa875614592184a8fb85d32a2fc6a54d8eefeb752811bd7a5af9f4",
+    "opencood/data_utils/datasets/opv2v/basedataset.py": "bfa40edc0682707ed714676a6fe9c8d05e1fb71afb9f4bf0dd99c9d8db1443a2",
+    "opencood/data_utils/datasets/opv2v/intermediate_fusion_dataset.py": "34f4b69517616d29fe53dacc879e68bd9063e8b35bf949d6fc6ab73696c2118f",
+    "opencood/utils/pcd_utils.py": "9c515596dcf7da7a7c8d00a09599df554eeb0a746ac20af4142d2d232c54b15b",
+    "opencood/data_utils/pre_processor/sp_voxel_preprocessor.py": "9359c344cee1722abcae6eb95b21de06bed33669fbd26c45665a96d6c121c5de",
+    "opencood/tools/train.py": "b9674d0597ccaf3d99b51c8b10c09082f4f4af35066267687653d8ea2c33938b",
+    "opencood/tools/inference.py": "8e83181d7876f3490446baa3acf165a3726bbcf6490d24ada9becaec63e07fb2",
+    "opencood/tools/inference_utils.py": "a10a65a6174f98edf09163844fa129e7ef31252d2e430602470dcdcd71b141e7",
+    "opencood/utils/eval_utils_opv2v.py": "9b81d2bb3b8e7fa00884fe5ebd5e2b6263f58c0eb58ca801ddba533bd74babce",
+    "opencood/models/point_pillar_intermediate_lrf.py": "fb89eed34bd9ff0f9d1fe565312c4e7f85487957d546bd8397245a1263dc8ce4",
+    "opencood/hypes_yaml/V2X-R/L_4DR_Fusion/V2XR_AttFuse.yaml": "296a37a15a779f60d7903990cde270a533fa09d5002f69e492b356dfd74ac6ae"
+  }
+}
