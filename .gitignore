@@ -97,3 +97,9 @@ desktop.ini
 related_code/_private/
 scorw_repair/_private/
 scorw_repair/local_validation/
+
+# 本机磁盘检查与服务器恢复
+/HG/
+/recovery_haiguang/
+/USB_稳定性诊断_20261121/
+/inspect.sh
