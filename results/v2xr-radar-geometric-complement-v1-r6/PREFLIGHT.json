@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "binding": "267fd276c0c4d003033e8e99e8be5489bd197e809d293f7b552ad324a2151663",
+  "frames_per_weather": 12,
+  "pairs": 36,
+  "eligible_local": 133,
+  "verified_box_membership_targets": 690,
+  "box_membership_rule": "OpenCOOD points_in_boxes_cpu",
+  "equal_point_frames": 36,
+  "scientific_result_scope": "smoke only",
+  "runtime": {
+    "verified": true,
+    "first_device": {
+      "host": "localhost.localdomain",
+      "python": "/home/cjm/miniconda3/envs/opencood/bin/python",
+      "python_version": "3.10.22",
+      "torch": "2.5.1",
+      "hip": "6.3.25405",
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "sklearn": "1.7.2",
+      "shapely": "2.0.0",
+      "open3d": "0.18.0",
+      "runtime": "/data/cjm/datasets/v2xr-official-runtime-v1",
+      "dtk_env": "/opt/dtk-25.04.2/env.sh",
+      "device": "K100_AI",
+      "physical_gpu": 3,
+      "free_memory": 67894865920,
+      "total_memory": 68702699520,
+      "native_extensions": "imported"
+    },
+    "package": "/home/cjm/OpenCOOD-main/cjmnet/v2xr_radar_geometric_complement",
+    "migration_source_thread": "01a211a1-2f66-7330-afc4-428afe08f153",
+    "binding": "267fd276c0c4d003033e8e99e8be5489bd197e809d293f7b552ad324a2151663"
+  },
+  "unit_tests_sha256": "e76590538e279bc47c33bc43b0a4220a57834657dbd39449ff38aa367777c745",
+  "report_files": {
+    "D4_3_RESULTS.json": "b20dc19d68fb084ce56126424df79856010ce238ebc129a1eea0835c3cb70f3c",
+    "D4_4_RESULTS.json": "d48c9c3556ae84f5f54b9277050a02e9db32e086dcc7774cc8616a5007ffd982",
+    "D4_5_RESULTS.json": "da07136fc3a4bb5fa1b212349f546a20be11b74f4134cc05b7b12061189930f4",
+    "D4_6_RESULTS.json": "182ccb9d6c56a34380d05b5ce5a7f68a6cd993114cc39eb6c287f47d503e6ed0"
+  }
+}

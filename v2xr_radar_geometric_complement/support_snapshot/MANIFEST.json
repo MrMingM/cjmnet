@@ -1,0 +1,130 @@
+{
+  "v2xr_radar_source_audit/interventions.py": {
+    "sha256": "2cf9fa2798d6f42e5a4a28c2af86104e6ce9aceebeb58e5ce62ad57cb92e9964",
+    "original": "v2xr_radar_source_audit/interventions.py",
+    "original_sha256": "2cf9fa2798d6f42e5a4a28c2af86104e6ce9aceebeb58e5ce62ad57cb92e9964",
+    "functions": null
+  },
+  "v2xr_radar_independence/design.py": {
+    "sha256": "c5378092f7ada08112aa00b08cf0063812455c1440a4d44f860e18933d6f0a69",
+    "original": "v2xr_radar_independence/design.py",
+    "original_sha256": "c5378092f7ada08112aa00b08cf0063812455c1440a4d44f860e18933d6f0a69",
+    "functions": null
+  },
+  "v2xr_radar_independence/probes.py": {
+    "sha256": "e5994899686772ff85113d6d05bfc742bb32b6100e37fb53b02b52212d3a43f4",
+    "original": "v2xr_radar_independence/probes.py",
+    "original_sha256": "e5994899686772ff85113d6d05bfc742bb32b6100e37fb53b02b52212d3a43f4",
+    "functions": null
+  },
+  "v2xr_lr1/lr1_model.py": {
+    "sha256": "df2dc9a96b4fd4e5c52946de453ce183416d4f8a1338a8c9d56ddab50b87bbec",
+    "original": "v2xr_lr1/lr1_model.py",
+    "original_sha256": "df2dc9a96b4fd4e5c52946de453ce183416d4f8a1338a8c9d56ddab50b87bbec",
+    "functions": null
+  },
+  "attfuse_gspr/reliability.py": {
+    "sha256": "e3dfe6b7a1b36c3ac7e062e79e75bde8fcdc058d6af675c19b21d8b9823ac5ce",
+    "original": "attfuse_gspr/reliability.py",
+    "original_sha256": "e3dfe6b7a1b36c3ac7e062e79e75bde8fcdc058d6af675c19b21d8b9823ac5ce",
+    "functions": null
+  },
+  "v2xr_radar_ra_rb/model.py": {
+    "sha256": "b32e0dd106c58fae132e22bdc2b799b7dc6ffdfe9341d6573ccc1b00f235aa59",
+    "original": "v2xr_radar_ra_rb/model.py",
+    "original_sha256": "b32e0dd106c58fae132e22bdc2b799b7dc6ffdfe9341d6573ccc1b00f235aa59",
+    "functions": null
+  },
+  "v2xr_radar_ra_rb/enhancement.py": {
+    "sha256": "75b470857b3692cfb372cbc6e7b2a63a723c4ae0fbc8fc554507a2ad8cca05ff",
+    "original": "v2xr_radar_ra_rb/enhancement.py",
+    "original_sha256": "75b470857b3692cfb372cbc6e7b2a63a723c4ae0fbc8fc554507a2ad8cca05ff",
+    "functions": null
+  },
+  "gspr_ggca/modules.py": {
+    "sha256": "ffdf27010f7850cfc0449d4f1291d360ace7d48bdf45a4b68f52a4acbb7aa3d9",
+    "original": "gspr_ggca/modules.py",
+    "original_sha256": "ffdf27010f7850cfc0449d4f1291d360ace7d48bdf45a4b68f52a4acbb7aa3d9",
+    "functions": null
+  },
+  "gspr_ggca/bridge.py": {
+    "sha256": "2cd0f628299ab18a901e740ab30b2944c74f72da324a793a539e0bc4d4b1a9fb",
+    "original": "gspr_ggca/bridge.py",
+    "original_sha256": "2cd0f628299ab18a901e740ab30b2944c74f72da324a793a539e0bc4d4b1a9fb",
+    "functions": null
+  },
+  "gspr_ggca/settings.json": {
+    "sha256": "8f9870bb891da8164528391b4c1acdb9370b9fa4b00450f9640dcb452ab7daf3",
+    "original": "gspr_ggca/settings.json",
+    "original_sha256": "8f9870bb891da8164528391b4c1acdb9370b9fa4b00450f9640dcb452ab7daf3",
+    "functions": null
+  },
+  "v2xr_gspr_clean/settings.json": {
+    "sha256": "34e4be0c39de3c581f977ed1a85230793bf93ddfea105c30c07112df48040138",
+    "original": "v2xr_gspr_clean/settings.json",
+    "original_sha256": "34e4be0c39de3c581f977ed1a85230793bf93ddfea105c30c07112df48040138",
+    "functions": null
+  },
+  "v2xr_lidar_radar_baseline/empty_input.py": {
+    "sha256": "17f395b21f0eeaa19d68a1bbe6ba6a744d8657956540d3550a947232e2b875e2",
+    "original": "v2xr_lidar_radar_baseline/empty_input.py",
+    "original_sha256": "17f395b21f0eeaa19d68a1bbe6ba6a744d8657956540d3550a947232e2b875e2",
+    "functions": null
+  },
+  "v2xr_protocol_audit/evaluate.py": {
+    "sha256": "3cd4080aa39aad54235046938e20352c1295764304a9847e7180b8911f6cf92e",
+    "original": "v2xr_protocol_audit/evaluate.py",
+    "original_sha256": "3cd4080aa39aad54235046938e20352c1295764304a9847e7180b8911f6cf92e",
+    "functions": null
+  },
+  "v2xr_protocol_audit/support.py": {
+    "sha256": "857667cd7b12ae8307b2a9d8004a32272a087d4de9438344a856ccd7ff6dc4ce",
+    "original": "v2xr_protocol_audit/support.py",
+    "original_sha256": "857667cd7b12ae8307b2a9d8004a32272a087d4de9438344a856ccd7ff6dc4ce",
+    "functions": null
+  },
+  "v2xr_official_repro/common.py": {
+    "sha256": "f1a6949de23e6c476e71ba6e432cb9b77087e2a5ec5c983fa4aa61716088fc19",
+    "original": "v2xr_official_repro/common.py",
+    "original_sha256": "f1a6949de23e6c476e71ba6e432cb9b77087e2a5ec5c983fa4aa61716088fc19",
+    "functions": null
+  },
+  "v2xr_griq_experiments/features.py": {
+    "sha256": "cd8a851261b6099f45339a415bc284531da752bf7805d64645ba98e7a3efd3f6",
+    "original": "v2xr_griq_experiments/features.py",
+    "original_sha256": "cd8a851261b6099f45339a415bc284531da752bf7805d64645ba98e7a3efd3f6",
+    "functions": null
+  },
+  "v2xr_radar_independence/report.py": {
+    "sha256": "5f3e06a769bf271232b192bdbf88374cd604d805738851270e19b980b0f352ef",
+    "original": "v2xr_radar_independence/report.py",
+    "original_sha256": "9e0a5d1b66a30f6cee1b2ebe06768e5899167833b2ef413c14b33feaa9c2431e",
+    "functions": [
+      "strata",
+      "equal_target"
+    ]
+  },
+  "v2xr_weather_l012/data.py": {
+    "sha256": "eef8bc6295e09ce0e4004bb479a0e6219ddd721090d5dea12899027720906ab3",
+    "original": "v2xr_weather_l012/data.py",
+    "original_sha256": "b6f862971979e36d40ecb580d2fe14ea12b1697e27ecb8099ffa8183f48e0dc0",
+    "functions": [
+      "tensor_digest"
+    ]
+  },
+  "collect.py": {
+    "sha256": "bbce581fab3cd2c3a38aa6f7822fca244be58d94ea353e3ed5931c5914e178db",
+    "original": "v2xr_radar_evidence/collect.py",
+    "original_sha256": "bc3253599c1a68bafc17beb3da56d16d5626e179926098e89ea47f3b090defd5",
+    "functions": [
+      "as_boxes",
+      "iou_matrix"
+    ]
+  },
+  "gspr_repe/modules.py": {
+    "sha256": "20b7661f7d88b7ee31918d1b41ab701325681a0fa2369f6d33259f7b46f5eb23",
+    "original": "gspr_repe/modules.py",
+    "original_sha256": "20b7661f7d88b7ee31918d1b41ab701325681a0fa2369f6d33259f7b46f5eb23",
+    "functions": null
+  }
+}
