@@ -1,0 +1,9 @@
+{
+  "physical_gpu": 0,
+  "hy_smi_row": "0       53.0C    108.0W     auto     400.0W     0%         0.0%      Normal   ",
+  "torch": "2.5.1",
+  "hip": "6.3.25405",
+  "device": "K100_AI",
+  "runtime": "/data/cjm/datasets/v2xr-official-runtime-v1",
+  "binding": "3e06b6608e3b666197254c083debf1683c25bb751adc671a35ac7996021810e9"
+}

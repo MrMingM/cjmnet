@@ -1,0 +1,98 @@
+{
+  "binding": "3e06b6608e3b666197254c083debf1683c25bb751adc671a35ac7996021810e9",
+  "disk": {
+    "codec": "npz-deflate",
+    "remaining_frames": {
+      "train": {
+        "clean": 4104,
+        "fog": 3078
+      },
+      "dev": {
+        "clean": 901,
+        "fog": 901
+      },
+      "validate": {
+        "clean": 829,
+        "fog": 829,
+        "snow": 829
+      }
+    },
+    "free_bytes": 414904942592,
+    "required_bytes": 86051094493,
+    "feature_estimate_bytes": 68871225309,
+    "reserve_bytes": 17179869184,
+    "estimate_basis": "smoke_measured"
+  },
+  "codec": "npz-deflate",
+  "cache_sizes": {
+    "train": {
+      "clean": {
+        "frames": 4104,
+        "bytes": 17545092856
+      },
+      "fog": {
+        "frames": 3078,
+        "bytes": 12543801691
+      }
+    },
+    "dev": {
+      "clean": {
+        "frames": 901,
+        "bytes": 3916269999
+      },
+      "fog": {
+        "frames": 901,
+        "bytes": 3723233608
+      }
+    },
+    "validate": {
+      "clean": {
+        "frames": 829,
+        "bytes": 3845404105
+      },
+      "fog": {
+        "frames": 829,
+        "bytes": 3703905488
+      },
+      "snow": {
+        "frames": 829,
+        "bytes": 3774216499
+      }
+    }
+  },
+  "frozen_state_sha256": "10e0cf56da3298f10decf711845157600641874bccecc69c6a46e3f4f4f0c24d",
+  "dtype": "float16",
+  "source_reduction": "channelwise_max",
+  "shapes": {
+    "lidar": [
+      64,
+      200,
+      704
+    ],
+    "radar": [
+      64,
+      200,
+      704
+    ],
+    "fused": [
+      384,
+      100,
+      352
+    ]
+  },
+  "frames": {
+    "train": {
+      "clean": 4104,
+      "fog": 3078
+    },
+    "dev": {
+      "clean": 901,
+      "fog": 901
+    },
+    "validate": {
+      "clean": 829,
+      "fog": 829,
+      "snow": 829
+    }
+  }
+}

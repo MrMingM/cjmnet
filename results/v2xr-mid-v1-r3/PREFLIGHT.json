@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "binding": "cac93ee8d04d48273db24a149daef02cc6708867d894ca80dec2a50fe318c0e4",
+  "weight_sha256": "a5e12d10cde649c5a198b814277134ae06f8069a5b8e4d32505438c19b1fe8b1",
+  "feature_cache_receipt_sha256": "1ee59a6d9fe6f1231ffd294edad4c7823d3d69dce4e72a2a96539deb9a8d1500",
+  "hooks": {
+    "clean": 1,
+    "fog": 1,
+    "snow": 1
+  },
+  "restored_head_output": "bitwise",
+  "isolation": "bitwise",
+  "f0_replay_max_corner_m_score": {
+    "clean": [
+      3.814697265625e-06,
+      2.980232238769531e-07
+    ],
+    "fog": [
+      3.814697265625e-06,
+      3.8743019104003906e-07
+    ],
+    "snow": [
+      3.814697265625e-06,
+      6.556510925292969e-07
+    ]
+  },
+  "feature_storage_error_max": {
+    "clean": {
+      "lidar": 0.0074634552001953125,
+      "radar": 0.00780487060546875,
+      "fused": 0.03094482421875
+    },
+    "fog": {
+      "lidar": 0.0071849822998046875,
+      "radar": 0.00780487060546875,
+      "fused": 0.0282440185546875
+    },
+    "snow": {
+      "lidar": 0.0078105926513671875,
+      "radar": 0.00780487060546875,
+      "fused": 0.0258941650390625
+    }
+  },
+  "frames_per_weather": 12,
+  "epoch": 1,
+  "seed": 20261017,
+  "source": {
+    "DESIGN.md": "bf380577ce00058bae69aedc3114a8a3b0a2467719f2f5dd65d5f57b99ac9f71",
+    "README.md": "778b2a694b12715c8c3a5c13d3ae4f3cacfab0dd0a11a90b85a4172aa154e159",
+    "__init__.py": "fdf6ec898329275993d30b54dd7842cbbf1968b4b3603552fb39e6d55341957b",
+    "analysis.py": "c836d0969903ed652b69c6dd2ade2b2dd2a0772bea773201b1d8e29d8b3b823e",
+    "check_static.py": "21627371b93640b4792d1b90a32613ca44c49418cf816f5e206c264a36dd4f43",
+    "environment.py": "788305e28729d5ae001878dad2bac49ac619d9f6636f9905fa2ee8d6dd319654",
+    "features.py": "0b715c047d2efd73f529f998d562c7ed95a10258820b9ca8ee96a6a10b6ff7e4",
+    "fit.py": "bece80afa4924ef75adac24f35aab237184b64c782a1396178d5c59acd47f61f",
+    "main.py": "68fc88889e5cbde24b2b7705bdd00c9d1bdc00715d95d050c4ded55807970d59",
+    "probes.py": "71acfc28c607ec732319f7c640f9b30d760d935c50c1493cc28a6541068c4f07",
+    "protocol.py": "9b436812ffbdac2a8a9d1118cca05e9af2c7c5f8f9930fe01773a3a577c4181b",
+    "report.py": "6108eff936c92d469aa5ba061e7e96f62ac9df07c6fb3cdd55eee753bc92c73d",
+    "run_all.sh": "7bd357a13e257ee2ac101456cb0a8b5204eaa61e872e87e3ec2ee3d2fa51a857",
+    "test_mid.py": "717a51f23ff7716f8b048d333ebce8be9db9e0d17ac53448a8ce4cc99de7b5ae"
+  },
+  "train_manifest": "93a7464cf26eb97760a3bb7b8e1a41faef04fdad06f245af14f3a1b87a243f1c",
+  "validate_manifest": "733f518d26c041f128693e45ba7d83841be1589538ab16fda4e6aa0e31c4f494",
+  "r6_snapshot": "226a8657387254292aa0460dc8ba111e482808ef9ccf76488e91dd3aa7b31425",
+  "head_reload": "verified",
+  "fixed_validation_identity": "checked on smoke frames",
+  "smoke_binding": "cac93ee8d04d48273db24a149daef02cc6708867d894ca80dec2a50fe318c0e4",
+  "full_binding": "3e06b6608e3b666197254c083debf1683c25bb751adc671a35ac7996021810e9"
+}
