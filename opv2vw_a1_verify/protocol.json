@@ -1,0 +1,16 @@
+{
+  "seed": 20261017,
+  "epochs": 5,
+  "batch_size": 2,
+  "workers": 4,
+  "lr": 0.00002,
+  "weight_decay": 0.0001,
+  "block_frames": 16,
+  "bootstrap_repeats": 1000,
+  "train_scenes": 43,
+  "validation_scenes": 9,
+  "test_scenes": 16,
+  "test_frames": 2170,
+  "base_sha256": "93598c7f6cde8c8caa54155cde98bbe75ff2921481b24928a2172e2d6c5dd4c1",
+  "native_pyx_sha256": "ff53e3d6b5d5c93b8a5afbb0bdbfd8f1b1a0162a0224a67ef55c4e7054ad4070"
+}
