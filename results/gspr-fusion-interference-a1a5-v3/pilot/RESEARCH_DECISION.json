@@ -1,0 +1,858 @@
+{
+  "contract": "9f96dbfd67774577022a3067094303ac632eceebb7121db37d8f2e075c0644b3",
+  "eligible": {
+    "fog": [],
+    "snow": []
+  },
+  "mode": "pilot",
+  "weather": {
+    "fog": {
+      "A1": {
+        "contrasts": {
+          "base_pp": -0.01623309655229832,
+          "ordinary_best_pp": -0.04142968247374057,
+          "ordinary_full_pp": 6.1049803224230885,
+          "ordinary_matched_pp": -0.04142968247374057,
+          "random_mean_pp": -0.018384605484961014,
+          "random_per_seed_pp": {
+            "A4_A1_20261201": 0.07647431554381257,
+            "A4_A1_20261202": -0.12616845302343904,
+            "A4_A1_20261203": -0.0054596789752565655
+          }
+        },
+        "false_positive_budget": 7.25,
+        "false_positive_change": -1,
+        "matching_checks": {
+          "A4_A1_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A1_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A1_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A1_matched": {
+            "amplitude_ratio": false,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A1_20261201": true,
+          "A4_A1_20261202": true,
+          "A4_A1_20261203": true,
+          "A5_A1_matched": false
+        },
+        "net_recovered": 0,
+        "opportunity_fraction": 0.025225225225225224,
+        "opportunity_scarce": true,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "net_recovery",
+          "scene_robustness",
+          "matching"
+        ],
+        "status": "evidence_insufficient",
+        "strongest_A5_arm": "A5_A1_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": -0.12132523143500389,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.1445905329200201,
+            "2024_06_28_18_48_16": -0.14559027772200467,
+            "2024_06_28_19_01_25": -0.14559027772200467,
+            "2024_06_28_19_20_09": 0.03805690462140206,
+            "2024_06_28_19_30_57": -0.14559027772200467,
+            "2024_06_28_19_45_02": -0.18464692714539127
+          },
+          "paired_scene_interval_95_pp": [
+            -0.4591179558585168,
+            0.09680850289014604
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.004998724009922739,
+            "2024_06_28_18_48_16": 0.0,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": -0.9182359117170336,
+            "2024_06_28_19_30_57": 0.0,
+            "2024_06_28_19_45_02": 0.195283247116933
+          },
+          "positive_scenes": 1
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": 0.3076414830132113,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.41752536630251597,
+            "2024_06_28_18_48_16": 0.3691697796158536,
+            "2024_06_28_19_01_25": 0.3691697796158536,
+            "2024_06_28_19_20_09": 0.4968468127055289,
+            "2024_06_28_19_30_57": -0.17603261977633763,
+            "2024_06_28_19_45_02": 0.3691697796158536
+          },
+          "paired_scene_interval_95_pp": [
+            -0.35948890496307345,
+            1.3227096762415929
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.2417779334333119,
+            "2024_06_28_18_48_16": 0.0,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": -0.6383851654483763,
+            "2024_06_28_19_30_57": 2.726011996960956,
+            "2024_06_28_19_45_02": 0.0
+          },
+          "positive_scenes": 1
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": -0.10196078819584642,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.12677918570934424,
+            "2024_06_28_18_48_16": -0.1223529458350157,
+            "2024_06_28_19_01_25": -0.1223529458350157,
+            "2024_06_28_19_20_09": -0.018578207357322185,
+            "2024_06_28_19_30_57": -0.06029184917997839,
+            "2024_06_28_19_45_02": -0.16140959525840232
+          },
+          "paired_scene_interval_95_pp": [
+            -0.303777360282884,
+            0.06878294893425145
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": 0.02213119937164265,
+            "2024_06_28_18_48_16": 0.0,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": -0.5188736923884676,
+            "2024_06_28_19_30_57": -0.3103054832751866,
+            "2024_06_28_19_45_02": 0.195283247116933
+          },
+          "positive_scenes": 2
+        }
+      },
+      "A2": {
+        "contrasts": {
+          "base_pp": -0.024569851156094558,
+          "ordinary_best_pp": -0.03945788667675032,
+          "ordinary_full_pp": 3.11014812184262,
+          "ordinary_matched_pp": -0.03945788667675032,
+          "random_mean_pp": 0.03404511201082272,
+          "random_per_seed_pp": {
+            "A4_A2_20261201": 0.000557768568896222,
+            "A4_A2_20261202": 0.1018155241115295,
+            "A4_A2_20261203": -0.00023795664796466554
+          }
+        },
+        "false_positive_budget": 7.25,
+        "false_positive_change": 1,
+        "matching_checks": {
+          "A4_A2_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A2_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A2_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A2_matched": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A2_20261201": true,
+          "A4_A2_20261202": true,
+          "A4_A2_20261203": true,
+          "A5_A2_matched": true
+        },
+        "net_recovered": 0,
+        "opportunity_fraction": 0.025225225225225224,
+        "opportunity_scarce": true,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "net_recovery",
+          "scene_robustness"
+        ],
+        "status": "stop_current_route",
+        "strongest_A5_arm": "A5_A2_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": -0.17231396506029265,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.20677675807235119,
+            "2024_06_28_18_48_16": -0.20677675807235119,
+            "2024_06_28_19_01_25": -0.20677675807235119,
+            "2024_06_28_19_20_09": -0.023129575728944474,
+            "2024_06_28_19_30_57": -0.1836471823434067,
+            "2024_06_28_19_45_02": -0.20677675807235119
+          },
+          "paired_scene_interval_95_pp": [
+            -0.47839260229930386,
+            0.0
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": 0.0,
+            "2024_06_28_18_48_16": 0.0,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": -0.9182359117170336,
+            "2024_06_28_19_30_57": -0.11564787864472237,
+            "2024_06_28_19_45_02": 0.0
+          },
+          "positive_scenes": 0
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": 0.22836375745060403,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.3311729718864484,
+            "2024_06_28_18_48_16": 0.27403650894072484,
+            "2024_06_28_19_01_25": 0.27403650894072484,
+            "2024_06_28_19_20_09": -0.05327548536832438,
+            "2024_06_28_19_30_57": 0.27017553136332567,
+            "2024_06_28_19_45_02": 0.27403650894072484
+          },
+          "paired_scene_interval_95_pp": [
+            -0.1396236760498096,
+            0.8183604228054852
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.2856823147286178,
+            "2024_06_28_18_48_16": 0.0,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 1.6365599715452461,
+            "2024_06_28_19_30_57": 0.019304887886995914,
+            "2024_06_28_19_45_02": 0.0
+          },
+          "positive_scenes": 2
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": -0.030290711624600657,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.03634885394952079,
+            "2024_06_28_18_48_16": -0.10221345078338544,
+            "2024_06_28_19_01_25": -0.03634885394952079,
+            "2024_06_28_19_20_09": 0.05918280834206513,
+            "2024_06_28_19_30_57": -0.016825309978382563,
+            "2024_06_28_19_45_02": -0.049190609428859486
+          },
+          "paired_scene_interval_95_pp": [
+            -0.2388291557289648,
+            0.14849657979735062
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": 0.0,
+            "2024_06_28_18_48_16": 0.32932298416932326,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": -0.4776583114579296,
+            "2024_06_28_19_30_57": -0.09761771985569112,
+            "2024_06_28_19_45_02": 0.0642087773966935
+          },
+          "positive_scenes": 2
+        }
+      },
+      "A3": {
+        "contrasts": {
+          "base_pp": -0.621494047890458,
+          "ordinary_best_pp": -0.4175962895791585,
+          "ordinary_full_pp": 1.3438658975299163,
+          "ordinary_matched_pp": -0.4175962895791585,
+          "random_mean_pp": -0.4549785780090616,
+          "random_per_seed_pp": {
+            "A4_A3_20261201": -0.5388780654416436,
+            "A4_A3_20261202": -0.2915113744151867,
+            "A4_A3_20261203": -0.5345462941703616
+          }
+        },
+        "false_positive_budget": 7.25,
+        "false_positive_change": 6,
+        "matching_checks": {
+          "A4_A3_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A3_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A3_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A3_matched": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A3_20261201": true,
+          "A4_A3_20261202": true,
+          "A4_A3_20261203": true,
+          "A5_A3_matched": true
+        },
+        "net_recovered": -6,
+        "opportunity_fraction": 0.010810810810810811,
+        "opportunity_scarce": true,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "net_recovery",
+          "scene_robustness"
+        ],
+        "status": "stop_current_route",
+        "strongest_A5_arm": "A5_A3_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": -0.8107305060629564,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.9718768624735631,
+            "2024_06_28_18_48_16": -0.4401909331776167,
+            "2024_06_28_19_01_25": -0.9728766072755477,
+            "2024_06_28_19_20_09": -0.9728766072755477,
+            "2024_06_28_19_30_57": -0.9409421981280772,
+            "2024_06_28_19_45_02": -0.5656198280473859
+          },
+          "paired_scene_interval_95_pp": [
+            -1.6985399628928413,
+            -0.027445128291212484
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.004998724009922739,
+            "2024_06_28_18_48_16": -2.6634283704896546,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 0.0,
+            "2024_06_28_19_30_57": -0.15967204573735216,
+            "2024_06_28_19_45_02": -2.0362838961408087
+          },
+          "positive_scenes": 0
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": -0.36853502084089956,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.3841058172613714,
+            "2024_06_28_18_48_16": -0.24648117960284707,
+            "2024_06_28_19_01_25": -0.4422420250090795,
+            "2024_06_28_19_20_09": -0.4422420250090795,
+            "2024_06_28_19_30_57": -0.4372981691679527,
+            "2024_06_28_19_45_02": -0.2588409089950673
+          },
+          "paired_scene_interval_95_pp": [
+            -0.6906832166503479,
+            -0.05668659952496805
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.29068103873854056,
+            "2024_06_28_18_48_16": -0.9788042270311621,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 0.0,
+            "2024_06_28_19_30_57": -0.02471927920563388,
+            "2024_06_28_19_45_02": -0.9170055800700609
+          },
+          "positive_scenes": 0
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": -0.5776100359980312,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.6921322983956528,
+            "2024_06_28_18_48_16": -0.2727546453302708,
+            "2024_06_28_19_01_25": -0.6931320431976374,
+            "2024_06_28_19_20_09": -0.720031835801656,
+            "2024_06_28_19_30_57": -0.6648036658079732,
+            "2024_06_28_19_45_02": -0.42280572745499684
+          },
+          "paired_scene_interval_95_pp": [
+            -1.299822405612004,
+            0.019559765178669863
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.004998724009922739,
+            "2024_06_28_18_48_16": -2.1018869893368333,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 0.1344989630200928,
+            "2024_06_28_19_30_57": -0.14164188694832092,
+            "2024_06_28_19_45_02": -1.351631578713203
+          },
+          "positive_scenes": 1
+        }
+      }
+    },
+    "snow": {
+      "A1": {
+        "contrasts": {
+          "base_pp": 0.033274426921394706,
+          "ordinary_best_pp": -0.060220297079062846,
+          "ordinary_full_pp": 2.8372515669849676,
+          "ordinary_matched_pp": -0.060220297079062846,
+          "random_mean_pp": 0.20099396278597936,
+          "random_per_seed_pp": {
+            "A4_A1_20261201": 0.06317381282738666,
+            "A4_A1_20261202": 0.14869696855940617,
+            "A4_A1_20261203": 0.39111110697113105
+          }
+        },
+        "false_positive_budget": 16.95,
+        "false_positive_change": 2,
+        "matching_checks": {
+          "A4_A1_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A1_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A1_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A1_matched": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A1_20261201": true,
+          "A4_A1_20261202": true,
+          "A4_A1_20261203": true,
+          "A5_A1_matched": true
+        },
+        "net_recovered": 2,
+        "opportunity_fraction": 0.2465753424657534,
+        "opportunity_scarce": false,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "scene_robustness"
+        ],
+        "status": "stop_current_route",
+        "strongest_A5_arm": "A5_A1_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": -0.04581155407965021,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.054973864895580246,
+            "2024_06_28_18_48_16": 0.2591103162621501,
+            "2024_06_28_19_01_25": -0.11984687197550485,
+            "2024_06_28_19_20_09": -0.21095773971041112,
+            "2024_06_28_19_30_57": -0.07134357963254559,
+            "2024_06_28_19_45_02": -0.0768575845260095
+          },
+          "paired_scene_interval_95_pp": [
+            -0.7130280557376447,
+            0.42665871370953096
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": 0.0,
+            "2024_06_28_18_48_16": -1.5704209057886516,
+            "2024_06_28_19_01_25": 0.324365035399623,
+            "2024_06_28_19_20_09": 0.7799193740741543,
+            "2024_06_28_19_30_57": 0.08184857368482668,
+            "2024_06_28_19_45_02": 0.10941859815214627
+          },
+          "positive_scenes": 4
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": 0.16192767608447886,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.26199771970022284,
+            "2024_06_28_18_48_16": 0.2540771048529621,
+            "2024_06_28_19_01_25": 0.13041020380977103,
+            "2024_06_28_19_20_09": 0.038329336486543755,
+            "2024_06_28_19_30_57": 0.11432219998642808,
+            "2024_06_28_19_45_02": 0.17242949167094537
+          },
+          "paired_scene_interval_95_pp": [
+            -0.14092506398236537,
+            0.4647804161513231
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.33842254199424104,
+            "2024_06_28_18_48_16": -0.2988194677579372,
+            "2024_06_28_19_01_25": 0.319515037458018,
+            "2024_06_28_19_20_09": 0.7799193740741543,
+            "2024_06_28_19_30_57": 0.39995505657473274,
+            "2024_06_28_19_45_02": 0.10941859815214627
+          },
+          "positive_scenes": 4
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": 0.21649094982045192,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.22386668169564458,
+            "2024_06_28_18_48_16": 0.14017451093441693,
+            "2024_06_28_19_01_25": 0.23848813728734158,
+            "2024_06_28_19_20_09": 0.2658427435997844,
+            "2024_06_28_19_30_57": 0.2186576767452948,
+            "2024_06_28_19_45_02": 0.21191594866022925
+          },
+          "paired_scene_interval_95_pp": [
+            0.08295637950423188,
+            0.386617115217323
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": 0.17961229044448856,
+            "2024_06_28_18_48_16": 0.5980731442506269,
+            "2024_06_28_19_01_25": 0.10650501248600364,
+            "2024_06_28_19_20_09": -0.03026801907621035,
+            "2024_06_28_19_30_57": 0.20565731519623753,
+            "2024_06_28_19_45_02": 0.23936595562156526
+          },
+          "positive_scenes": 5
+        }
+      },
+      "A2": {
+        "contrasts": {
+          "base_pp": 0.1874151592463562,
+          "ordinary_best_pp": -0.6068272052690418,
+          "ordinary_full_pp": 0.8838358111776188,
+          "ordinary_matched_pp": -0.6068272052690418,
+          "random_mean_pp": -0.09020282170252614,
+          "random_per_seed_pp": {
+            "A4_A2_20261201": 0.15613690703723648,
+            "A4_A2_20261202": -0.19413026513870335,
+            "A4_A2_20261203": -0.23261510700611154
+          }
+        },
+        "false_positive_budget": 16.95,
+        "false_positive_change": 9,
+        "matching_checks": {
+          "A4_A2_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A2_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A2_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A2_matched": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A2_20261201": true,
+          "A4_A2_20261202": true,
+          "A4_A2_20261203": true,
+          "A5_A2_matched": true
+        },
+        "net_recovered": 11,
+        "opportunity_fraction": 0.2465753424657534,
+        "opportunity_scarce": false,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "scene_robustness"
+        ],
+        "status": "stop_current_route",
+        "strongest_A5_arm": "A5_A2_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": 0.4783521411015048,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.6557023300461161,
+            "2024_06_28_18_48_16": 0.30181398620950334,
+            "2024_06_28_19_01_25": 0.5084259967211686,
+            "2024_06_28_19_20_09": 0.4180386945069749,
+            "2024_06_28_19_30_57": 0.5719954044761508,
+            "2024_06_28_19_45_02": 0.41413643464911515
+          },
+          "paired_scene_interval_95_pp": [
+            0.00906180224110982,
+            0.9637150582462516
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.40839880362155156,
+            "2024_06_28_18_48_16": 1.3610429155615122,
+            "2024_06_28_19_01_25": 0.3279828630031858,
+            "2024_06_28_19_20_09": 0.7799193740741543,
+            "2024_06_28_19_30_57": 0.01013582422827497,
+            "2024_06_28_19_45_02": 0.7994306733634531
+          },
+          "positive_scenes": 5
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": -0.029996586876523068,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.3824723721516342,
+            "2024_06_28_18_48_16": -0.15592710953150615,
+            "2024_06_28_19_01_25": 0.02812196937008409,
+            "2024_06_28_19_20_09": -0.19197977906665856,
+            "2024_06_28_19_30_57": -0.05015613579756106,
+            "2024_06_28_19_45_02": -0.19251083838513097
+          },
+          "paired_scene_interval_95_pp": [
+            -0.8925837427534068,
+            0.6325742122680668
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -2.0923413820173096,
+            "2024_06_28_18_48_16": 0.5996560263983923,
+            "2024_06_28_19_01_25": -0.32058936810955885,
+            "2024_06_28_19_20_09": 0.7799193740741543,
+            "2024_06_28_19_30_57": 0.07080115772866691,
+            "2024_06_28_19_45_02": 0.7825746706665164
+          },
+          "positive_scenes": 4
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": -0.028219104439293357,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.033075666133859725,
+            "2024_06_28_18_48_16": 0.02520473420126166,
+            "2024_06_28_19_01_25": -0.01297267780032314,
+            "2024_06_28_19_20_09": 0.03273533223313123,
+            "2024_06_28_19_30_57": -0.04227514511567705,
+            "2024_06_28_19_45_02": -0.20508253628801257
+          },
+          "paired_scene_interval_95_pp": [
+            -0.28947661583213424,
+            0.33744978863992675
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.33469295730505877,
+            "2024_06_28_18_48_16": -0.2953382976420684,
+            "2024_06_28_19_01_25": -0.10445123763414443,
+            "2024_06_28_19_20_09": -0.3329912878014163,
+            "2024_06_28_19_30_57": 0.04206109894262511,
+            "2024_06_28_19_45_02": 0.8560980548043027
+          },
+          "positive_scenes": 2
+        }
+      },
+      "A3": {
+        "contrasts": {
+          "base_pp": -0.019183172160715856,
+          "ordinary_best_pp": -0.2455803651944919,
+          "ordinary_full_pp": 0.7466199605222741,
+          "ordinary_matched_pp": -0.2455803651944919,
+          "random_mean_pp": -0.16859868450573146,
+          "random_per_seed_pp": {
+            "A4_A3_20261201": -0.2509611759224555,
+            "A4_A3_20261202": -0.12787154567050862,
+            "A4_A3_20261203": -0.12696333192423737
+          }
+        },
+        "false_positive_budget": 16.95,
+        "false_positive_change": 4,
+        "matching_checks": {
+          "A4_A3_20261201": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A3_20261202": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A4_A3_20261203": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          },
+          "A5_A3_matched": {
+            "amplitude_ratio": true,
+            "coverage_sites": true,
+            "coverage_sources": true,
+            "stride_2_coverage_sites": true,
+            "stride_4_coverage_sites": true,
+            "stride_8_coverage_sites": true
+          }
+        },
+        "matching_pass": {
+          "A4_A3_20261201": true,
+          "A4_A3_20261202": true,
+          "A4_A3_20261203": true,
+          "A5_A3_matched": true
+        },
+        "net_recovered": 4,
+        "opportunity_fraction": 0.0958904109589041,
+        "opportunity_scarce": false,
+        "passes_full_gate": false,
+        "reasons": [
+          "base_pp",
+          "random_mean_pp",
+          "ordinary_best_pp",
+          "scene_robustness"
+        ],
+        "status": "stop_current_route",
+        "strongest_A5_arm": "A5_A3_matched",
+        "versus_A0": {
+          "equal_scene_mean_pp": -0.06960842771709667,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.03373039973821292,
+            "2024_06_28_18_48_16": -0.4453399311848834,
+            "2024_06_28_19_01_25": -0.083530113260516,
+            "2024_06_28_19_20_09": -0.083530113260516,
+            "2024_06_28_19_30_57": 0.37152253131535035,
+            "2024_06_28_19_45_02": -0.14304254017380202
+          },
+          "paired_scene_interval_95_pp": [
+            -1.1295376836138467,
+            0.9045245448109185
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.2489985676115154,
+            "2024_06_28_18_48_16": 1.809049089621837,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 0.0,
+            "2024_06_28_19_30_57": -2.2752632228793317,
+            "2024_06_28_19_45_02": 0.2975621345664301
+          },
+          "positive_scenes": 2
+        },
+        "versus_A5": {
+          "equal_scene_mean_pp": 0.10581364660829588,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": 0.3163810246615739,
+            "2024_06_28_18_48_16": -0.11119680143575579,
+            "2024_06_28_19_01_25": 0.12697637592995506,
+            "2024_06_28_19_20_09": 0.12697637592995506,
+            "2024_06_28_19_30_57": 0.12697637592995506,
+            "2024_06_28_19_45_02": 0.04876852863409198
+          },
+          "paired_scene_interval_95_pp": [
+            -0.40833841574916124,
+            0.5964489544274818
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.9470232436580943,
+            "2024_06_28_18_48_16": 1.1908658868285542,
+            "2024_06_28_19_01_25": 0.0,
+            "2024_06_28_19_20_09": 0.0,
+            "2024_06_28_19_30_57": 0.0,
+            "2024_06_28_19_45_02": 0.3910392364793154
+          },
+          "positive_scenes": 2
+        },
+        "versus_random": {
+          "equal_scene_mean_pp": -0.1809608705499889,
+          "leave_one_scene_out_mean_pp": {
+            "2024_06_28_17_45_09": -0.1321165738009789,
+            "2024_06_28_18_48_16": -0.5703218306749569,
+            "2024_06_28_19_01_25": -0.17390437327337124,
+            "2024_06_28_19_20_09": -0.1508989091935426,
+            "2024_06_28_19_30_57": 0.23789959991587964,
+            "2024_06_28_19_45_02": -0.29642313627296346
+          },
+          "paired_scene_interval_95_pp": [
+            -1.1784774869668713,
+            0.761978190081166
+          ],
+          "per_scene_pp": {
+            "2024_06_28_17_45_09": -0.42518235429503903,
+            "2024_06_28_18_48_16": 1.7658439300748512,
+            "2024_06_28_19_01_25": -0.21624335693307728,
+            "2024_06_28_19_20_09": -0.3312706773322205,
+            "2024_06_28_19_30_57": -2.2752632228793317,
+            "2024_06_28_19_45_02": 0.3963504580648838
+          },
+          "positive_scenes": 2
+        }
+      }
+    }
+  }
+}
