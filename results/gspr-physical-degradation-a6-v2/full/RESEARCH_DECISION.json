@@ -1,0 +1,131 @@
+{
+  "a6d_vs_c1_input": {
+    "a0_effective_hard_points": 251672030,
+    "cap_optical_depth": 1.6094379124341003,
+    "detector_comparison_evaluated": true,
+    "gain_cap_fraction": 0.04465537151665205,
+    "identical_to_uniform_fraction": 3.9734252550829745e-09,
+    "maximum_gain": 25,
+    "mean_absolute_difference_vs_uniform": 0.11490550809309903,
+    "saturated_fraction": 0.0,
+    "uncapped_unsaturated_fraction": 0.955344628483348,
+    "uniform_gain": 5.041703165491552,
+    "uniform_saturated_fraction": 0.7534730736665493
+  },
+  "contract": "42cc25350e97fdf7819b4df4be97c7e6b23b2d4023c1dcdd2e0ff83e3302b2a0",
+  "control_comparison_pp": {
+    "A6b_vs_C2": 0.8927522334491234,
+    "A6d_vs_C1": 0.9444753171008125
+  },
+  "delta_pp": {
+    "A6a": 1.2918884967813238,
+    "A6b": 0.897524364445923,
+    "A6c": 2.1318515582999797,
+    "A6d": 1.1903306542001446
+  },
+  "eligible": [
+    "A6a",
+    "A6c",
+    "A6d"
+  ],
+  "extra_value": {
+    "A6b_vs_C2": true,
+    "A6d_vs_C1": true
+  },
+  "frame_count": 1980,
+  "full_variants": [
+    "A0",
+    "Clean",
+    "A6a",
+    "A6b",
+    "A6c",
+    "A6d",
+    "C1",
+    "C2"
+  ],
+  "geometry_sparsification_encoding": "NOT_TESTED_BY_A6",
+  "interaction_pp": -0.05756130292726702,
+  "mode": "full",
+  "next_action": "FULL_DEVELOPMENT_VALIDATION_COMPLETE",
+  "paired_scene_intervals": {
+    "A6a": {
+      "interval95_pp": [
+        0.9184422979781826,
+        2.1617969700972473
+      ],
+      "valid_draws": 2000
+    },
+    "A6b": {
+      "interval95_pp": [
+        -0.7122446608534233,
+        1.4545826086851525
+      ],
+      "valid_draws": 2000
+    },
+    "A6b_vs_C2": {
+      "interval95_pp": [
+        -0.7331135313807619,
+        1.4750913738448244
+      ],
+      "valid_draws": 2000
+    },
+    "A6c": {
+      "interval95_pp": [
+        0.7493960588948415,
+        2.572847945516421
+      ],
+      "valid_draws": 2000
+    },
+    "A6d": {
+      "interval95_pp": [
+        0.9893583286193297,
+        1.9129746141285782
+      ],
+      "valid_draws": 2000
+    },
+    "A6d_vs_C1": {
+      "interval95_pp": [
+        0.45706867199559686,
+        2.272838567222504
+      ],
+      "valid_draws": 2000
+    },
+    "C1": {
+      "interval95_pp": [
+        -0.6756132659752742,
+        0.712353833745704
+      ],
+      "valid_draws": 2000
+    },
+    "C2": {
+      "interval95_pp": [
+        -0.0231231592942302,
+        0.05572135908771244
+      ],
+      "valid_draws": 2000
+    },
+    "Clean": {
+      "interval95_pp": [
+        11.982774211063106,
+        27.646982269329126
+      ],
+      "valid_draws": 2000
+    },
+    "interaction": {
+      "interval95_pp": [
+        -0.3508942721666125,
+        0.26198507309854296
+      ],
+      "valid_draws": 2000
+    }
+  },
+  "rule": "Pilot: >=1.0 pp over A0; A6d also needs >=0.5 pp over C1. A6c carries its component arms.",
+  "screening_scope": "A6 interventions on the current frozen detector and SCOR-W-Fog validation only",
+  "threshold_class": {
+    "A6a": "candidate",
+    "A6b": "limited",
+    "A6c": "candidate",
+    "A6d": "candidate"
+  },
+  "threshold_units": "AP70 percentage points"
+}
