@@ -1,0 +1,31 @@
+{
+  "apparent_geometry_increment_larger": false,
+  "automatic_training": false,
+  "contract": "e09972a2e76b6bd2a3d19b2bda3ffc4f26fd323972da941463d40ba557afb5e1",
+  "frozen_GSPR_signal": {
+    "A6a": false,
+    "A6d": false
+  },
+  "mode": "pilot",
+  "optical_comparability": {
+    "C3": {
+      "mean_absolute_delta_error": 0.42229353401066705,
+      "passed": false,
+      "saturation_fraction_gap": 0.027011301988000273
+    },
+    "C4": {
+      "mean_absolute_delta_error": 0.3801237986962503,
+      "passed": false,
+      "saturation_fraction_gap": 0.03805274487146119
+    },
+    "C5": {
+      "mean_absolute_delta_error": 0.0083005257199259,
+      "passed": true,
+      "saturation_fraction_gap": 0.0
+    }
+  },
+  "path_beyond_simple_controls": false,
+  "retain_direction_one_for_independent_recheck": false,
+  "stable_geometry_signal": false,
+  "unverified_physical_gap_attribution": true
+}

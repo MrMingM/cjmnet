@@ -27,7 +27,8 @@ def frame(runtime, dataset, key, inputs, calibration, cfg, probe, smoke=False):
     gain = dataset.cfg['gain_max']
     arms, reports, effects, features, intensity = {}, {}, {}, {}, {}
     bases, raw_zero, ref_before, ref_clear, frozen = {}, None, None, None, None
-    names = ('G0', 'G1', 'Clean', *(x for x in MAIN if x not in ('G0', 'G1', 'Clean')), *(PROBES if probe else ()))
+    # Probe comparisons need both reference observations before any intervention.
+    names = ('G0', 'Clean', *(x for x in MAIN if x not in ('G0', 'Clean')), *(PROBES if probe else ()))
     check = Comparison(gt, runtime.pre.lidar_range[:3], runtime.pre.voxel_size, runtime.pre.grid_size, runtime.anchor_xy) if probe else None
     truth_counts = np.zeros(len(gt), dtype=int)
     cap_audit = {}

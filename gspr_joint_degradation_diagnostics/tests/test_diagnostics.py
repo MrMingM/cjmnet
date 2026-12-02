@@ -96,21 +96,28 @@ class GeometryAndIntensity(unittest.TestCase):
                 used.append(options['fixed'])
             result = metric()
             result['matches'] = {q: {k: v for k, v in row.items() if k != 'pairs'} for q, row in result['matches'].items()}
-            return dict(result, boxes=[], scores=[], output_tensor_hashes={}), {}, stage_tag
+            trace = None
+            if options.get('capture'):
+                slot, = slots
+                features = slot.features['voxel_features'][:, 0]
+                trace = dict(coords=np.pad(slot.features['voxel_coords'], ((0, 0), (1, 0))),
+                             features={'pillar_vfe': features}, point_ids=slot.ids.ravel(),
+                             origins=np.concatenate(origins), point_xy=features[:, :2], point_values=features[:, 2:])
+            return dict(result, boxes=[], scores=[], output_tensor_hashes={}), trace, stage_tag
 
         dataset = SimpleNamespace(cfg={'gain_max': 25, 'point_box_tolerance_m': 1e-6},
                                   fixed_gt=lambda files, active, ego: (roi, ['a']), audit_historical_gt=lambda *args: 'fixture')
         pre = SimpleNamespace(lidar_range=[0, 0, -1, 16, 16, 2], voxel_size=[1, 1, 3], grid_size=np.array([16, 16, 1]), max_voxels=16)
         runtime = SimpleNamespace(pre=pre, predict=predict, anchor_xy=None)
-        comparison = SimpleNamespace(compare=lambda *a, **k: {'point_support': {}, 'stages': {}})
         calibration = {'C3': {'gain': 1.1}, 'C4': [None], 'C5': [0, 1], 'histogram_intensity': [0, 1], 'distance_edges_m': [0]}
         with (patch('gspr_joint_degradation_diagnostics.scorw_geometry.pipeline.load_full', return_value=record),
               patch('gspr_joint_degradation_diagnostics.scorw_geometry.pipeline.voxel_input', side_effect=voxel_impl),
-              patch('gspr_joint_degradation_diagnostics.scorw_geometry.pipeline.Comparison', return_value=comparison),
               patch('gspr_joint_degradation_diagnostics.scorw_geometry.pipeline.false_positive_transitions', return_value={'new': 0, 'removed': 0})):
             out = physical_frame(runtime, dataset, ('s', '1'), ({'2': {}}, ['2'], [0]*6), calibration, config(), True, True)
         self.assertTrue(set(PROBES) <= out['arms'].keys())
         self.assertEqual(len(used), 2)
+        self.assertEqual(out['feature']['G1']['vs_Clean']['point_support']['reference'], len(record.cloud.clean))
+        self.assertEqual(out['feature']['G1']['vs_G0']['point_support']['reference'], len(record.cloud.fog))
         self.assertEqual(out['provenance']['G3'][0]['restored_from_replacement'], 1)
         self.assertEqual(out['provenance']['G4'][0]['restored_from_no_output'], 1)
 
