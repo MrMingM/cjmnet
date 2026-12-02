@@ -1,0 +1,66 @@
+{
+  "by_weather": {
+    "fog": {
+      "advice": [
+        "当前 A7 干预收益低于 0.5 个百分点，降低这条实现路线的优先级。",
+        "本轮全量或新模块投入的证据有限。"
+      ],
+      "checks": {
+        "combined_gain": false,
+        "fp_budget": false,
+        "leave_one_scene_out": false,
+        "positive_net_recovery": false,
+        "protection_and_repeat": true,
+        "scene_support": false,
+        "specificity": true
+      },
+      "eligible": false,
+      "full_experiments": [],
+      "leave_one_scene_out_pp": {
+        "2024_06_28_17_45_09": -4.990265753049111,
+        "2024_06_28_18_48_16": -5.307137390087258,
+        "2024_06_28_19_01_25": -7.445140364513342,
+        "2024_06_28_19_20_09": -5.806315863880279,
+        "2024_06_28_19_30_57": -5.838021799224119,
+        "2024_06_28_19_45_02": -4.983220023775569
+      }
+    },
+    "snow": {
+      "advice": [
+        "优先核查邻车编码和跨车传输路径。",
+        "本轮全量或新模块投入的证据有限。"
+      ],
+      "checks": {
+        "combined_gain": true,
+        "fp_budget": false,
+        "leave_one_scene_out": true,
+        "positive_net_recovery": true,
+        "protection_and_repeat": true,
+        "scene_support": true,
+        "specificity": true
+      },
+      "eligible": false,
+      "full_experiments": [],
+      "leave_one_scene_out_pp": {
+        "2024_06_28_17_45_09": 7.04177189785179,
+        "2024_06_28_18_48_16": 6.689385904604555,
+        "2024_06_28_19_01_25": 8.729200754012833,
+        "2024_06_28_19_20_09": 7.449534192319596,
+        "2024_06_28_19_30_57": 6.962938976817212,
+        "2024_06_28_19_45_02": 7.566864064971934
+      }
+    }
+  },
+  "contract": "ebe8c80a6a70412cdcd7d3089d6d19fd14bdea48107efb38cf59f61e5c86be19",
+  "deployment": "ideal paired Clean and annotation protection only",
+  "mode": "exploratory_full",
+  "threshold": {
+    "config": {
+      "control_min_pp": 0.5,
+      "fp_rate_budget": 0.05,
+      "full_min_pp": 1.0,
+      "minimum_positive_scenes": 4
+    },
+    "scene_interval": "paired scene resampling of the scene-equal mean; within-scene historical frame order"
+  }
+}
