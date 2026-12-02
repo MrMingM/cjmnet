@@ -1,0 +1,12 @@
+{
+  "split": "validate",
+  "pairs": [
+    {
+      "frame": ["fog", "SCENE", "VEHICLE", "TIMESTAMP"],
+      "clean": {"path": "clean/validate/SCENE/VEHICLE/TIMESTAMP.pcd", "sha256": "REPLACE_WITH_VERIFIED_DIGEST"},
+      "weather": {"path": "fog/validate/SCENE/VEHICLE/TIMESTAMP.pcd", "sha256": "REPLACE_WITH_VERIFIED_DIGEST"},
+      "clean_yaml": {"path": "clean/validate/SCENE/VEHICLE/TIMESTAMP.yaml", "sha256": "REPLACE_WITH_VERIFIED_DIGEST"},
+      "weather_yaml": {"path": "fog/validate/SCENE/VEHICLE/TIMESTAMP.yaml", "sha256": "REPLACE_WITH_VERIFIED_DIGEST"}
+    }
+  ]
+}

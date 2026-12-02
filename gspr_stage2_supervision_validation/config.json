@@ -1,0 +1,22 @@
+{
+  "seed": 20261017,
+  "point_weight": 0.1,
+  "learning_rate": 0.0002,
+  "batch_size": 8,
+  "workers": 16,
+  "pilot_epochs": 3,
+  "smoke_frames": 16,
+  "source_samples_per_cloud": 256,
+  "retained_xyz_match_min": 0.80,
+  "added_xyz_match_max": 0.20,
+  "supervised_gradient_ratio_min": 0.00001,
+  "supervised_gradient_ratio_max": 10.0,
+  "point_histogram_bins": 1000,
+  "train_root": "/data/cjm/datasets/v2xr-official-train-v2",
+  "historical_root": "/data/cjm/datasets/logs/gspr-e01-formal-warmup-v1/E1",
+  "models": {
+    "M0": {"recipe": "T0", "weather_counts": [4, 3, 0], "weight": "7c75ddef20d3042c27f57f07f9f3366f86d9758bcbab5a5e1730aec2bb00c1c6"},
+    "M1": {"recipe": "T1", "weather_counts": [3, 3, 1], "weight": "8dac5a2dbb143aeaeb6feffe578b8459ea4e2a6a5de4c49e9247d3c4c4cf6e2f"},
+    "M2": {"recipe": "T2", "weather_counts": [3, 2, 2], "weight": "66329b532a9a19f85a471f4261e5be0e0445db91ae59a0214106ed93e03c1547"}
+  }
+}
