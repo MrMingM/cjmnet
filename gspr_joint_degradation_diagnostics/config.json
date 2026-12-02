@@ -1,0 +1,21 @@
+{
+  "seed": 20261202,
+  "v2xr_probes_per_scene": 5,
+  "scorw_probes": 30,
+  "scene_bootstrap_samples": 2000,
+  "distance_m": [0, 20, 40, 60, 80, 120],
+  "point_counts": [0, 1, 3, 10, 30, 100],
+  "boundary_distance_m": [0, 0.4, 0.8, 1.6, 3.2, 6.4],
+  "contrast_pairs_per_vehicle": 256,
+  "near_target_fp_distance_m": 3,
+  "control_distance_m": [0, 10, 20, 30, 40, 60, 80, 120],
+  "intensity_histogram_bins": 1024,
+  "intensity_control_saturation_budget": 0.01,
+  "intensity_control_max_mean_delta_error": 0.025,
+  "intensity_control_max_saturation_gap": 0.02,
+  "ap_limited_pp": 0.5,
+  "ap_recheck_pp": 1.0,
+  "ap_priority_pp": 2.0,
+  "fp_rate_budget": 0.05,
+  "scene_positive_fraction": 0.6666666666666666
+}
