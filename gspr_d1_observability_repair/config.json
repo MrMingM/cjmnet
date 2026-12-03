@@ -1,0 +1,11 @@
+{
+  "identity": {"center_m": 0.25, "size_relative": 0.15, "angle_deg": 8, "bev_iou": 0.85, "ambiguity_iou": 0.08},
+  "sparse_ratio_report": 0.70,
+  "reliability_threshold": 0.65,
+  "smoke_frames": 6,
+  "minimum_detection_effect_pp": 0.5,
+  "gpu_idle_vram_mib": 256,
+  "coverage_bins": {"distance_m": 10, "length_m": 1, "width_m": 0.5, "noise_fraction": 0.2, "minimum_per_class": 30},
+  "bootstrap_samples": 2000,
+  "seed": 20261016
+}
