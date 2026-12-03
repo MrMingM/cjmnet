@@ -1,0 +1,17 @@
+{
+  "seed": 20261017,
+  "epochs": 3,
+  "batch_size": 8,
+  "learning_rate": 0.0002,
+  "module_learning_rate": 0.002,
+  "smoke_frames": 16,
+  "feedback_gains": [0.0, 0.25, 0.5, 1.0],
+  "high_uncertainty": 0.20,
+  "reliable_min": 0.65,
+  "centroid_evidence_min": 0.1,
+  "valid_bn_train_frames": 16,
+  "matching_distance_m": [0, 20, 40, 60, 100],
+  "matching_density": [1, 3, 6, 21, 32],
+  "matching_uncertainty": [0, 0.2, 0.35, 0.5, 0.75, 1.0],
+  "matching_reliability": [0, 0.2, 0.4, 0.55, 0.7, 0.85, 1.0]
+}
