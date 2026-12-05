@@ -1,0 +1,26 @@
+{
+  "files": {
+    "gspr_center_reconstruction_mechanism_c/EXPERIMENT_PROTOCOL.md": "3cf326ccb25d93adfd84ed007a81fed72894cc90a639f4969528e6f065a6f2ad",
+    "gspr_center_reconstruction_mechanism_c/README.md": "b47f6ad3d17f8caefd6e55f4d0147c8f96400abd1667ad6c3397c14c4d8acba9",
+    "gspr_center_reconstruction_mechanism_c/__init__.py": "990e5ab1f48b96a00a0f5891506de5aba2b02845f6fa9e962b0634a7816ab384",
+    "gspr_center_reconstruction_mechanism_c/analyze.py": "1d323b3b64063f0cf34a3c254177c08c539b1879955505febf3fc14532bddc76",
+    "gspr_center_reconstruction_mechanism_c/c1_foreground.py": "46e26b5d2e8044c339ca8dea204ed50c9b01190167ecf2d617a5885c678aeda4",
+    "gspr_center_reconstruction_mechanism_c/c2_amplitude.py": "a029c562fd096cfe7ec4bb5191f79b586d8c2930cfc6404423f68c9e2ecfc9ca",
+    "gspr_center_reconstruction_mechanism_c/c3_teacher_alignment.py": "71077ee6d851d4a6968cbbe7adb055f5a8818caaf8e0c58fe250789e0c7e7405",
+    "gspr_center_reconstruction_mechanism_c/c4_protection.py": "2b14751ec9a55da58dd40c9110dc9707ec8139b64ab76a29d41fe53135b5d4a5",
+    "gspr_center_reconstruction_mechanism_c/common.py": "6a633a661b23c307f0fd3a7888d68dff26b6e86397961e83fcb37a44a4eaada6",
+    "gspr_center_reconstruction_mechanism_c/conclusions.py": "d6c33ff1c905d970cede1a160dbd5f562e3657b83ee8386dbc0392f0c5a8ad43",
+    "gspr_center_reconstruction_mechanism_c/config.json": "87e5ce817e1cb7fe0aaecb4968728408722dbcc74f30a4a834b8d61bceaed98b",
+    "gspr_center_reconstruction_mechanism_c/delivery.py": "fbe2efcca9e64553d29b42e4061ac016fc05b0dd7703496a407e9f4159fe6823",
+    "gspr_center_reconstruction_mechanism_c/evaluate.py": "cbba15ec8a668ea51d6ef108db4d0d41f60783ba5727338e9c5ce679e7fa862d",
+    "gspr_center_reconstruction_mechanism_c/frozen_adapter.py": "7ca514d7690e184322597fbbd9234dcd118988119815a58279abb89c8949c795",
+    "gspr_center_reconstruction_mechanism_c/frozen_operators.py": "d8d1dfa4e12dcf791ad1a9243967f9be2ec59dba0f906480939e96fb20076102",
+    "gspr_center_reconstruction_mechanism_c/preflight.py": "c51ce255e2908f9e10aacf0dc5dfc5d9e4f5055e64d74d17beee88ce33ed55d2",
+    "gspr_center_reconstruction_mechanism_c/run_all.sh": "90831863665940a0a28cc93a66ff98174204b5d2c679369eb2b899ecf15350f6",
+    "gspr_center_reconstruction_mechanism_c/scheduler.py": "5d509102eeff060725f46f5044c0a423bd9bc4290b9eb56b2d51782376ab3520",
+    "gspr_center_reconstruction_mechanism_c/spatial.py": "3fd640997824278d925a36b8cde52655a6e1bac4ffbfdb1a01d1f28f50200a95",
+    "gspr_center_reconstruction_mechanism_c/tests/test_frozen.py": "f229d44daa6a0a56f2e1002068412e1dd00f10dcb6fb7fdc18f0809763ea3657",
+    "gspr_center_reconstruction_mechanism_c/tests/test_pipeline.py": "3bf3e43ed46263846a02166b982ade41bd556aaca70c5abe04729fe969df22cf",
+    "gspr_center_reconstruction_mechanism_c/vote_scatter.py": "b502e3042b065cfded7c029d47500f6017cc3412fa6276fb54ccbd6b2a6e86d1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "historical_source": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+  "frames": 180,
+  "scenes": 6,
+  "targets_per_weather": 1200,
+  "smoke_per_scene": 1,
+  "baseline_atol": 0.00002,
+  "baseline_rtol": 0.00001,
+  "baseline_ap_tolerance_pp": 0.00001,
+  "mass_floor": 0.0001,
+  "safety_foreground_threshold": 0.20,
+  "feedback_relative_floor": 0.0001,
+  "feedback_weak_fraction": 0.10,
+  "effective_residual_thresholds": [0.001, 0.01, 0.05]
+}
