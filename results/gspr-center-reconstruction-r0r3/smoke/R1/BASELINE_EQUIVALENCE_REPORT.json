@@ -1,0 +1,21 @@
+{
+  "atol": 2e-05,
+  "contract": "a0b76e43e28b071a4c9dc62f1c19b41d2b353755d9d830dd042e313cee0a189b",
+  "rtol": 1e-05,
+  "tests": {
+    "M0": true,
+    "original_S1": true,
+    "real_input_edge_cases": {
+      "actual_frame": [
+        "2024_06_26_20_18_14",
+        "000202"
+      ],
+      "clean_self_pair_zero_missing": true,
+      "ego_id": "200",
+      "naturally_single": false,
+      "original_sources": 3,
+      "single_ego_forward": true,
+      "source": "real Train ego isolated from the actual successful item"
+    }
+  }
+}

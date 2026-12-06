@@ -1,0 +1,1118 @@
+{
+  "activation_ramp": [
+    0,
+    0.5,
+    1,
+    1,
+    1,
+    1
+  ],
+  "c14_source": "2228f5b347267ed886b0f7dd1d6ddb8fd14e76ab6e0724306ae19e4ef2694fa0",
+  "c2": {
+    "contract": "37e742ed36fc2b131dd8f7d8491648fbd9460f60a8d0409c3f38a21fc5c80f6d",
+    "index": "1736e0298122564a3ad2ffe01c20e6ca0b04afcc5129476a6a757b727e3d04da",
+    "path": "/home/cjm/cjm_logs/gspr_center_reconstruction_mechanism_c/C2/M2"
+  },
+  "config": {
+    "batch_size": 8,
+    "c14_source": "2228f5b347267ed886b0f7dd1d6ddb8fd14e76ab6e0724306ae19e4ef2694fa0",
+    "calibration_frames": 32,
+    "calibration_seed": 20261018,
+    "channel_scale": [
+      0.7940331697463989,
+      0.708158552646637,
+      0.25,
+      0.8428687453269958,
+      0.9768251180648804,
+      0.9180023670196533,
+      0.8556437492370605,
+      0.6634039878845215,
+      0.25,
+      0.5952985882759094,
+      0.25,
+      0.9222204685211182,
+      0.27070778608322144,
+      0.7000669240951538,
+      0.7300037145614624,
+      1.0925967693328857,
+      1.5076380968093872,
+      1.0040531158447266,
+      0.891942024230957,
+      0.25,
+      0.25,
+      0.9285463690757751,
+      0.8946541547775269,
+      0.2551838457584381,
+      0.26756757497787476,
+      0.8550480604171753,
+      0.8721973896026611,
+      0.33532777428627014,
+      0.3204338252544403,
+      0.6304320096969604,
+      0.9469670653343201,
+      0.8041340112686157,
+      0.25,
+      0.25,
+      0.25,
+      0.29689645767211914,
+      0.8753029704093933,
+      1.060365915298462,
+      0.25,
+      0.25,
+      1.2031440734863281,
+      0.625372588634491,
+      0.6108909249305725,
+      0.8515663743019104,
+      0.25,
+      1.4061200618743896,
+      0.3469412326812744,
+      0.7686259746551514,
+      0.9142408967018127,
+      0.8487524390220642,
+      0.9550912380218506,
+      0.6516880989074707,
+      0.9473695755004883,
+      1.4399514198303223,
+      0.6749708652496338,
+      0.25,
+      0.25,
+      0.8879851698875427,
+      1.401295781135559,
+      0.5783294439315796,
+      0.7325197458267212,
+      0.6029469966888428,
+      0.703071653842926,
+      0.7564790844917297
+    ],
+    "distance_quantile": 0.99,
+    "draw_order": [
+      "fog",
+      "fog",
+      "snow",
+      "snow",
+      "clean",
+      "clean",
+      "clean"
+    ],
+    "epochs": 6,
+    "epsilon": 0.0001,
+    "equivalence_atol": 2e-05,
+    "equivalence_rtol": 1e-05,
+    "foreground_prior": 0.05,
+    "foreground_weight": 0.1,
+    "geometry_seed_offset": 137,
+    "gpu_idle_vram_mib": 1024,
+    "height": 100,
+    "initial_gain": 0.25,
+    "learning_rate": 0.0002,
+    "low_foreground_probability": 0.2,
+    "m03_source": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+    "module_learning_rate": 0.002,
+    "offset_m": 3.0,
+    "offset_weight": 0.5,
+    "origin_xy": [
+      -140.8,
+      -40.0
+    ],
+    "parity_frames_per_scene": 1,
+    "pilot_frames": 180,
+    "pilot_targets": 1200,
+    "point_weight": 0.1,
+    "quality_quantile_fallback": 0.8,
+    "recipe": "T2",
+    "reconstruction_weight": 0.1,
+    "residual_levels": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "seed": 20261017,
+    "smoke_frames": 32,
+    "smoke_indices": [
+      0,
+      260,
+      521,
+      782,
+      1042,
+      1303,
+      1564,
+      1824,
+      2085,
+      2346,
+      2607,
+      2867,
+      3128,
+      3389,
+      3649,
+      3910,
+      4171,
+      4432,
+      4692,
+      4953,
+      5214,
+      5474,
+      5735,
+      5996,
+      6257,
+      6517,
+      6778,
+      7039,
+      7299,
+      7560,
+      7821,
+      8082
+    ],
+    "step_xy": [
+      0.8,
+      0.8
+    ],
+    "stride": 2,
+    "strong_quality": 0.65,
+    "validation_frames": 829,
+    "validation_targets": 6224,
+    "voting": "native",
+    "width": 352,
+    "workers": 16
+  },
+  "historic": {
+    "M0": {
+      "scopes": {
+        "full6": {
+          "contract": "17071346517fc7e680212ab01eb6573a13cee863952f097afd374facb65798ee",
+          "frames": "5adcb94e41a359b6c6d104335a520c5f2af1c132225d886e113eeb65906f2b3d",
+          "index": "a1df46e74f0931132b8a1d15bc02183bf1f9859ec7f88390eee1b48c52520400",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M0/full6",
+          "weight": "9c41e1d7851f9d842f3846b1e86d463c60daeae88f350d6a59439ef937a206d1"
+        },
+        "pilot3": {
+          "contract": "c6304a1bc5e5027d29228127fe170e98836c68e1be302c2af1545649b7e2a6ea",
+          "frames": "cf20d986a149666cea820702367b24f894223f23a9cb1a7fc7a69f936aee4f9e",
+          "index": "593fc39a3a4f66ecebc556e82570f7ecb9c259b8b2f0f8a6c87854ea967b86fa",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M0/pilot3",
+          "weight": "1f05d2b95f2125ff45cef0728e27bd47a6999808fdf734996b025ed551f5d3ef"
+        },
+        "pilot6": {
+          "contract": "668d0451e2fc3a4e505ec7b4d5055e58b6bbb0b1b6c6eb349306101ed0e18b58",
+          "frames": "cf20d986a149666cea820702367b24f894223f23a9cb1a7fc7a69f936aee4f9e",
+          "index": "5919356935cdc9d12cd29d1fa30a62bffb647af47eb91ed0e23f679738868623",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M0/pilot6",
+          "weight": "9c41e1d7851f9d842f3846b1e86d463c60daeae88f350d6a59439ef937a206d1"
+        }
+      },
+      "summary_sha": "83c33e61a200bb704f824549dd3d60ccf1596f097a50dcdf47d5d43d97ab7250",
+      "train": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M0"
+    },
+    "M2": {
+      "scopes": {
+        "full6": {
+          "contract": "12ef8ae3ca54ea233229466a17726398120e90b6ebe694467a73544871dc344c",
+          "frames": "5adcb94e41a359b6c6d104335a520c5f2af1c132225d886e113eeb65906f2b3d",
+          "index": "501445f1892ebc651ece7ebc9829d61aa3114877d5b2362b469b4725ff630c7d",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M2/full6",
+          "weight": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+        },
+        "pilot3": {
+          "contract": "b91d804dc115b6bcb575573a1e290d4aee8a55b74b5eeca3298f15402720a036",
+          "frames": "cf20d986a149666cea820702367b24f894223f23a9cb1a7fc7a69f936aee4f9e",
+          "index": "2f73b88c78bc55c8064ad34103a7129da4cb99cce9fdd2d0d9d78d8ce6c7f10a",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M2/pilot3",
+          "weight": "d7b999fb780c45e97ebe25d18a669ab2944305887ce53da6b627693aca82ab74"
+        },
+        "pilot6": {
+          "contract": "3886b41936ce65752504304b5a242783d1cbae2605848f884a4fa0d6b952197c",
+          "frames": "cf20d986a149666cea820702367b24f894223f23a9cb1a7fc7a69f936aee4f9e",
+          "index": "ec93b7db5245e731fe7fd27d086bae85241a79896614ac957c6364ab066c85fb",
+          "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/evaluation/M2/pilot6",
+          "weight": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+        }
+      },
+      "summary_sha": "46306e75aaf12f3ad65c3dae2efb5cd4751454025608c86c985bbc9059531072",
+      "train": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M2"
+    }
+  },
+  "historical_setup": "bf54c7447353e04a4316340e1aa3f31925afbd0cdba78dd4ea218ad01517293d",
+  "history": {
+    "code": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+    "fixed": {
+      "contract.json": "a9147e98f4bf3e16b01e6fce365a31b3a6b20e67046bf46849c536f19d65ab83",
+      "input_manifest.json": "733f518d26c041f128693e45ba7d83841be1589538ab16fda4e6aa0e31c4f494",
+      "per_frame.jsonl": "a468900c0b93f3fca74529afd83b3d42577798313a091f44508a7171522dcad6",
+      "protocol.json": "00e7b5c7d72ad0a8dca8538f24225359fde9a152a5e79163cb08c96fa78cafc4"
+    },
+    "frames": [
+      [
+        "2024_06_28_17_45_09",
+        "000064"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000072"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000080"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000090"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000098"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000106"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000116"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000124"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000132"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000142"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000150"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000158"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000168"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000176"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000184"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000194"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000202"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000210"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000220"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000228"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000236"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000246"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000254"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000262"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000272"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000280"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000288"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000298"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000306"
+      ],
+      [
+        "2024_06_28_17_45_09",
+        "000314"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000062"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000068"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000076"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000082"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000088"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000094"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000102"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000108"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000114"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000120"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000126"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000134"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000140"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000146"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000152"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000160"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000166"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000172"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000178"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000186"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000192"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000198"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000204"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000210"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000218"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000224"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000230"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000236"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000244"
+      ],
+      [
+        "2024_06_28_18_48_16",
+        "000250"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000064"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000076"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000086"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000096"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000108"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000118"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000128"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000140"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000150"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000160"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000172"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000182"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000192"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000204"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000214"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000224"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000236"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000246"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000256"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000268"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000278"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000288"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000300"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000310"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000320"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000332"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000342"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000352"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000364"
+      ],
+      [
+        "2024_06_28_19_01_25",
+        "000374"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000060"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000062"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000066"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000068"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000070"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000072"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000076"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000078"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000080"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000082"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000084"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000088"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000090"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000092"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000094"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000098"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000100"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000102"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000104"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000108"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000110"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000112"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000114"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000116"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000120"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000122"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000124"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000126"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000130"
+      ],
+      [
+        "2024_06_28_19_20_09",
+        "000132"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000064"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000072"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000080"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000088"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000098"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000106"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000114"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000124"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000132"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000140"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000148"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000158"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000166"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000174"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000182"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000192"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000200"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000208"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000216"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000226"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000234"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000242"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000252"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000260"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000268"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000276"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000286"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000294"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000302"
+      ],
+      [
+        "2024_06_28_19_30_57",
+        "000310"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000068"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000086"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000106"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000124"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000142"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000160"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000180"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000198"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000216"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000234"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000252"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000272"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000290"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000308"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000326"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000346"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000364"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000382"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000400"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000420"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000438"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000456"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000474"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000492"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000512"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000530"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000548"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000566"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000586"
+      ],
+      [
+        "2024_06_28_19_45_02",
+        "000604"
+      ]
+    ],
+    "m1": {
+      "checkpoint": "/data/new_disk/cjm_logs/gspr-e01-formal-warmup-v1/E1/T1/D/epochs/19/checkpoint_8dac5a2dbb143aeaeb6feffe578b8459ea4e2a6a5de4c49e9247d3c4c4cf6e2f.pth",
+      "config": "/data/new_disk/cjm_logs/gspr-e01-formal-warmup-v1/E1/T1/D/config.yaml",
+      "config_sha256": "16ec48122981b8d5e4ce472d7982abc3319b722e6e1a83e7cd796d226525fd96",
+      "recipe": "T1",
+      "selected": "/data/new_disk/cjm_logs/gspr-e01-formal-warmup-v1/E1/T1/D/selected.json",
+      "selected_sha256": "33335ea6ec23d08ac1be32917489ad0ad5b3bead61be2db14ead81cae409c060",
+      "status": "present",
+      "training_contract": "/data/new_disk/cjm_logs/gspr-e01-formal-warmup-v1/E1/T1/D/contract.json",
+      "training_contract_sha256": "665f8647bfbbec33834860b80c27cce830b02c3577c8984e0ac55d58873a81dc",
+      "weather_counts": [
+        3,
+        3,
+        1
+      ],
+      "weight": "8dac5a2dbb143aeaeb6feffe578b8459ea4e2a6a5de4c49e9247d3c4c4cf6e2f"
+    },
+    "official_modules": {
+      "opencood": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.data_utils": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.data_utils.augmentor": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.data_utils.augmentor.augment_utils": "2d3e4bd189a8fc1b65b966bc0c5f0159cdfe9f72b0783eb35017b22dcac9e06a",
+      "opencood.data_utils.augmentor.data_augmentor": "7eaf0c1c7b8e3e97e04e40fe851d83afa35b9eea6eee9d2c925fc47697263ebf",
+      "opencood.data_utils.datasets": "7fd826cfe16c794be04d60764cc4b8e6251d7f8369ac3f2ab5c4c3d25cdc4d20",
+      "opencood.data_utils.datasets.dair.basedataset": "37f2a2fbacfcdf702922967b99e36285326124491d60cd94af731b1396531829",
+      "opencood.data_utils.datasets.dair.early_fusion_dataset": "5315d5816f20f7e37d160717b78b644af684f4c252af4235a9235d8f4faad3d9",
+      "opencood.data_utils.datasets.dair.intermediate_fusion_dataset": "394ea6f6241f67f2b06b72ef65109c578c816823b1e7d42080823c8325c3b915",
+      "opencood.data_utils.datasets.dair.intermediate_fusion_dataset_multi_frame": "f16b61989a21615b0c7eb1d48cf67cf6869c9a51eee78adafc095d46f0f227e4",
+      "opencood.data_utils.datasets.dair.late_fusion_dataset": "051e7dc4d0f180323f750bd3df74b541ae948241b293dd51a4bbe6b09088581c",
+      "opencood.data_utils.datasets.dair.lidar_camera_intermediate_fusion_dataset": "febcb9ad9f4a118b023ce5ad6cbb74a1eb24acf7ee870eb5c8346e79a27f5aaa",
+      "opencood.data_utils.datasets.dair.lidar_camera_intermediate_fusion_dataset_v2": "d8553d480ccb6bc42f97267d42612745d84e223622d13e697f024c9c6adb1779",
+      "opencood.data_utils.datasets.opv2v.basedataset": "bfa40edc0682707ed714676a6fe9c8d05e1fb71afb9f4bf0dd99c9d8db1443a2",
+      "opencood.data_utils.datasets.opv2v.early_fusion_dataset": "dfdd29f5cfa4c88369500cf13dd51ad3e90c74335d0ba2493dab4306b4339f98",
+      "opencood.data_utils.datasets.opv2v.intermediate_fusion_dataset": "34f4b69517616d29fe53dacc879e68bd9063e8b35bf949d6fc6ab73696c2118f",
+      "opencood.data_utils.datasets.opv2v.intermediate_fusion_dataset_multi_frame": "c1743c52d27bfbf09de13781e480c7bb7a0757f5c0f84d4ea694b5605287e591",
+      "opencood.data_utils.datasets.opv2v.intermediate_fusion_dataset_multi_frame_how2comm": "07251337f900792aa1b7a0dba44242ff82b8c15022073bba98e2496c57d0dd76",
+      "opencood.data_utils.datasets.opv2v.intermediate_fusion_dataset_v2": "26411dbe55c1f1217c9179f9df154e14fc3e4fe34f45e68d5e86001a2df9e8aa",
+      "opencood.data_utils.datasets.opv2v.intermediate_fusion_sicp_dataset": "fffc0bdcc6764dc442633a6af3fd42387cba2192fc95c570def4e3b809dc01d1",
+      "opencood.data_utils.datasets.opv2v.late_fusion_dataset": "bbf815ba1e4c95dac7e7eac4303154de5b0f171b8119e4df996690e6226985d4",
+      "opencood.data_utils.datasets.opv2v.lidar_camera_intermediate_fusion_dataset": "476a634b64f58bf5b73e62b18e956b59c7cda2a2cba7fb3514d53981ce3b450b",
+      "opencood.data_utils.datasets.opv2v.lidar_camera_intermediate_fusion_dataset_v2": "52b086d692a43e589d36a95bc5491daf341d21a3d8fe3b7d9d2fd223a22c6e8f",
+      "opencood.data_utils.post_processor": "bc6d6d54c01e5c654b77ec0ee40a3b55a17cc130674256a96dc041692b5dca9f",
+      "opencood.data_utils.post_processor.base_postprocessor": "35cf6c58d961d81a1d8730b30619785432f6704696b61dcefdaff2a4c7dffc19",
+      "opencood.data_utils.post_processor.voxel_postprocessor": "ed097b005e37dd96046898bf21b8de2f505ba1a5d25f579669e3231a039d8c81",
+      "opencood.data_utils.pre_processor": "c3b51bfcbec83c535304064b4662afe3798210a87cd031389394a8a18de31f05",
+      "opencood.data_utils.pre_processor.base_preprocessor": "5ac3781540e9c9d8b09d5f330ddb9e5bf463d6954ee806ac6daffc6e6fd18342",
+      "opencood.data_utils.pre_processor.sp_voxel_preprocessor": "9359c344cee1722abcae6eb95b21de06bed33669fbd26c45665a96d6c121c5de",
+      "opencood.hypes_yaml": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.hypes_yaml.yaml_utils": "45e6d5c016a0e5909d7e316565e1f0e86e45948bbef3f72e6104bf532364fb39",
+      "opencood.loss": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.loss.point_pillar_loss_opencood": "30e344f8cabd2ed790cf8d2cc0c6ac37e7a64115f4737af4f7d88bd0faae2494",
+      "opencood.models": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.models.common_modules.att_bev_backbone": "c068f5504d6ab57a2da76087d3b2aad9c7c79e90c05e9af81def67b13cdcca6e",
+      "opencood.models.common_modules.auto_encoder": "9cbadbeef24f4e81813a68e6ef87c626549d82f6d3e9799dbe580306a92b3bff",
+      "opencood.models.common_modules.pillar_vfe": "cd6a3d93d51b909624a6fd7e2d36705986c66f9fe1ea363195c0b5e6783c138f",
+      "opencood.models.common_modules.point_pillar_scatter": "f7aa7014dd60f183cdb6099bb43f7a80eca03a2d864ccaf8d279b422c6670a90",
+      "opencood.models.common_modules.self_attn": "21f1887ff377e108cb2c382583fc1dac8dbb9e85d8d2c3713b1d23eeb3f497c8",
+      "opencood.models.point_pillar_intermediate": "0ee4b229818b374fe8303f54e19ac65ecd88cc88c10a7418342357a17743b5df",
+      "opencood.pcdet_utils": "19ca84636cadb9368951dc003de157d7225c930a9fc6027c8f8f0eda4ae4f3a8",
+      "opencood.pcdet_utils.roiaware_pool3d.roiaware_pool3d_cuda": "cdad7ee4620a05bf509137a968454eca29bd42f549ccf520e6f23844ac2a1ba2",
+      "opencood.pcdet_utils.roiaware_pool3d.roiaware_pool3d_utils": "269f006640040095424fd6b24a633f63341c6a3135572affc88a405b14b17b8a",
+      "opencood.utils": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.utils.box_overlaps": "5b2b472eaf6872227124ae613ea001ed6327f7aac270c48298dbbbabaadea6d7",
+      "opencood.utils.box_utils": "e6148d4adb7217b1b59049655939424a98132c457dc76e1d6f1abfdc2a413d38",
+      "opencood.utils.camera_utils": "51cbc59f503b1a7b6b5ece48eff375994ac2353b87236e34ede0359c256feef4",
+      "opencood.utils.common_utils": "9bd46da02a6e2aff7ad69d5a09a8f578c90cb288d593e74b412427d9e85a5473",
+      "opencood.utils.eval_utils_opv2v": "9b81d2bb3b8e7fa00884fe5ebd5e2b6263f58c0eb58ca801ddba533bd74babce",
+      "opencood.utils.keypoint_utils": "62b2369473034914d0973e738706f612a4d094c74f509c7d6962058de3715fb0",
+      "opencood.utils.opencda_carla": "f121f0f17cad14411bd365ff70120e0c0ce15100e0ce6c465f0d03427a314f9b",
+      "opencood.utils.pcd_utils": "9c515596dcf7da7a7c8d00a09599df554eeb0a746ac20af4142d2d232c54b15b",
+      "opencood.utils.pose_utils": "ee83bfd7a7d5b6279406d3bf34d381daf4c9892b8d43f065458c3d6e6c9ba38c",
+      "opencood.utils.sensor_transformation_utils": "b9c8ec30d6762ae4d1de67e5a8b30eedae4bf1ee9b4f14226501a97d0cd000e3",
+      "opencood.utils.subsampling_utils": "283ff87f94a0a1cd1128fd0b247af8db67a1263ff272e0a61e46daee7ff1f2df",
+      "opencood.utils.transformation_utils": "0c140902c083ca80836db01eb5509d484f9ebd41833d4bc93c6a95c6d52fc308",
+      "opencood.visualization": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "opencood.visualization.simple_plot3d": "51da230b1af46f6e4c34436a608a1cca2e0dda46459dcf9666acce24137a0c45",
+      "opencood.visualization.simple_plot3d.canvas_3d": "e34f804a5d5357c1d4e4fdaf25f2661041216af0d4ddc0f08f1de0168833af5e",
+      "opencood.visualization.simple_plot3d.canvas_bev": "7ef5c321658a5b0257bdc71d736f242e439f9ad6d4db2d24acd37b04b32dc192",
+      "opencood.visualization.vis_utils": "17a8c3f34465adf7833b1c3432fcc0f4cf5fa24d6cda56760395b8ad166a3e6d"
+    },
+    "paths": {
+      "audit": "/data/cjm/datasets/logs/v2xr-official-gt-audit-v1",
+      "checkpoint": "/data/cjm/datasets/logs/gspr-repe-rocm-20261025-v4/B0/epochs/19/checkpoint_7c75ddef20d3042c27f57f07f9f3366f86d9758bcbab5a5e1730aec2bb00c1c6.pth",
+      "model": "/data/cjm/datasets/logs/gspr-repe-rocm-20261025-v4/B0",
+      "output": "/data/new_disk/cjm_logs/gspr_context_propagation_a7",
+      "overlay": "/data/cjm/datasets/logs/v2xr-official-gt-audit-v1/data_view/validate",
+      "runtime": "/data/cjm/datasets/v2xr-official-runtime-v1",
+      "selected": "/data/cjm/datasets/logs/gspr-repe-rocm-20261025-v4/B0/selected.json",
+      "yaml": "/data/cjm/datasets/logs/v2xr-official-attfuse-model-v1/config.yaml"
+    },
+    "point_weight": 0.1,
+    "s1": "/home/cjm/cjm_logs/gspr_stage2_with_m1_m2.nnPzHO/pilot/p4b_S1/epochs/03/weights.pth",
+    "s1_sha256": "f6eee12a6acb989b6bef693b778c71f961b211e159afa203917f169308d80f3c",
+    "s1_training": "2c79b128d1fbbe9e72a5b487d4e0bab7c08b51282592858876192972b4ac970b",
+    "train": "/data/new_disk/cjm/datasets/v2xr-official-train-v2",
+    "train_audit": "/home/cjm/cjm_logs/gspr_stage2_with_m1_m2.nnPzHO/pilot/source/TRAIN_SOURCE_LABEL_AUDIT.json",
+    "train_audit_sha256": "385e9bff9123f5ab4e910efca1f2a5514c1ea84584cf1018966ea18ff42ba58a"
+  },
+  "m03_source": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+  "optimizer": {
+    "args": {
+      "eps": 1e-10,
+      "weight_decay": 0.0001
+    },
+    "core_method": "Adam",
+    "lr": 0.002
+  },
+  "parents": {
+    "M0": {
+      "epoch": 6,
+      "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M0/epochs/06/weights.pth",
+      "sha": "9c41e1d7851f9d842f3846b1e86d463c60daeae88f350d6a59439ef937a206d1"
+    },
+    "M2": {
+      "epoch": 6,
+      "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M2/epochs/06/weights.pth",
+      "sha": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+    },
+    "s1": {
+      "epoch": 3,
+      "path": "/home/cjm/cjm_logs/gspr_stage2_with_m1_m2.nnPzHO/pilot/p4b_S1/epochs/03/weights.pth",
+      "sha": "f6eee12a6acb989b6bef693b778c71f961b211e159afa203917f169308d80f3c"
+    }
+  },
+  "runtime": {
+    "deterministic_backend": {
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": true,
+      "warn_only": false
+    },
+    "gpu": "K100_AI",
+    "hash_seed": "20261016",
+    "hip": "6.3.25405",
+    "packages": {
+      "PyYAML": "6.0.2",
+      "cumm": "0.4.11",
+      "numpy": "1.26.4",
+      "open3d": "0.18.0",
+      "scipy": "1.15.3",
+      "shapely": "2.0.0",
+      "spconv": "2.3.6",
+      "torch": "2.5.1+das.opt1.dtk25042"
+    },
+    "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]"
+  },
+  "sampling": {
+    "adapted_ast_identity": "1af300c0c78a66c453c6e3ff68cadf30198b6d757bafde50472fb127c4a54d69",
+    "method": "BaseDataset.retrieve_base_data",
+    "scope": "this training dataset instance only",
+    "transformation": "one randint(0,6) per CAV; only selected LiDAR suffix changes"
+  },
+  "source": "30dd48f531c523bbcd9933384a20081f9567fcad7bbab3ed6d82f1c241b9eb82",
+  "train_manifest_sha": "93a7464cf26eb97760a3bb7b8e1a41faef04fdad06f245af14f3a1b87a243f1c"
+}

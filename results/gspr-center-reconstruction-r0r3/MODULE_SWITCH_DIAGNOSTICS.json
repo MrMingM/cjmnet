@@ -1,0 +1,530 @@
+{
+  "clean": {
+    "R0_no_reconstruction": {
+      "arms": {
+        "R0": -1,
+        "R0_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 1,
+      "net_recovery": 0,
+      "pooled_pp": -0.005784976363176764,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.027744662053292662,
+      "scene_paired_interval95_pp": [
+        -0.0765078481712635,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": -0.02017841396584341,
+        "2024_06_28_19_45_02": -0.14628955835391255
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R1_no_reconstruction": {
+      "arms": {
+        "R1": -1,
+        "R1_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 14,
+      "net_recovery": -2,
+      "pooled_pp": -0.6825774333930834,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.5797080050265172,
+      "scene_paired_interval95_pp": [
+        -0.9487231857718742,
+        -0.22997524975786887
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": -1.2015773419102316,
+        "2024_06_28_18_48_16": -1.2230557903635142,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": -0.5168362494218981,
+        "2024_06_28_19_30_57": -0.32623660066185556,
+        "2024_06_28_19_45_02": -0.21054204780160402
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R2_no_reconstruction": {
+      "arms": {
+        "R2": -1,
+        "R2_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 3,
+      "net_recovery": 0,
+      "pooled_pp": -0.032132361857961644,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.09433951762066461,
+      "scene_paired_interval95_pp": [
+        -0.19612081138001003,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": -0.26069322444595144,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": -0.30534388127803624
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_no_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_reconstruction": {
+      "arms": {
+        "R3": -1,
+        "R3_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 5,
+      "net_recovery": 0,
+      "pooled_pp": -0.06088628991455236,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.12392485668133076,
+      "scene_paired_interval95_pp": [
+        -0.3168343190267024,
+        -0.0017446786081676269
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": -0.5839624228606177,
+        "2024_06_28_19_30_57": -0.010468071649005761,
+        "2024_06_28_19_45_02": -0.14911864557836108
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_zero_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_zero_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    }
+  },
+  "fog": {
+    "R0_no_reconstruction": {
+      "arms": {
+        "R0": -1,
+        "R0_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 2,
+      "net_recovery": 0,
+      "pooled_pp": -0.06600152180595287,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.12660605651460544,
+      "scene_paired_interval95_pp": [
+        -0.3798181695438163,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": -0.7596363390876326,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R1_no_reconstruction": {
+      "arms": {
+        "R1": -1,
+        "R1_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 1,
+      "net_recovery": 0,
+      "pooled_pp": 0.0786238609285006,
+      "positive_scenes": 1,
+      "scene_count": 6,
+      "scene_equal_pp": 0.01686398268996118,
+      "scene_paired_interval95_pp": [
+        -0.2162398009922258,
+        0.2836957317520705
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.567391463504141,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": -0.46620756736437396,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R2_no_reconstruction": {
+      "arms": {
+        "R2": -1,
+        "R2_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 2,
+      "net_recovery": -1,
+      "pooled_pp": -0.11451312213996978,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": -0.244828621219965,
+      "scene_paired_interval95_pp": [
+        -0.734485863659895,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": -1.46897172731979,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_no_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_reconstruction": {
+      "arms": {
+        "R3": -1,
+        "R3_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_zero_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_zero_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    }
+  },
+  "snow": {
+    "R0_no_reconstruction": {
+      "arms": {
+        "R0": -1,
+        "R0_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 2,
+      "net_recovery": 2,
+      "pooled_pp": 0.12354261984151016,
+      "positive_scenes": 2,
+      "scene_count": 6,
+      "scene_equal_pp": 0.15136538413256517,
+      "scene_paired_interval95_pp": [
+        -0.0647350439977823,
+        0.4009181087763584
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.4508418288540317,
+        "2024_06_28_19_20_09": -0.19420513199334688,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.6515556079347062
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R1_no_reconstruction": {
+      "arms": {
+        "R1": -1,
+        "R1_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 8,
+      "net_recovery": 2,
+      "pooled_pp": 0.08124113279346368,
+      "positive_scenes": 2,
+      "scene_count": 6,
+      "scene_equal_pp": -0.05857954001719882,
+      "scene_paired_interval95_pp": [
+        -0.9491035351482647,
+        0.747016649653808
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": -0.0029356126355573053,
+        "2024_06_28_19_20_09": 1.4959903743979874,
+        "2024_06_28_19_30_57": -1.925044604511983,
+        "2024_06_28_19_45_02": 0.08051260264635984
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R2_no_reconstruction": {
+      "arms": {
+        "R2": -1,
+        "R2_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 5,
+      "net_recovery": 0,
+      "pooled_pp": 0.019766557122591344,
+      "positive_scenes": 1,
+      "scene_count": 6,
+      "scene_equal_pp": -0.29036827813131255,
+      "scene_paired_interval95_pp": [
+        -0.9184912955426348,
+        0.17039741661432073
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.5429333196128483,
+        "2024_06_28_18_48_16": -1.7653052291677462,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": -0.30512015151378247,
+        "2024_06_28_19_30_57": -0.012579121334987953,
+        "2024_06_28_19_45_02": -0.20213848638420684
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_no_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_no_reconstruction": {
+      "arms": {
+        "R3": -1,
+        "R3_no_reconstruction": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 3,
+      "net_recovery": -1,
+      "pooled_pp": 0.0522632124859812,
+      "positive_scenes": 1,
+      "scene_count": 6,
+      "scene_equal_pp": -0.04205059901438805,
+      "scene_paired_interval95_pp": [
+        -0.23908423741448026,
+        0.12847874112864496
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.3026607471049214,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": -0.11519379954343378,
+        "2024_06_28_19_45_02": -0.4397705416478159
+      },
+      "stable_positive": false,
+      "status": "measured"
+    },
+    "R3_zero_geometry": {
+      "arms": {
+        "R3": -1,
+        "R3_zero_geometry": 1
+      },
+      "evidence": "insufficient",
+      "fp_budget_pass": true,
+      "frames": 180,
+      "net_fp": 0,
+      "net_recovery": 0,
+      "pooled_pp": 0.0,
+      "positive_scenes": 0,
+      "scene_count": 6,
+      "scene_equal_pp": 0.0,
+      "scene_paired_interval95_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_pp": {
+        "2024_06_28_17_45_09": 0.0,
+        "2024_06_28_18_48_16": 0.0,
+        "2024_06_28_19_01_25": 0.0,
+        "2024_06_28_19_20_09": 0.0,
+        "2024_06_28_19_30_57": 0.0,
+        "2024_06_28_19_45_02": 0.0
+      },
+      "stable_positive": false,
+      "status": "measured"
+    }
+  }
+}

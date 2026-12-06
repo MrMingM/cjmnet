@@ -1,0 +1,13 @@
+{
+  "m03_source": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+  "c14_source": "2228f5b347267ed886b0f7dd1d6ddb8fd14e76ab6e0724306ae19e4ef2694fa0",
+  "epsilon": 0.0001,
+  "geometry_seed_offset": 137,
+  "pilot_frames": 180,
+  "pilot_targets": 1200,
+  "validation_frames": 829,
+  "validation_targets": 6224,
+  "parity_frames_per_scene": 1,
+  "residual_levels": [0.001, 0.01, 0.05],
+  "low_foreground_probability": 0.2
+}

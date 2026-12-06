@@ -1,0 +1,30 @@
+{
+  "R0": {
+    "card": "3",
+    "epoch": 6,
+    "last_checkpoint": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/train/R0/epochs/06/state.pth",
+    "pid": 756742,
+    "step": 1010
+  },
+  "R1": {
+    "card": "4",
+    "epoch": 6,
+    "last_checkpoint": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/train/R1/epochs/06/state.pth",
+    "pid": 756743,
+    "step": 1010
+  },
+  "R2": {
+    "card": "5",
+    "epoch": 6,
+    "last_checkpoint": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/train/R2/epochs/06/state.pth",
+    "pid": 756745,
+    "step": 1010
+  },
+  "R3": {
+    "card": "7",
+    "epoch": 6,
+    "last_checkpoint": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/train/R3/epochs/06/state.pth",
+    "pid": 756746,
+    "step": 1010
+  }
+}

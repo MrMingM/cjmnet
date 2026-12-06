@@ -1,0 +1,369 @@
+{
+  "changed_communication": false,
+  "perception_network": "original three-scale AttFuse",
+  "training": {
+    "R0": {
+      "epochs": [
+        {
+          "peak_bytes": 19847528448,
+          "seconds": 2899.517192975036
+        },
+        {
+          "peak_bytes": 20405837824,
+          "seconds": 2899.390988487052
+        },
+        {
+          "peak_bytes": 19708609536,
+          "seconds": 2904.48866593797
+        },
+        {
+          "peak_bytes": 19503744512,
+          "seconds": 2900.482258652977
+        },
+        {
+          "peak_bytes": 19013958144,
+          "seconds": 2899.473423545016
+        },
+        {
+          "peak_bytes": 19233497600,
+          "seconds": 2891.730047810008
+        }
+      ],
+      "geometry_parameters": 0,
+      "parameters": 28324
+    },
+    "R1": {
+      "epochs": [
+        {
+          "peak_bytes": 19843018752,
+          "seconds": 2903.885931612982
+        },
+        {
+          "peak_bytes": 20401328128,
+          "seconds": 2904.491974717006
+        },
+        {
+          "peak_bytes": 19704099840,
+          "seconds": 2906.8192969899974
+        },
+        {
+          "peak_bytes": 19499234816,
+          "seconds": 2908.7137416860205
+        },
+        {
+          "peak_bytes": 19009448448,
+          "seconds": 2903.1259040099685
+        },
+        {
+          "peak_bytes": 19228987904,
+          "seconds": 2907.627204180986
+        }
+      ],
+      "geometry_parameters": 0,
+      "parameters": 28324
+    },
+    "R2": {
+      "epochs": [
+        {
+          "peak_bytes": 19849275904,
+          "seconds": 2898.9385247890023
+        },
+        {
+          "peak_bytes": 20409752576,
+          "seconds": 2900.753662775969
+        },
+        {
+          "peak_bytes": 19714201600,
+          "seconds": 2904.8326323320507
+        },
+        {
+          "peak_bytes": 19507280896,
+          "seconds": 2907.030349127017
+        },
+        {
+          "peak_bytes": 19015715328,
+          "seconds": 2903.5612639869796
+        },
+        {
+          "peak_bytes": 19241019392,
+          "seconds": 2895.869417092006
+        }
+      ],
+      "geometry_parameters": 0,
+      "parameters": 28324
+    },
+    "R3": {
+      "epochs": [
+        {
+          "peak_bytes": 19853039104,
+          "seconds": 2898.5904513310525
+        },
+        {
+          "peak_bytes": 20413311488,
+          "seconds": 2891.704721099988
+        },
+        {
+          "peak_bytes": 19717511168,
+          "seconds": 2900.294401269057
+        },
+        {
+          "peak_bytes": 19511147520,
+          "seconds": 2894.5006583309732
+        },
+        {
+          "peak_bytes": 19018953728,
+          "seconds": 2889.1902337879874
+        },
+        {
+          "peak_bytes": 19245409280,
+          "seconds": 2891.6534989639767
+        }
+      ],
+      "geometry_parameters": 4288,
+      "parameters": 32612
+    }
+  },
+  "validation": {
+    "full6": {
+      "clean": {
+        "R0": {
+          "count": 829,
+          "mean_seconds": 0.04119720423291634,
+          "peak_bytes": 941966848,
+          "seconds": 34.152482309087645
+        },
+        "R1": {
+          "count": 829,
+          "mean_seconds": 0.042270380822254684,
+          "peak_bytes": 970396672,
+          "seconds": 35.04214570164913
+        },
+        "R2": {
+          "count": 829,
+          "mean_seconds": 0.04178903721914985,
+          "peak_bytes": 970537472,
+          "seconds": 34.643111854675226
+        },
+        "R3": {
+          "count": 829,
+          "mean_seconds": 0.042091074435670034,
+          "peak_bytes": 972204032,
+          "seconds": 34.89350070717046
+        }
+      },
+      "fog": {
+        "R0": {
+          "count": 829,
+          "mean_seconds": 0.03906064816167527,
+          "peak_bytes": 917157888,
+          "seconds": 32.381277326028794
+        },
+        "R1": {
+          "count": 829,
+          "mean_seconds": 0.040125722702552165,
+          "peak_bytes": 944916992,
+          "seconds": 33.26422412041575
+        },
+        "R2": {
+          "count": 829,
+          "mean_seconds": 0.0396595562208445,
+          "peak_bytes": 945828352,
+          "seconds": 32.87777210708009
+        },
+        "R3": {
+          "count": 829,
+          "mean_seconds": 0.0399925458737603,
+          "peak_bytes": 944976896,
+          "seconds": 33.153820529347286
+        }
+      },
+      "snow": {
+        "R0": {
+          "count": 829,
+          "mean_seconds": 0.0388854698599451,
+          "peak_bytes": 854114816,
+          "seconds": 32.23605451389449
+        },
+        "R1": {
+          "count": 829,
+          "mean_seconds": 0.03999216848821744,
+          "peak_bytes": 909720064,
+          "seconds": 33.15350767673226
+        },
+        "R2": {
+          "count": 829,
+          "mean_seconds": 0.039471456007268035,
+          "peak_bytes": 910001664,
+          "seconds": 32.7218370300252
+        },
+        "R3": {
+          "count": 829,
+          "mean_seconds": 0.039807211678260006,
+          "peak_bytes": 910599168,
+          "seconds": 33.000178481277544
+        }
+      }
+    },
+    "pilot3": {
+      "clean": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.042052450222804,
+          "peak_bytes": 930732032,
+          "seconds": 7.569441040104721
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.04293872914729743,
+          "peak_bytes": 960055296,
+          "seconds": 7.728971246513538
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.04256055982194892,
+          "peak_bytes": 960196096,
+          "seconds": 7.660900767950807
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.04278493314502864,
+          "peak_bytes": 960874496,
+          "seconds": 7.701287966105156
+        }
+      },
+      "fog": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.03753109323442914,
+          "peak_bytes": 917037568,
+          "seconds": 6.7555967821972445
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.03835640791124509,
+          "peak_bytes": 942184448,
+          "seconds": 6.904153424024116
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.03801392523164395,
+          "peak_bytes": 942656000,
+          "seconds": 6.842506541695911
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.038346763651740425,
+          "peak_bytes": 943053824,
+          "seconds": 6.902417457313277
+        }
+      },
+      "snow": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.0376648998948642,
+          "peak_bytes": 850610688,
+          "seconds": 6.779681981075555
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.03851309665705129,
+          "peak_bytes": 907110912,
+          "seconds": 6.932357398269232
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.03825999703840353,
+          "peak_bytes": 907674112,
+          "seconds": 6.886799466912635
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.03845812717788956,
+          "peak_bytes": 908777472,
+          "seconds": 6.922462892020121
+        }
+      }
+    },
+    "pilot6": {
+      "clean": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.03982346624123036,
+          "peak_bytes": 930258432,
+          "seconds": 7.168223923421465
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.04075438498370608,
+          "peak_bytes": 959617536,
+          "seconds": 7.335789297067095
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.04028772805823893,
+          "peak_bytes": 959899136,
+          "seconds": 7.251791050483007
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.04066570350615722,
+          "peak_bytes": 960165888,
+          "seconds": 7.319826631108299
+        }
+      },
+      "fog": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.03752645243463727,
+          "peak_bytes": 915035648,
+          "seconds": 6.754761438234709
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.0385420277048575,
+          "peak_bytes": 943256064,
+          "seconds": 6.937564986874349
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.03800626130606462,
+          "peak_bytes": 943396864,
+          "seconds": 6.841127035091631
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.03830593424208928,
+          "peak_bytes": 943939072,
+          "seconds": 6.89506816357607
+        }
+      },
+      "snow": {
+        "R0": {
+          "count": 180,
+          "mean_seconds": 0.037666984253963975,
+          "peak_bytes": 852222464,
+          "seconds": 6.780057165713515
+        },
+        "R1": {
+          "count": 180,
+          "mean_seconds": 0.038667695167694346,
+          "peak_bytes": 909353472,
+          "seconds": 6.960185130184982
+        },
+        "R2": {
+          "count": 180,
+          "mean_seconds": 0.03816428277803223,
+          "peak_bytes": 910057472,
+          "seconds": 6.869570900045801
+        },
+        "R3": {
+          "count": 180,
+          "mean_seconds": 0.03847360301070795,
+          "peak_bytes": 909156864,
+          "seconds": 6.925248541927431
+        }
+      }
+    }
+  },
+  "wire_bytes_measured": false
+}

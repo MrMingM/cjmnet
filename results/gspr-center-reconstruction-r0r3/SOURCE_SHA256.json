@@ -1,0 +1,23 @@
+{
+  "gspr_center_reconstruction_r0r3/EXPERIMENT_PROTOCOL.md": "5adcd58f5c5e4f60a3e2ee970cbdbd4f6fd66fb133d542738f18747237175214",
+  "gspr_center_reconstruction_r0r3/METHOD_DESIGN.md": "1c2327b9a70a852f2eecf3e9aecdea71c6b83cf103dd974e8d5f0df800e15816",
+  "gspr_center_reconstruction_r0r3/README.md": "aee32da44730d32a0d6f5a0a805e8c263a385e1c419f60d5e74e807f1733be6f",
+  "gspr_center_reconstruction_r0r3/__init__.py": "0e9a6b4c68875d7deb08710aad861175b0442fbdcec99f0b81b39bdf72f808a8",
+  "gspr_center_reconstruction_r0r3/acceptance.py": "499f4ae9643f30bee85920fd40f2b52f876b5add8fe217c7b55864d2bea32aee",
+  "gspr_center_reconstruction_r0r3/adapter.py": "f4b7cfe6a41132fa3f04a13de9c0452396094b0972fdc4d0593d1522de89381c",
+  "gspr_center_reconstruction_r0r3/analyze.py": "68ba2b03eed6bedd9a2f82577902357db9f5fe97c30e595ea9b56dc092ea7519",
+  "gspr_center_reconstruction_r0r3/common.py": "f9b5edba06e0ea2c4ad8162186aa34edb0ec72a6426c5bf90d9e288e5e0b9958",
+  "gspr_center_reconstruction_r0r3/config.json": "a1867fa5c70e0b947022476607111f0a074c6cbf3d2f6ff4ee246315fe85e36b",
+  "gspr_center_reconstruction_r0r3/delivery.py": "8eeb3e39e01aa06e40ca572c599df65c2c90b1ca01a208b71ce808100739124e",
+  "gspr_center_reconstruction_r0r3/evaluate.py": "4097568c46bd7d307ebeffc718b07528955ea375463f1948bff3cf7059d25924",
+  "gspr_center_reconstruction_r0r3/measure.py": "d317b11eae6e57fece0fe02fb2060ac9a60a1a4526e5d2d13bad70aff13046f4",
+  "gspr_center_reconstruction_r0r3/operators.py": "cc2f846170a3e96ef13b00e79ba49823055b2c0c8677310d10f0242a16978333",
+  "gspr_center_reconstruction_r0r3/preflight.py": "f539e08726a9141b54c61bdf9a4046cf317fe8c6e3c4351441198f871c1924f7",
+  "gspr_center_reconstruction_r0r3/receipts.py": "ec1d23e35006d643116a74ebb6f2d8a011a480f08f8160e885a2856f8669782f",
+  "gspr_center_reconstruction_r0r3/run_all.sh": "6e3a91309741372089c0b413dc260de0785478dfb68b02fe6129b11eca25deec",
+  "gspr_center_reconstruction_r0r3/scheduler.py": "a28b2f6838fbf52420dba18df3752460e2d8c4c8ddd0376aef2506d2ea39980f",
+  "gspr_center_reconstruction_r0r3/tests/test_operators.py": "119deb2dfe39895741b7b149ccb86ee6cab33f5857b9ba618dd36672ae4bcf53",
+  "gspr_center_reconstruction_r0r3/tests/test_receipts.py": "80df5d7f70d037c3ce01d0ad2c262d40a39fc9ef789d6b21b1302c27873ff412",
+  "gspr_center_reconstruction_r0r3/tests/test_reporting.py": "53a28f8d5c7b29b3b647ddb892b80f46582d43dfaf4f0f72b7f250467177a92a",
+  "gspr_center_reconstruction_r0r3/training.py": "540bcf500de3f603c369b97b1447d97a47dfd823854555e444da18e75c2d9748"
+}

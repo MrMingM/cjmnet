@@ -1,0 +1,9 @@
+{
+  "contract": "0d6f3fec6703fbff070b1fcb8e26aac28c0fce5934717257c75cb62f4b06eda4",
+  "frames": 180,
+  "outputs": {
+    "COHORT.json": "e7f25f6f9749cfdf413da7081837960df2f9c14f3084d82551e79eb9d50ea04a",
+    "RESULT_INDEX.json": "dbdabd698ee9d515d2fc2a4b158c38d3c040b5ae346293c7b7b9da6f057045b1"
+  },
+  "status": "PASSED"
+}

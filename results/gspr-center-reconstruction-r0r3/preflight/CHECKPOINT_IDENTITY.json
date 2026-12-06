@@ -1,0 +1,17 @@
+{
+  "M0": {
+    "epoch": 6,
+    "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M0/epochs/06/weights.pth",
+    "sha": "9c41e1d7851f9d842f3846b1e86d463c60daeae88f350d6a59439ef937a206d1"
+  },
+  "M2": {
+    "epoch": 6,
+    "path": "/home/cjm/cjm_logs/gspr_observation_guided_center_reconstruction/train/M2/epochs/06/weights.pth",
+    "sha": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+  },
+  "s1": {
+    "epoch": 3,
+    "path": "/home/cjm/cjm_logs/gspr_stage2_with_m1_m2.nnPzHO/pilot/p4b_S1/epochs/03/weights.pth",
+    "sha": "f6eee12a6acb989b6bef693b778c71f961b211e159afa203917f169308d80f3c"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "results": [
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_17_45_09",
+        "000194"
+      ],
+      "inputs": "554ba81c78bcf09764bba8fadef6093cad4fc0f7a05b17e8eaa4f5b842e36a83",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_17_45_09",
+        "000194"
+      ],
+      "inputs": "fb9fa2dede7ac719c4e0835cdbd8cf609b23b0279f26e7fb300b49fc1ebbddcc",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_17_45_09",
+        "000194"
+      ],
+      "inputs": "9d2f64326239847bc0128b5d86365adb3c0a3db687e4739b53c4f4f366ba97dd",
+      "weather": "snow"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_18_48_16",
+        "000160"
+      ],
+      "inputs": "24ceee1ea487ebc3740a884cf6c6cd67b360236d71fb4610c24a3ece34bd4908",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_18_48_16",
+        "000160"
+      ],
+      "inputs": "afce7647961f2a54df08d83a82f30148253fb98b68091664010082c2f1f54736",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_18_48_16",
+        "000160"
+      ],
+      "inputs": "8270aab99b3260b42a35680cfd268736fed27d0114cad9f7ba37613f9c73e35f",
+      "weather": "snow"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_01_25",
+        "000224"
+      ],
+      "inputs": "9edf56fc89ea290560a96eb0d4ee9ec2933cf6da3b68ef7524c7d0974e77fe6c",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_01_25",
+        "000224"
+      ],
+      "inputs": "163f33b0b803082cf1018607c87c5f4d8ef0ef2fb8dc6d06d35e0b5e74c9f3b0",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_01_25",
+        "000224"
+      ],
+      "inputs": "916d153f8e75201a6c52bf0eb34abd2c6b346d61dda49d95701755019c14eded",
+      "weather": "snow"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_20_09",
+        "000098"
+      ],
+      "inputs": "8289de4636d6c62726c42a35572d8d64e440b2436f59cee9a5d94fbc8c6d8564",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_20_09",
+        "000098"
+      ],
+      "inputs": "d530de1900dc20d693e1540d271e984c897fff1d2bd1cae18e0774b1c92fca27",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_20_09",
+        "000098"
+      ],
+      "inputs": "c856edfefed7be9fbdaa0acbc011c333272e5e7e8529cf00092de1c62aed1b29",
+      "weather": "snow"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_30_57",
+        "000192"
+      ],
+      "inputs": "926e51a28ee2381cc783e5e92544c25cdb29ffd5d23366287cc2677066a55d96",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_30_57",
+        "000192"
+      ],
+      "inputs": "6b4e991bff0dad91306fce32dfd8617f210f225ff8950d27f3596860e15dfbc7",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_30_57",
+        "000192"
+      ],
+      "inputs": "125ef4a5d28b7bcd89eaa308933b84def2ffe3c59858ea9fe1813e40db9fa71a",
+      "weather": "snow"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_45_02",
+        "000346"
+      ],
+      "inputs": "381f1c91f3bde6d16a24019aa08c79094be72753d4b699e2a1f5b3497f90fbfd",
+      "weather": "clean"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_45_02",
+        "000346"
+      ],
+      "inputs": "cea57eca52a5b24852e806a2f869eaf34b8458b35169a0b33e291f8b966a47cb",
+      "weather": "fog"
+    },
+    {
+      "c2_2": {
+        "boxes": 0.0,
+        "scores": 0.0
+      },
+      "c2_delta_error": 0.0,
+      "frame": [
+        "2024_06_28_19_45_02",
+        "000346"
+      ],
+      "inputs": "e94a75d3edb81ef3f629e0d0ef057d6d548c6c85a8a1665abdc9bbf5cf57e4d7",
+      "weather": "snow"
+    }
+  ],
+  "setup": "b0f372b674512b609927dfc0749f7e043981975b22aaa1f7cb834c351f92bf7c",
+  "weight": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+}

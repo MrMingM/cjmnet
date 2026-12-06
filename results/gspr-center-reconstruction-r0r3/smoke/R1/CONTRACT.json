@@ -1,0 +1,9 @@
+{
+  "id": "a0b76e43e28b071a4c9dc62f1c19b41d2b353755d9d830dd042e313cee0a189b",
+  "request": {
+    "setup": "b0f372b674512b609927dfc0749f7e043981975b22aaa1f7cb834c351f92bf7c",
+    "source": "30dd48f531c523bbcd9933384a20081f9567fcad7bbab3ed6d82f1c241b9eb82",
+    "stage": "smoke",
+    "variant": "R1"
+  }
+}

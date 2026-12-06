@@ -1,0 +1,17 @@
+{
+  "results": {
+    "confidence_gradient_norms": [
+      25.914302825927734,
+      11.614725112915039,
+      193.22161865234375
+    ],
+    "history_gradient_norms": [
+      3.1325225830078125,
+      21.512161254882812,
+      12.279142379760742
+    ],
+    "method": "native"
+  },
+  "setup": "b0f372b674512b609927dfc0749f7e043981975b22aaa1f7cb834c351f92bf7c",
+  "weight": "3f5fee52519725fde0813f0ade5726c7599ef0c87ec5439b0bf397b30c056f56"
+}

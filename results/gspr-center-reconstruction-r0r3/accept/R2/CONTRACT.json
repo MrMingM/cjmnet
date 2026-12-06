@@ -1,0 +1,8 @@
+{
+  "id": "bdbfd865434f2c5ac0dc16968f41f8a90c1edbdb81481926c3e62a0e74a5aa61",
+  "request": {
+    "device_class": "K100_AI",
+    "setup": "b0f372b674512b609927dfc0749f7e043981975b22aaa1f7cb834c351f92bf7c",
+    "variant": "R2"
+  }
+}

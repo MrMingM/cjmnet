@@ -1,0 +1,146 @@
+{
+  "pid": 742651,
+  "tasks": {
+    "accept-R0": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/accept-R0.log",
+      "physical": 3,
+      "pid": 742668,
+      "state": "complete",
+      "time": "2026-12-05T11:42:44.774599+00:00"
+    },
+    "accept-R1": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/accept-R1.log",
+      "physical": 4,
+      "pid": 742670,
+      "state": "complete",
+      "time": "2026-12-05T11:42:45.126518+00:00"
+    },
+    "accept-R2": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/accept-R2.log",
+      "physical": 5,
+      "pid": 742672,
+      "state": "complete",
+      "time": "2026-12-05T11:42:44.838660+00:00"
+    },
+    "accept-R3": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/accept-R3.log",
+      "physical": 7,
+      "pid": 742673,
+      "state": "complete",
+      "time": "2026-12-05T11:42:44.315062+00:00"
+    },
+    "eval-R0": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/eval-R0.log",
+      "physical": 3,
+      "pid": 1350373,
+      "state": "complete",
+      "time": "2026-12-06T00:33:48.332059+00:00"
+    },
+    "eval-R1": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/eval-R1.log",
+      "physical": 4,
+      "pid": 1350374,
+      "state": "complete",
+      "time": "2026-12-06T00:36:01.336626+00:00"
+    },
+    "eval-R2": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/eval-R2.log",
+      "physical": 5,
+      "pid": 1350375,
+      "state": "complete",
+      "time": "2026-12-06T00:34:39.947587+00:00"
+    },
+    "eval-R3": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/eval-R3.log",
+      "physical": 7,
+      "pid": 1350376,
+      "state": "complete",
+      "time": "2026-12-06T00:39:08.878932+00:00"
+    },
+    "preflight": {
+      "exit": 0,
+      "state": "complete",
+      "time": "2026-12-05T11:41:59.109238+00:00"
+    },
+    "report-shared": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/report-shared.log",
+      "physical": null,
+      "pid": 1867757,
+      "state": "complete",
+      "time": "2026-12-06T00:40:35.776985+00:00"
+    },
+    "smoke-R0": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/smoke-R0.log",
+      "physical": 3,
+      "pid": 747347,
+      "state": "complete",
+      "time": "2026-12-05T11:45:02.969851+00:00"
+    },
+    "smoke-R1": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/smoke-R1.log",
+      "physical": 4,
+      "pid": 747348,
+      "state": "complete",
+      "time": "2026-12-05T11:45:00.352575+00:00"
+    },
+    "smoke-R2": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/smoke-R2.log",
+      "physical": 5,
+      "pid": 747350,
+      "state": "complete",
+      "time": "2026-12-05T11:45:01.665590+00:00"
+    },
+    "smoke-R3": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/smoke-R3.log",
+      "physical": 7,
+      "pid": 747349,
+      "state": "complete",
+      "time": "2026-12-05T11:45:01.009110+00:00"
+    },
+    "train-R0": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/train-R0.log",
+      "physical": 3,
+      "pid": 756742,
+      "state": "complete",
+      "time": "2026-12-05T16:35:14.513008+00:00"
+    },
+    "train-R1": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/train-R1.log",
+      "physical": 4,
+      "pid": 756743,
+      "state": "complete",
+      "time": "2026-12-05T16:35:53.997011+00:00"
+    },
+    "train-R2": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/train-R2.log",
+      "physical": 5,
+      "pid": 756745,
+      "state": "complete",
+      "time": "2026-12-05T16:35:29.999507+00:00"
+    },
+    "train-R3": {
+      "exit": 0,
+      "log": "/home/cjm/cjm_logs/gspr_center_reconstruction_r0r3/logs/train-R3.log",
+      "physical": 7,
+      "pid": 756746,
+      "state": "complete",
+      "time": "2026-12-05T16:34:45.008985+00:00"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "card": {
+    "HCU use (%)": "0.0",
+    "PCI Bus": "0000:1d:00.0",
+    "vram Total Memory (MiB)": "65520",
+    "vram Total Used Memory (MiB)": "2"
+  },
+  "free_bytes": 67895054336,
+  "logical": 0,
+  "occupancy_gate": false,
+  "pci": "0000:1d:00.0",
+  "physical": 4,
+  "processes": "\n================================= System Management Interface ==================================\n================================================================================================\nPIDs for KFD processes:\n\nPID: 1350374\n\tPASID: 32769\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 1350375\n\tPASID: 32787\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 1350373\n\tPASID: 32768\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 1350376\n\tPASID: 32776\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\n================================================================================================\n======================================== End of SMI Log ========================================\n\n",
+  "total_bytes": 68702699520
+}

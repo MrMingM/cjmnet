@@ -1,0 +1,15 @@
+{
+  "card": {
+    "HCU use (%)": "0.0",
+    "PCI Bus": "0000:1d:00.0",
+    "vram Total Memory (MiB)": "65520",
+    "vram Total Used Memory (MiB)": "3"
+  },
+  "free_bytes": 67893833728,
+  "logical": 0,
+  "occupancy_gate": false,
+  "pci": "0000:1d:00.0",
+  "physical": 4,
+  "processes": "\n================================= System Management Interface ==================================\n================================================================================================\nPIDs for KFD processes:\n\nPID: 756745\n\tPASID: 32770\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 694166\n\tPASID: 32778\n\tHCU Node(Include CPU sort): ['9'] \n\tHCU Index: ['1'] \n\tGPUID: ['56342'] \n\tPCI BUS: ['0000:0a:00.0'] \n\tVRAM USED(MiB): 33020\n\tVRAM USED(%): 50\n\tSDMA USED: 0\n\nPID: 756743\n\tPASID: 32772\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 756746\n\tPASID: 32773\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\nPID: 694167\n\tPASID: 32768\n\tHCU Node(Include CPU sort): ['10'] \n\tHCU Index: ['2'] \n\tGPUID: ['46972'] \n\tPCI BUS: ['0000:0f:00.0'] \n\tVRAM USED(MiB): 33178\n\tVRAM USED(%): 51\n\tSDMA USED: 0\n\nPID: 694165\n\tPASID: 32769\n\tHCU Node(Include CPU sort): ['8'] \n\tHCU Index: ['0'] \n\tGPUID: ['41400'] \n\tPCI BUS: ['0000:07:00.0'] \n\tVRAM USED(MiB): 33294\n\tVRAM USED(%): 51\n\tSDMA USED: 0\n\nPID: 756742\n\tPASID: 32771\n\tHCU Node(Include CPU sort): \n\tHCU Index: \n\tGPUID: \n\tPCI BUS: \n\tVRAM USED(MiB): 0\n\tVRAM USED(%): inf\n\tSDMA USED: 0\n\n================================================================================================\n======================================== End of SMI Log ========================================\n\n",
+  "total_bytes": 68702699520
+}

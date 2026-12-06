@@ -1,0 +1,20 @@
+{
+  "contract": "3bc281471e3fe90bc36146312e4239c13408c963dc4e9c0138b945819bcd19c0",
+  "outputs": {
+    "BASELINE_EQUIVALENCE_REPORT.json": "5bcc0afc5287b2afc62b698a019b20e214b13c96ca28b88ad2b42d10b69143df",
+    "GRADIENT_CHECK.json": "e0902cd93c0a40177e57e261af9bc01685d3d4bb5665497726024b0aaee22c3e",
+    "MODULE_ACTIVATION_REPORT.json": "fafc8af764c2cb4bc9211a125e12b1692473f6126058f2e76f0d7ea41328f2f5",
+    "SMOKE_TEST_REPORT.json": "f6d01e52ef3493139ca20d64b1e158d489737ca21ef5397b7a208315c8a6a6d8",
+    "TRAINING_LOSS_REPORT.json": "68a728f4b1e4ec9c2a4c5fcf81bfb53099ebcb8ad6dff43a2918484c2e9f371d",
+    "TRAINING_STATUS.json": "0de93d2699a737d8daccfeb79507faeb0a6145f9ed35a36b6f3b4f97bba75ec2",
+    "VOTING_OPERATOR_TEST.json": "d95cc25acb706a10329152decea43dcf20d8028ff296e6c2f9891de98cb11e04",
+    "epochs/01/EPOCH.json": "3f70bc750c3c21685847633599ac8162d5e056e82b6f80c717201f4228456630",
+    "epochs/01/samples.jsonl.gz": "2a1772c70930966d48c990009ffb19ca98bfc748f81619ac18cc86da79ce23bd",
+    "epochs/01/state.pth": "d8cff36e9facede7e79b52c13961de45d7bd82c848447a7930960bcbf3d2871a",
+    "epochs/01/weights.pth": "03fc983a37d0f98c469f72450e834bd51dea1a3ea620d1f998a9b3c94889967e",
+    "epochs/02/EPOCH.json": "bdb628c24ad7b2b8803df49bcf6dc55cdf572059995c3559ed7d4790cd1b2b65",
+    "epochs/02/samples.jsonl.gz": "acf450ac80e4937af498e5c2e9dd68cc121a9ebe630a99667d48f2f97b9b0d72",
+    "epochs/02/state.pth": "116dd3e9b30eab327c4947f652695cda5d13a55fe1fa97599e789348ad35334b",
+    "epochs/02/weights.pth": "2226a53a39e3f50966fba5b97379e048ff40dbe9a1435352c571c9f32b4715ae"
+  }
+}
