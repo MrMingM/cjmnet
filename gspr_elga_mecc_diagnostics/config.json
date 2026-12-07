@@ -1,0 +1,30 @@
+{
+  "m03_source": "0242a65441162d33ac3e12067f9b4a1441901a91a2c7e6ea4daaa181fc1ce082",
+  "c14_source": "2228f5b347267ed886b0f7dd1d6ddb8fd14e76ab6e0724306ae19e4ef2694fa0",
+  "r03_source": "30dd48f531c523bbcd9933384a20081f9567fcad7bbab3ed6d82f1c241b9eb82",
+  "attribution_source": "016502c9cbfdd6f7c48b45b02f4336dec913083caaf54fb70b28802af4c845f0",
+  "checkpoint_epoch6": {
+    "M0": "9c41e1d7851f9d842f3846b1e86d463c60daeae88f350d6a59439ef937a206d1",
+    "M1": "50170bf58f4685b1fc9c31ea5b7f0d3ec033ecf269ecd2ffaf0f91ca82cc2504",
+    "R4": "fec7145c43116dfdb39e308b9079b903c2b5bbacd3c932361f7ff0492aa11845"
+  },
+  "radii": [0, 1, 2, 3],
+  "quality_thresholds": [null, 0.20, 0.50, 0.65, 0.80],
+  "main_quality": 0.50,
+  "quality_bin": 0.10,
+  "h2_chunk": 2048,
+  "smoke_per_scene": 2,
+  "h3_radii": [0, 1, 2],
+  "h3_mass_minima": [0.000001, 0.0001, 0.01],
+  "h3_mass_main": 0.0001,
+  "h3_l2": 1.0,
+  "h3_fp_rate": 0.1,
+  "h3_required_recall": 0.8,
+  "h3_match_distance_m": 10.0,
+  "h3_match_point_ratio": 2.0,
+  "negative_seed": 20261207,
+  "h1_attention_pp": 10.0,
+  "h2_attention_pp": 0.5,
+  "h3_attention_auc": 0.02,
+  "h3_attention_logloss": 0.02
+}
