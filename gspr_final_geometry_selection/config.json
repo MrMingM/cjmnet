@@ -1,0 +1,39 @@
+{
+  "seed": 20261017,
+  "draw_order": [
+    "fog",
+    "fog",
+    "snow",
+    "snow",
+    "clean",
+    "clean",
+    "clean"
+  ],
+  "match": {
+    "J2": {
+      "scope": "all",
+      "feedback": false
+    },
+    "J3": {
+      "scope": "all",
+      "feedback": true
+    },
+    "J4": {
+      "scope": "ego",
+      "feedback": true
+    }
+  },
+  "cards": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "probe_steps": [
+    2,
+    505,
+    1010
+  ],
+  "reference_pp": 0.5,
+  "risk_pp": 1
+}

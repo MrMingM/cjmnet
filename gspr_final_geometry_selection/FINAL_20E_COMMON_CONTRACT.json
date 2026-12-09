@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "scope": "J0 and future matched random-initialization LiDAR training",
+  "seed": 20261017,
+  "recipe": "T2",
+  "draw_order": [
+    "fog",
+    "fog",
+    "snow",
+    "snow",
+    "clean",
+    "clean",
+    "clean"
+  ],
+  "train_frames": 8083,
+  "epochs": 20,
+  "batch_size": 8,
+  "workers": 16,
+  "prefetch_factor": 4,
+  "shuffle": true,
+  "drop_last": true,
+  "pin_memory": true,
+  "persistent_workers": false,
+  "generator": "global PyTorch RNG, native RandomSampler and worker seeds; save Python/NumPy/CPU/HIP RNG after scheduler",
+  "augmentation": "native calls only, audit world augmentor",
+  "retry": "native empty-GT recursion",
+  "initialization": "native PointPillarIntermediate first; additional components use a forked RNG",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.002,
+    "eps": 1e-10,
+    "weight_decay": 0.0001
+  },
+  "scheduler": {
+    "name": "MultiStepLR",
+    "milestones": [
+      10,
+      15
+    ],
+    "gamma": 0.1,
+    "call": "after native clean validation loss and isolated Clean O AP; step(zero-based epoch)"
+  },
+  "steps_per_epoch": 1010,
+  "steps_total": 20200,
+  "main_selection": {
+    "epoch": 20,
+    "protocol": "F",
+    "frames": 829,
+    "fixed_targets": 6224
+  },
+  "secondary_selection": "maximum full Clean O AP70, exact ties to earliest epoch, never select on fog/snow"
+}
