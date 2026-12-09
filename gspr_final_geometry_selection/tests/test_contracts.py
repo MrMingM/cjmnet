@@ -227,6 +227,83 @@ class BaselineTests(unittest.TestCase):
                              ("smoke","J3",5),("smoke-eval","J3",5),("run","J3",5),("eval","J3",5)])
             self.assertEqual(ctl.states["run-J0"]["exit"],125)
 
+    def test_training_workers_match_both_runner_signatures(self):
+        from pathlib import Path
+        from gspr_final_geometry_selection import finetune, official_baseline_train, scheduler
+
+        root = Path("unused-output")
+        with (patch.object(scheduler, "gpu", autospec=True),
+              patch.object(scheduler, "checked", return_value=True),
+              patch("gspr_joint_degradation_diagnostics.common.checked_complete", autospec=True),
+              patch.object(finetune, "run", autospec=True) as matched,
+              patch.object(official_baseline_train, "run", autospec=True) as official):
+            for phase in ("smoke", "run"):
+                for job in ("J2", "J3", "J4"):
+                    scheduler.worker(SimpleNamespace(worker=phase, job=job), root, None, None, True)
+                    matched.assert_called_with(root, job, smoke=phase == "smoke", resume=True)
+                scheduler.worker(SimpleNamespace(worker=phase, job="J0"), root, None, None, False)
+                official.assert_called_with(root, smoke=phase == "smoke", resume=False)
+            self.assertEqual(matched.call_count, 6)
+            self.assertEqual(official.call_count, 2)
+
+    def test_matched_mode_excludes_j0_and_preserves_card_mapping(self):
+        import tempfile
+        from pathlib import Path
+        from contextlib import nullcontext
+        from gspr_final_geometry_selection import scheduler
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(
+            "os.environ", {"TASK":"matched", "MODE":"all", "GPU_LIST":"4,5,6,7", "RESUME":"0"}
+        ):
+            root = Path(tmp)
+            with (patch.object(scheduler, "locations", return_value=(root,None,None)),
+                  patch.object(sys, "argv", ["scheduler"]),
+                  patch.object(scheduler, "lock", return_value=nullcontext()),
+                  patch.object(scheduler.signal, "signal"),
+                  patch.object(scheduler.signal, "getsignal", return_value=scheduler.signal.SIG_IGN),
+                  patch.object(scheduler, "source_id", return_value="test-source"),
+                  patch.object(scheduler.Supervisor, "launch", return_value=0),
+                  patch.object(scheduler.Supervisor, "chain", return_value=0) as chain):
+                self.assertEqual(scheduler.main(), 0)
+            self.assertEqual({x.args[:3] for x in chain.call_args_list},
+                             {("J2",4,"all"),("J3",5,"all"),("J4",6,"all")})
+
+    def test_final_imports_sealed_j0_and_detects_tampering(self):
+        import tempfile
+        from pathlib import Path
+        from gspr_final_geometry_selection.analyze import final, index
+        from gspr_final_geometry_selection.common import WEATHER, identity, write
+        from scorw_diagnostics.core import text
+
+        with tempfile.TemporaryDirectory() as tmp:
+            orig, root = Path(tmp)/"j0", Path(tmp)/"matched"
+            frames, fixed = [["s",str(i)] for i in range(829)], {"gt":"fixture"}
+            write(root/"RUN_CONTRACT.json",dict(source="new",full=frames,history=dict(fixed=fixed)))
+            write(orig/"J0_TRAINING_HISTORY.json",dict(total_updates=20200,best_clean=18,
+                  epochs=[dict(epoch=i) for i in range(1,21)]))
+            write(orig/"FINAL_20E_COMMON_CONTRACT.json",dict(status="verified",source="old"))
+            for filename, phase, epoch in (("J0_EPOCH20_FULL_RESULTS.json","epoch20",20),
+                                           ("J0_BEST_CLEAN_RESULTS.json","best_clean",18)):
+                req = dict(variant="J0",scope=phase,epoch=epoch,code="old",frame_keys=frames,
+                           fixed=fixed,conditions=list(WEATHER))
+                scores = {w:{"base":{"F":{"0.7":{"GT":6224}}}} for w in WEATHER}
+                write(orig/filename,dict(contract=dict(request=req,id=identity(req)),scores=scores))
+            for filename in ("J0_INITIALIZATION_REPORT.json","J0_T2_SAMPLING_AUDIT.json","J0_COMPLEXITY_REPORT.json"):
+                write(orig/filename,{})
+            text(orig/"J0_FINAL_REPORT.md","# J0\n\nCompleted baseline\n")
+            index(orig,"J0_REPORT_INDEX.json",[p.name for p in sorted(orig.iterdir())])
+            before = {p.name:p.read_bytes() for p in orig.iterdir()}
+            text(root/"MODEL_SELECTION_REPORT.md","# Matched\n\nModel selection\n")
+            index(root,"MATCHED_REPORT_INDEX.json",["MODEL_SELECTION_REPORT.md"])
+            with patch.dict("os.environ",{"J_J0_RESULT_ROOT":str(orig)}):
+                final(root)
+                self.assertEqual(before,{p.name:p.read_bytes() for p in orig.iterdir()})
+                self.assertIn("Completed baseline",(root/"FINAL_REPORT.md").read_text(encoding="utf8"))
+                self.assertIn("reused_j0/J0_REUSE.json",read(root/"REPORT_INDEX.json")["outputs"])
+                text(orig/"J0_FINAL_REPORT.md","corrupt\n")
+                with self.assertRaisesRegex(ValueError,"Published J0 result changed"):
+                    final(root)
+
 
 if __name__=="__main__":
     unittest.main()

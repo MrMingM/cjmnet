@@ -190,9 +190,12 @@ def worker(args,root,m03,attr,resume):
                 checked_complete(root/"evaluation"/job/stage)
         if job=="J0":
             from .official_baseline_train import run
+
+            run(root, smoke=phase=="smoke", resume=resume)
         else:
             from .finetune import run
-        run(root,phase=="smoke",resume)
+
+            run(root, job, smoke=phase=="smoke", resume=resume)
         return
     from .evaluate import matched, official
     if job=="J0":
@@ -229,15 +232,15 @@ def main():
             traceback.print_exc()
             return 1
     mode,task=os.environ.get("MODE","all"),os.environ.get("TASK","all")
-    if mode not in ("all","preflight","smoke","run","eval","report") or task not in ("all",*TASKS):
+    if mode not in ("all","preflight","smoke","run","eval","report") or task not in ("all","matched",*TASKS):
         raise ValueError("Unknown MODE or TASK")
     cards=parse_cards(os.environ.get("GPU_LIST","4,5,6,7"))
-    want=TASKS if task=="all" else (task,)
+    want=TASKS if task=="all" else tuple(j for j in TASKS if j!="J0") if task=="matched" else (task,)
     with lock(root/".supervisor"):
         ctl=Supervisor(root,resume)
         signal.signal(signal.SIGTERM,ctl.stop)
         signal.signal(signal.SIGINT,ctl.stop)
-        if signal.getsignal(signal.SIGHUP)!=signal.SIG_IGN:
+        if hasattr(signal, "SIGHUP") and signal.getsignal(signal.SIGHUP)!=signal.SIG_IGN:
             signal.signal(signal.SIGHUP,ctl.stop)
         ctl.log(f"START J supervisor mode={mode} jobs={','.join(want)} GPUs={cards} resume={int(resume)}")
         write(root/"SOURCE_SHA256.json",read(Path(__file__).parent/"SOURCE_SHA256.json"))

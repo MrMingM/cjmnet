@@ -95,7 +95,7 @@ def main():
     raw=(json.dumps(manifest,indent=2,sort_keys=True)+"\n").encode("utf8")
     (REPO/name).write_bytes(raw)
     payload=files | deps | {name:raw}
-    output=REPO/"HG"/(HERE.name+".zip")
+    output=REPO/"HG"/(HERE.name+"_dispatch_fix.zip")
     output.parent.mkdir(exist_ok=True)
     temporary=output.with_suffix(".zip.partial")
     with ZipFile(temporary,"w") as z:

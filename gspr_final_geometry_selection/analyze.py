@@ -1,6 +1,7 @@
 """Paired factorial analysis, deployment selection and independent baseline publication."""
 from collections import Counter, defaultdict
 import csv
+import os
 from statistics import mean
 from pathlib import Path
 
@@ -341,23 +342,77 @@ def baseline_report(root):
     index(root,"J0_REPORT_INDEX.json",names)
 
 
+def reuse_j0(root, original):
+    """Publish a portable copy of the sealed reports without opening J0 for training."""
+    index_name = "J0_REPORT_INDEX.json"
+    sealed = read(original/index_name)
+    files = {
+        "J0_EPOCH20_FULL_RESULTS.json", "J0_BEST_CLEAN_RESULTS.json", "J0_INITIALIZATION_REPORT.json",
+        "J0_TRAINING_HISTORY.json", "J0_T2_SAMPLING_AUDIT.json", "J0_COMPLEXITY_REPORT.json",
+        "J0_FINAL_REPORT.md", "FINAL_20E_COMMON_CONTRACT.json",
+    }
+    if set(sealed["outputs"]) != files or identity(sealed["outputs"]) != sealed["id"]:
+        raise ValueError(f"Invalid J0 report index: {original/index_name}")
+    for name, sha in sealed["outputs"].items():
+        if digest(original/name) != sha:
+            raise ValueError(f"Published J0 result changed: {original/name}")
+    history = read(original/"J0_TRAINING_HISTORY.json")
+    common = read(original/"FINAL_20E_COMMON_CONTRACT.json")
+    matched = read(root/"RUN_CONTRACT.json")
+    if (history["total_updates"] != 20200 or [x["epoch"] for x in history["epochs"]] != list(range(1,21))
+            or common["status"] != "verified"):
+        raise ValueError("J0 does not have a completed 20-epoch contract")
+    for name, phase, epoch in (
+        ("J0_EPOCH20_FULL_RESULTS.json", "epoch20", 20),
+        ("J0_BEST_CLEAN_RESULTS.json", "best_clean", history["best_clean"]),
+    ):
+        report = read(original/name)
+        request = report["contract"]["request"]
+        if (identity(request) != report["contract"]["id"] or request["scope"] != phase or request["epoch"] != epoch
+                or request["variant"] != "J0" or request["code"] != common["source"]
+                or request["frame_keys"] != matched["full"] or request["fixed"] != matched["history"]["fixed"]
+                or tuple(request["conditions"]) != WEATHER
+                or any(report["scores"][w]["base"]["F"]["0.7"]["GT"] != 6224 for w in WEATHER)):
+            raise ValueError(f"J0 evaluation does not match the fixed cohort: {original/name}")
+    copied = root/"reused_j0"
+    copied.mkdir(exist_ok=True)
+    for name in sorted(files | {index_name}):
+        target = copied/name
+        partial = target.with_suffix(target.suffix+".partial")
+        partial.write_bytes((original/name).read_bytes())
+        if name != index_name and digest(partial) != sealed["outputs"][name]:
+            raise ValueError(f"J0 report changed during reuse: {original/name}")
+        os.replace(partial,target)
+    write(copied/"J0_REUSE.json",dict(original=str(original), original_source=common["source"],
+                                     original_index_sha=digest(copied/index_name), recovery_source=matched["source"]))
+    return [f"reused_j0/{x}" for x in sorted(files | {index_name,"J0_REUSE.json"})]
+
+
 def final(root):
     reports=[]
+    reused=[]
+    existing = os.environ.get("J_J0_RESULT_ROOT")
+    if existing and (root/"MATCHED_REPORT_INDEX.json").is_file() and not (root/"J0_REPORT_INDEX.json").exists():
+        reused = reuse_j0(root,Path(existing).expanduser().resolve())
     for name,index_name in (("MODEL_SELECTION_REPORT.md","MATCHED_REPORT_INDEX.json"),
                              ("J0_FINAL_REPORT.md","J0_REPORT_INDEX.json")):
-        if (root/index_name).is_file():
-            seal=read(root/index_name)
-            if any(digest(root/n)!=sha for n,sha in seal["outputs"].items()):
+        base = "reused_j0/" if name == "J0_FINAL_REPORT.md" and reused else ""
+        idx = root/(base+index_name)
+        if idx.is_file():
+            seal=read(idx)
+            if any(digest(root/(base+n))!=sha for n,sha in seal["outputs"].items()):
                 raise ValueError(f"Changed published report: {index_name}")
-            reports.append((name,index_name))
+            reports.append((base+name,base+index_name))
     if not reports:
         print("No completed structure selection or J0 baseline report yet",flush=True)
         return
-    pending=[x for x in ("MODEL_SELECTION_REPORT.md","J0_FINAL_REPORT.md") if x not in {r[0] for r in reports}]
+    pending=[x for x in ("MODEL_SELECTION_REPORT.md","J0_FINAL_REPORT.md") if x not in {Path(r[0]).name for r in reports}]
     lines=["# V2X-R 最终结构筛选与官方基线","","两条结果分别归档。"]
+    if reused:
+        lines.extend(["","J0 引用已完成的原始运行。来源合同与报告哈希见 [J0 复用记录](reused_j0/J0_REUSE.json)。"])
     for name,_ in reports:
-        lines.extend(["",f"[{name}]({name})","",(root/name).read_text(encoding="utf8").split("\n",1)[1].strip()])
+        lines.extend(["",f"[{Path(name).name}]({name})","",(root/name).read_text(encoding="utf8").split("\n",1)[1].strip()])
     if pending:
         lines.extend(["","待完成的报告为 "+", ".join(pending)+"。"])
     text(root/"FINAL_REPORT.md","\n".join(lines)+"\n")
-    index(root,"REPORT_INDEX.json",["FINAL_REPORT.md",*(x for pair in reports for x in pair)])
+    index(root,"REPORT_INDEX.json",["FINAL_REPORT.md",*(x for pair in reports for x in pair),*reused])

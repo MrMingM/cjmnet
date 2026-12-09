@@ -26,6 +26,8 @@ def locations():
         )
     )
     protect(root, [REPO, m03, attr])
+    if os.environ.get("J_J0_RESULT_ROOT"):
+        protect(root, [Path(os.environ["J_J0_RESULT_ROOT"]).expanduser()])
     marker = root / "SOURCE_SHA256.json"
     if marker.is_file():
         if read(marker) != read(HERE / "SOURCE_SHA256.json"):
