@@ -93,7 +93,8 @@ def arm_rows(cached,w,cohort=None):
             if cohort is not None and r["index"] not in cohort:
                 continue
             index = r["index"]
-            out = shared.setdefault(index,dict(frame=r["frame"],arms={},choices={},input_sha=r["input_sha"],targets=r.get("targets")))
+            out = shared.setdefault(index,dict(index=index,frame=r["frame"],arms={},choices={},
+                                               input_sha=r["input_sha"],targets=r.get("targets")))
             if (r["frame"]!=out["frame"] or r["input_sha"]!=out["input_sha"]
                     or r.get("targets")!=out["targets"]):
                 raise ValueError(f"Unmatched detector inputs at {w}/{index}")
@@ -101,6 +102,18 @@ def arm_rows(cached,w,cohort=None):
             if "target_choices" in r:
                 out["choices"][job]=r["target_choices"]
     return [shared[i] for i in sorted(shared)]
+
+
+def paired_pilot(full,fixed,weather,indices):
+    pilot=arm_rows(full,weather,set(indices))
+    by_index={row["index"]:row for row in pilot}
+    for row in arm_rows(fixed,weather):
+        baseline=by_index.get(row["index"])
+        if (baseline is None or "D3" not in baseline["arms"] or baseline["frame"]!=row["frame"]
+                or baseline["input_sha"]!=row["input_sha"]):
+            raise ValueError(f"D3 fixed-combination replay input differs from full evaluation: {weather}/{row['index']}")
+        baseline["arms"].update(row["arms"])
+    return pilot
 
 
 def score(rows,arm):
@@ -294,12 +307,7 @@ def report(root,info):
     contrasts,scenes,strata=[],[],[]
     for w in WEATHER:
         all_rows=arm_rows(full,w)
-        pilot=arm_rows(full,w,set(info["pilot"]))
-        for row in arm_rows(fixed,w):
-            matches=[p for p in pilot if p["index"]==row["index"]]
-            if not matches or matches[0]["input_sha"]!=row["input_sha"]:
-                raise ValueError("D3 fixed-combination replay input differs from full evaluation")
-            matches[0]["arms"].update(row["arms"])
+        pilot=paired_pilot(full,fixed,w,info["pilot"])
         for scope,rows,orders in (("full20",all_rows,CONTRASTS),("fixed20",pilot,tuple(("D3",f"D3/{k}") for k in ARMS))):
             for right,left in orders:
                 summary,scene,target=compare(rows,info,w,left,right,scope)
