@@ -1,0 +1,47 @@
+{
+  "epochs": 20,
+  "batch_size": 8,
+  "train_frames": 8083,
+  "updates_per_epoch": 1010,
+  "validation_frames": 829,
+  "validation_targets": 6235,
+  "pilot_frames": 180,
+  "pilot_epochs": [
+    3,
+    6,
+    10,
+    15
+  ],
+  "seed": 20261017,
+  "validation_seed": 20261016,
+  "workers": 16,
+  "recipe": "T2",
+  "t2": [
+    "fog",
+    "fog",
+    "snow",
+    "snow",
+    "clean",
+    "clean",
+    "clean"
+  ],
+  "lidar_origin": [
+    -140.8,
+    -40
+  ],
+  "grid": [
+    100,
+    352
+  ],
+  "grid_step": 0.8,
+  "point_weight": 0.1,
+  "explore_weight": 0.25,
+  "ema_momentum": 0.99,
+  "ema_floor": 0.0001,
+  "utility_cost": 0.15,
+  "temperature": 0.05,
+  "hard_negative": 0.05,
+  "weather_gain_pp": 1,
+  "independent_gain_pp": 0.5,
+  "weather_risk_pp": 1
+}
