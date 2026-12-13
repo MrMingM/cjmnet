@@ -12,7 +12,7 @@ from v2xr_geometry_distribution_refinement.interventions import JOBS, arms, resp
 from v2xr_geometry_distribution_refinement.offline import Audit, CANDIDATES, compare_rank, log_pool, uncertainty
 from v2xr_geometry_distribution_refinement.geometry_quality import quality
 from v2xr_geometry_distribution_refinement.common import bound, identity, seal, write
-from v2xr_geometry_distribution_refinement.source_lineage import checked_training, provenance, runs
+from v2xr_geometry_distribution_refinement.source_lineage import checked_training, provenance, reporting_source, runs
 
 HAS_TORCH = importlib.util.find_spec("torch") is not None
 
@@ -53,6 +53,31 @@ class Policy(unittest.TestCase):
 
 
 class Recovery(unittest.TestCase):
+    def test_report_update_keeps_producer_and_rejects_training_changes(self):
+        with TemporaryDirectory() as workspace:
+            root = Path(workspace)
+            folder = root / "preflight"
+            module = root / "v2xr_geometry_distribution_refinement"
+            report_path = f"{module.name}/analyze.py"
+            model_path = f"{module.name}/model.py"
+            prior = {"files": {report_path: "before", model_path: "same"}, "archive": "frozen"}
+            old = {"source": identity(prior)}
+            cid = bound(folder, old, False)
+            write(folder / "RUN_CONTRACT.json", old)
+            write(folder / "SOURCE_SHA256.json", prior)
+            seal(folder, cid, ["RUN_CONTRACT.json", "SOURCE_SHA256.json"])
+            updated = prior | {"files": prior["files"] | {report_path: "fixed"}}
+            write(module / "SOURCE_SHA256.json", updated)
+            namespace = "v2xr_geometry_distribution_refinement.source_lineage"
+            with (patch(f"{namespace}.HERE", module),
+                  patch(f"{namespace}.H3_FIX_SOURCE", old["source"]),
+                  patch(f"{namespace}.source_id", return_value=identity(updated))):
+                self.assertEqual(reporting_source(root, old), identity(updated))
+                updated["files"][model_path] = "wrong"
+                write(module / "SOURCE_SHA256.json", updated)
+                with self.assertRaisesRegex(ValueError, "outside the approved reporting update"):
+                    reporting_source(root, old)
+
     def test_merge_only_h012_and_require_matching_contract(self):
         with TemporaryDirectory() as workspace:
             prior, current = (Path(workspace).resolve() / name for name in ("old", "new"))
@@ -82,6 +107,33 @@ class Recovery(unittest.TestCase):
             self.assertIsNotNone(checked_training(folder, old, "train", "H2"))
             with self.assertRaisesRegex(ValueError, "source run"):
                 checked_training(folder, new, "train", "H2")
+
+
+class PairedReport(unittest.TestCase):
+    def test_pair_reports_all_three_fixed_ap_thresholds(self):
+        from v2xr_geometry_distribution_refinement.analyze import summarize_pair
+
+        def detections(hits):
+            return {"fixed": {q: dict(gt=1, tp=[hit], fp=[1-hit])
+                              for q, hit in zip(("0.3", "0.5", "0.7"), hits, strict=True)}}
+
+        # At each threshold the toy predictions are either all hits or all misses.
+        def score_fixture(matches, threshold):
+            gt = sum(r["gt"] for r in matches)
+            tp = sum(sum(r["tp"]) for r in matches)
+            return dict(ap=tp / gt, GT=gt, TP=tp, FP=gt-tp, FN=gt-tp)
+
+        rows = [dict(frame=(f"scene{i}", str(i)),
+                     arms={"H1": detections((1,0,0)), "H2": detections((1,1,1))})
+                for i in range(6)]
+        outputs = dict(scenes=[], transitions=[], observations=[], detection=[], scene_draws={})
+        with (patch("gspr_context_propagation_a7.evaluate.ap_stats", side_effect=score_fixture) as scorer,
+              patch("v2xr_geometry_distribution_refinement.analyze.compare", return_value=([],[],{}))):
+            summarize_pair(rows, {"fixed_gt": []}, "H1", "H2", "fog", {"seed": 7}, outputs)
+        self.assertEqual(set(call.args[1] for call in scorer.call_args_list), {.3,.5,.7})
+        measured, = outputs["detection"]
+        self.assertEqual([measured[f"delta_ap{n}_pp"] for n in (30,50,70)], [0.,100.,100.])
+        self.assertEqual(len(outputs["scenes"]), 6)
 
 
 class Offline(unittest.TestCase):

@@ -91,7 +91,7 @@ def worker(root, old, phase, job, resume):
         d.boot(info["paths"]["runtime"])
         from .preflight import run
         return run(root, old, resume)
-    info, contract = setup(root, old)
+    info, contract = setup(root, old, reporting=phase == "report")
     d.boot(info["paths"]["runtime"])
     if phase == "report":
         from .analyze import report

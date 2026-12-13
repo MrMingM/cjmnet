@@ -44,14 +44,16 @@ def source_id():
     return identity(manifest)
 
 
-def setup(root, old):
+def setup(root, old, reporting=False):
     if not checked(root / "preflight"):
         raise ValueError("Missing sealed H preflight")
     contract = read(root / "preflight/RUN_CONTRACT.json")
     if str(old) != contract["historical_root"] or str(historical_root()) != contract["g_root"]:
         raise ValueError("Historical input root changed")
-    manifest = read(HERE / "SOURCE_SHA256.json")
-    if identity(manifest) != contract["source"]:
+    if reporting:
+        from .source_lineage import reporting_source
+        reporting_source(root, contract)
+    elif identity(read(HERE / "SOURCE_SHA256.json")) != contract["source"]:
         raise ValueError("H source identity changed")
     info = d.setup(old)
     if identity(info) != contract["data_contract"]:

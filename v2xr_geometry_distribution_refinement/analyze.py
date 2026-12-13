@@ -6,11 +6,10 @@ import os
 
 import numpy as np
 
-from v2xr_conditional_task_utility.analyze import score
-from v2xr_conditional_task_utility.evaluate import payload
-from v2xr_geometry_ambiguity_resolution.geometry_diagnostics import quality, records
+from gspr_joint_degradation_diagnostics.scoring import count_scores
 
-from .common import JOBS, WEATHER, checked, digest, read, write
+from .common import HERE, JOBS, WEATHER, digest, identity, read, write
+from .geometry_quality import quality
 from .historical import stage, training_audit
 from .interventions import arms
 from .offline import ATTRIBUTES, Audit
@@ -60,6 +59,8 @@ def means(groups):
 
 
 def geom_tables(target, g, keys, axes, result):
+    from v2xr_geometry_ambiguity_resolution.geometry_diagnostics import records
+
     for kind, item in records(target, axes):
         if kind == "single":
             base = dict(keys, attribute=item["attribute"], role="ego" if item["vehicle"] == 0 else "peer")
@@ -90,19 +91,17 @@ def geom_tables(target, g, keys, axes, result):
 
 
 
-def fixed_ap(rows, arm, threshold):
-    if threshold == "0.7":
-        return score(rows, arm)["ap"]
-    from v2xr_lidar_radar_baseline.metrics import count_scores
-    return count_scores([{"matches": r["arms"][arm]["fixed"]} for r in rows], True)[threshold]["ap"]
+def fixed_scores(rows, arm):
+    return count_scores([{"matches": r["arms"][arm]["fixed"]} for r in rows], True)
 
 
 def summarize_pair(rows, info, left, right, weather, cfg, outputs):
     pair = dict(weather=weather, base=left, variant=right)
     stages, delta = {}, {}
-    overall = [score(rows, arm) for arm in (left, right)]
+    pooled = [fixed_scores(rows, arm) for arm in (left, right)]
+    overall = [scores["0.7"] for scores in pooled]
     for threshold in ("0.3", "0.5", "0.7"):
-        a, b = (fixed_ap(rows, arm, threshold) for arm in (left, right))
+        a, b = (scores[threshold]["ap"] for scores in pooled)
         label = threshold[-1] + "0"
         delta.update({f"base_ap{label}": a, f"variant_ap{label}": b, f"delta_ap{label}_pp": 100*(b-a)})
     for row in rows:
@@ -111,7 +110,7 @@ def summarize_pair(rows, info, left, right, weather, cfg, outputs):
         raise ValueError("Expected all six scenes in paired evaluation")
     equal = []
     for scene, subset in sorted(stages.items()):
-        a, b = (score(subset, label) for label in (left, right))
+        a, b = (fixed_scores(subset, label)["0.7"] for label in (left, right))
         effect = 100 * (b["ap"] - a["ap"])
         equal.append(effect)
         outputs["scenes"].append(dict(pair, scene=scene, frames=len(subset), targets=a["GT"],
@@ -167,6 +166,8 @@ def summarize_geometry_pair(rows, weather, left, right):
 
 
 def summarize_frames(root, info, contract, fairness, group_runs):
+    from v2xr_conditional_task_utility.evaluate import payload
+
     cfg = contract["config"]
     outputs = {key: [] for key in ("ap", "scenes", "detection", "transitions", "observations", "attention", "embed",
                                   "geometry_pairs", "availability")}
@@ -446,9 +447,13 @@ def report(root, info, contract):
         name = key + ".json"
         write(root / name, value)
         names.append(name)
+    analysis_manifest = read(HERE / "SOURCE_SHA256.json")
+    write(root / "ANALYSIS_SOURCE_SHA256.json", analysis_manifest)
+    names.append("ANALYSIS_SOURCE_SHA256.json")
     names.extend(read(root / "preflight" / "COMPLETE.json")["outputs"])
     write(root / "REPORT_INDEX.json", dict(files={name:digest(root/name) for name in names}, evaluation=index,
-          source=contract["source"], group_origins=origins, evidence_complete=complete,
+          source=contract["source"], analysis_source=identity(analysis_manifest),
+          group_origins=origins, evidence_complete=complete,
           core_comparisons_complete=outcome["complete_core_comparisons"], missing_evaluation=sorted(expected-index.keys()),
           missing_training=sorted(set(JOBS)-training["train"].keys()), missing_smoke=sorted(set(JOBS)-training["smoke"].keys())))
     print(f"H reports written. All four groups complete: {complete}", flush=True)

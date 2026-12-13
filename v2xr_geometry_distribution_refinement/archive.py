@@ -3,9 +3,9 @@ import os
 import tarfile
 from datetime import datetime, timezone
 
-from .common import JOBS, WEATHER, checked, digest, read, require, source_id
+from .common import JOBS, WEATHER, checked, digest, identity, read, require
 from .interventions import arms
-from .source_lineage import checked_training, provenance, runs
+from .source_lineage import checked_training, provenance, reporting_source, runs
 
 
 def pack(root):
@@ -14,11 +14,13 @@ def pack(root):
                 for job in JOBS for epoch, scope in ((0,"initial"),(3,"pilot"),(6,"full")) for weather in WEATHER}
     if not index["evidence_complete"] or index["evaluation"].keys() != required:
         raise ValueError("All four model groups, initial/pilot/full frames and frozen arms are required")
-    if index["source"] != source_id():
-        raise ValueError("The reports use a different H source identity")
     contract = read(root / "RUN_CONTRACT.json")
     if contract["source"] != index["source"]:
         raise ValueError("Report and run source identities differ")
+    current = reporting_source(root, contract)
+    if (index.get("analysis_source") != current
+            or identity(read(root / "ANALYSIS_SOURCE_SHA256.json")) != current):
+        raise ValueError("The reports use a different analysis source. Run MODE=report before packing.")
     prior_root = index["group_origins"]["H0"]["root"]
     group_runs = runs(root, contract, prior_root if prior_root != str(root) else "")
     if provenance(group_runs) != index["group_origins"]:

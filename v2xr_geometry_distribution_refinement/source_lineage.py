@@ -2,10 +2,42 @@
 import os
 from pathlib import Path
 
-from .common import JOBS, checked, d, identity, read
+from .common import HERE, JOBS, checked, d, identity, read, source_id
 
 PREVIOUS_SOURCE = "4a638cd36cfc6b8b27ce0f20ea9939f01891f312de51d9c749fb620b69e80128"
+H3_FIX_SOURCE = "033aeb904aa1ad3a020109f9fa3fda545bd0fa6a8d6f86a9a813adf3bab2da98"
 H012 = ("H0", "H1", "H2")
+REPORT_CHANGES = {
+    "README.md", "analyze.py", "archive.py", "common.py", "scheduler.py",
+    "source_lineage.py", "target_iou_analysis.py", "tests/test_h.py",
+}
+
+
+def reporting_source(root, contract):
+    """Allow a reviewed report-code update while preserving the producer of each receipt."""
+    current = source_id()
+    if current == contract["source"]:
+        return current
+    if contract["source"] not in (PREVIOUS_SOURCE, H3_FIX_SOURCE):
+        raise ValueError("The reporting update does not recognize this run source")
+    folder = root / "preflight"
+    marker = checked(folder)
+    if marker is None or not {"SOURCE_SHA256.json", "RUN_CONTRACT.json"} <= marker["outputs"].keys():
+        raise ValueError(f"Missing sealed reporting inputs in {folder}")
+    prior = read(folder / "SOURCE_SHA256.json")
+    if identity(prior) != contract["source"] or read(folder / "RUN_CONTRACT.json") != contract:
+        raise ValueError(f"Sealed reporting source or contract differs in {folder}")
+    now = read(HERE / "SOURCE_SHA256.json")
+    if {k:v for k,v in prior.items() if k != "files"} != {k:v for k,v in now.items() if k != "files"}:
+        raise ValueError("Reporting dependency archive differs from the producer archive")
+    permitted = REPORT_CHANGES if contract["source"] == H3_FIX_SOURCE else (
+        REPORT_CHANGES | {"delivery.py", "interventions.py", "training.py"})
+    prefix = HERE.name + "/"
+    before, after = prior["files"], now["files"]
+    differences = {name for name in before.keys() | after.keys() if before.get(name) != after.get(name)}
+    if differences - {prefix + name for name in permitted}:
+        raise ValueError("Unexpected source differences outside the approved reporting update")
+    return current
 
 
 def runs(root, contract, previous=None):

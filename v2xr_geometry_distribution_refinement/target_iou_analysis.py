@@ -4,7 +4,6 @@ from collections import defaultdict
 import numpy as np
 
 from gspr_context_propagation_a7.evaluate import box_error, paired_false_positives
-from v2xr_conditional_task_utility.analyze import at_budget
 
 
 def maximum_ious(predictions, targets):
@@ -61,6 +60,8 @@ def background_false_positives(row, ground_truth):
 
 
 def compare(frames, ground_truth, base, other):
+    from v2xr_conditional_task_utility.analyze import at_budget
+
     matrix = np.zeros((5, 5), dtype=np.int64)
     groups = defaultdict(lambda: defaultdict(int))
     pairs = defaultdict(int)
