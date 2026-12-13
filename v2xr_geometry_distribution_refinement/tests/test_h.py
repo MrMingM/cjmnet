@@ -1,18 +1,33 @@
 """Synthetic tests only. PyTorch tests also work without ROCm or V2X-R data."""
 import importlib.util
 import math
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
-from v2xr_geometry_distribution_refinement.interventions import JOBS, arms, switches
+from v2xr_geometry_distribution_refinement.interventions import JOBS, arms, response_control, switches
 from v2xr_geometry_distribution_refinement.offline import Audit, CANDIDATES, compare_rank, log_pool, uncertainty
 from v2xr_geometry_distribution_refinement.geometry_quality import quality
+from v2xr_geometry_distribution_refinement.common import bound, identity, seal, write
+from v2xr_geometry_distribution_refinement.source_lineage import checked_training, provenance, runs
 
 HAS_TORCH = importlib.util.find_spec("torch") is not None
 
 
 class Policy(unittest.TestCase):
+    def test_smoke_and_training_response_controls(self):
+        self.assertIsNone(response_control("H0"))
+        self.assertEqual(response_control("H3"), "AttentionOff")
+        for job in JOBS[1:]:
+            arm = response_control(job)
+            self.assertIn(arm, arms(job, "full"))
+            for epoch in (1, 2, 6):
+                selected = switches(job, epoch, arm)
+                self.assertFalse(selected["attention"] or selected["embed"])
+
     def test_routes_all_epochs(self):
         for epoch in range(1, 7):
             for job in JOBS:
@@ -35,6 +50,38 @@ class Policy(unittest.TestCase):
         self.assertFalse(no_cross["attention"])
         with self.assertRaises(ValueError):
             switches("H3", 6, "EmbedOff")
+
+
+class Recovery(unittest.TestCase):
+    def test_merge_only_h012_and_require_matching_contract(self):
+        with TemporaryDirectory() as workspace:
+            prior, current = (Path(workspace).resolve() / name for name in ("old", "new"))
+            pins = {"files": {"example.py": "frozen"}}
+            prior_source = identity(pins)
+            old = {"source": prior_source, "checkpoint": "shared"}
+            new = old | {"source": "fixed"}
+            folder = prior / "preflight"
+            cid = bound(folder, old, False)
+            artifacts = {"RUN_CONTRACT.json": old, "SOURCE_SHA256.json": pins,
+                         "SHARED_INITIALIZATION_AUDIT.json": {"H3": "initial"}}
+            for name, row in artifacts.items():
+                write(folder / name, row)
+            seal(folder, cid, artifacts)
+            write(current / "preflight/SHARED_INITIALIZATION_AUDIT.json", artifacts["SHARED_INITIALIZATION_AUDIT.json"])
+            with patch("v2xr_geometry_distribution_refinement.source_lineage.PREVIOUS_SOURCE", prior_source):
+                chosen = runs(current, new, prior)
+                self.assertEqual(chosen["H2"], (prior, old))
+                self.assertEqual(chosen["H3"], (current, new))
+                self.assertEqual(provenance(chosen)["H0"]["source"], prior_source)
+                with self.assertRaisesRegex(ValueError, "different common run contracts"):
+                    runs(current, new | {"checkpoint": "other"}, prior)
+            folder = prior / "train/H2"
+            cid = bound(folder, {"contract": identity(old), "stage": "train", "job": "H2"}, False)
+            write(folder / "history.json", [])
+            seal(folder, cid, ["history.json"])
+            self.assertIsNotNone(checked_training(folder, old, "train", "H2"))
+            with self.assertRaisesRegex(ValueError, "source run"):
+                checked_training(folder, new, "train", "H2")
 
 
 class Offline(unittest.TestCase):

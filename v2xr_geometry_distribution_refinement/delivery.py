@@ -17,7 +17,7 @@ def sha(data):
     return sha256(data).hexdigest()
 
 
-def run():
+def run(target=None):
     if sha(G_ARCHIVE.read_bytes()) != G_SHA:
         raise ValueError("The exact archived G source is required")
     with ZipFile(G_ARCHIVE) as z:
@@ -37,7 +37,7 @@ def run():
     RESULTS.mkdir(parents=True, exist_ok=True)
     (RESULTS / "SOURCE_SHA256.json").write_bytes(body)
     data[manifest.relative_to(ROOT).as_posix()] = body
-    target = ROOT / f"{HERE.name}.tar.gz"
+    target = Path(target) if target is not None else ROOT / f"{HERE.name}.tar.gz"
     partial = target.with_suffix(".partial")
     with tarfile.open(partial, "w:gz", compresslevel=6) as tar:
         for name, value in sorted(data.items()):

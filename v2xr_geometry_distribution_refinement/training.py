@@ -20,6 +20,7 @@ from v2xr_raygen_e0e3.stable_crop import configure
 from .common import bound, checked, digest, identity, read, require, restore_common, seal, write
 from v2xr_geometry_ambiguity_resolution.data import Dataset
 from v2xr_geometry_ambiguity_resolution.losses import compute
+from .interventions import response_control
 from .model import build
 from .preflight import anchor_grid
 
@@ -155,10 +156,13 @@ def empty_cases(model, ego, xyz, anchors, epoch):
 @torch.inference_mode()
 def detection_response(model, processor, ego, xyz, anchors, epoch):
     """Measure score-eligible anchor box changes on the last real batch, before NMS."""
+    control = response_control(model.job)
+    if control is None:
+        return None
     previous = model.training
     model.eval()
     try:
-        on, off = (model(ego, xyz, anchors, epoch, arm=arm)["prediction"] for arm in ("Full", "GeoOff"))
+        on, off = (model(ego, xyz, anchors, epoch, arm=arm)["prediction"] for arm in ("Full", control))
         threshold = processor.params["target_args"]["score_threshold"]
         active = [z["psm"].sigmoid().permute(0,2,3,1).reshape(len(ego["record_len"]),-1) > threshold
                   for z in (on,off)]
@@ -167,7 +171,7 @@ def detection_response(model, processor, ego, xyz, anchors, epoch):
         union = active[0] | active[1]
         changed = (active[0] ^ active[1]) | (displaced & union)
         n = int(union.sum())
-        return dict(eligible_anchors=n, changed_anchors=int(changed.sum()),
+        return dict(control=control, eligible_anchors=n, changed_anchors=int(changed.sum()),
                     fraction=float(changed.sum())/n if n else None, score_threshold=threshold,
                     pre_nms=True, batch_size=len(ego["record_len"]))
     finally:
@@ -397,7 +401,7 @@ def run(root, info, contract, job, smoke, resume):
         if smoke and epoch == 2:
             probe["empty"] = empty_cases(model, ego, xyz, anchors, epoch)
         opt.zero_grad(set_to_none=True)
-        boxes_response = detection_response(model, ds.native.post_processor, ego, xyz, anchors, epoch) if job != "H0" else None
+        boxes_response = detection_response(model, ds.native.post_processor, ego, xyz, anchors, epoch)
         del ego, xyz, point, sample
         embed_change = (sum(float((p.detach() - prev).square().sum())
                             for p, prev in zip(grad_groups["embed"], old_embed, strict=True)) ** .5

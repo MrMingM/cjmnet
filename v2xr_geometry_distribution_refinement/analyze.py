@@ -14,6 +14,7 @@ from .common import JOBS, WEATHER, checked, digest, read, write
 from .historical import stage, training_audit
 from .interventions import arms
 from .offline import ATTRIBUTES, Audit
+from .source_lineage import checked_training, provenance, runs
 from .target_iou_analysis import compare
 
 DIAGNOSTICS = {
@@ -165,7 +166,7 @@ def summarize_geometry_pair(rows, weather, left, right):
     return result
 
 
-def summarize_frames(root, info, contract, fairness):
+def summarize_frames(root, info, contract, fairness, group_runs):
     cfg = contract["config"]
     outputs = {key: [] for key in ("ap", "scenes", "detection", "transitions", "observations", "attention", "embed",
                                   "geometry_pairs", "availability")}
@@ -178,9 +179,10 @@ def summarize_frames(root, info, contract, fairness):
         indexed = {}
         for job in (*JOBS, *HISTORY):
             old = fairness["historical"].get(job)
+            group_root, group_contract = group_runs.get(job, (root, contract))
             for epoch, scope in ((0,"initial"), (3,"pilot"), (6,"full")) if old is None else ((6,"full"),):
                 try:
-                    item = stage(root, job, epoch, scope, weather, info, contract, old)
+                    item = stage(group_root, job, epoch, scope, weather, info, group_contract, old)
                 except (OSError, KeyError, ValueError) as exc:
                     if old is None:
                         raise
@@ -193,7 +195,7 @@ def summarize_frames(root, info, contract, fairness):
                 if old is None:
                     if {r["arm"] for r in metrics["scores"]} != set(arms(job, scope)):
                         raise ValueError(f"Missing required H evaluation arms: {folder}")
-                    linked[folder.relative_to(root).as_posix()] = digest(folder / "COMPLETE.json")
+                    linked[folder.relative_to(group_root).as_posix()] = digest(folder / "COMPLETE.json")
                 elif not paired and job != "G3":
                     continue
                 if paired:
@@ -411,11 +413,14 @@ def markdown(root, tables, outcome):
 
 
 def report(root, info, contract):
+    group_runs = runs(root, contract)
+    origins = provenance(group_runs)
     training = {kind: {} for kind in ("smoke", "train")}
     for kind, jobs in training.items():
         for job in JOBS:
-            folder = root / kind / job
-            if checked(folder):
+            group_root, group_contract = group_runs[job]
+            folder = group_root / kind / job
+            if checked_training(folder, group_contract, kind, job):
                 rows = read(folder / "TRAINING_HISTORY.json")
                 expected = 2 if kind == "smoke" else 6
                 if [r["epoch"] for r in rows] != list(range(1,expected+1)) or any(
@@ -423,7 +428,8 @@ def report(root, info, contract):
                     raise ValueError(f"Incomplete training history: {folder}")
                 jobs[job] = rows
     fairness = training_audit(root, contract, training)
-    tables, index = summarize_frames(root, info, contract, fairness)
+    fairness["group_origins"] = origins
+    tables, index = summarize_frames(root, info, contract, fairness, group_runs)
     expected = {f"evaluation/{job}/{epoch:02d}/{scope}/{weather}" for job in JOBS
                 for epoch,scope in ((0,"initial"),(3,"pilot"),(6,"full")) for weather in WEATHER}
     complete = (set(index) == expected and fairness["groups"] == fairness["smoke_groups"] == len(JOBS)
@@ -442,7 +448,7 @@ def report(root, info, contract):
         names.append(name)
     names.extend(read(root / "preflight" / "COMPLETE.json")["outputs"])
     write(root / "REPORT_INDEX.json", dict(files={name:digest(root/name) for name in names}, evaluation=index,
-          source=contract["source"], evidence_complete=complete,
+          source=contract["source"], group_origins=origins, evidence_complete=complete,
           core_comparisons_complete=outcome["complete_core_comparisons"], missing_evaluation=sorted(expected-index.keys()),
           missing_training=sorted(set(JOBS)-training["train"].keys()), missing_smoke=sorted(set(JOBS)-training["smoke"].keys())))
     print(f"H reports written. All four groups complete: {complete}", flush=True)

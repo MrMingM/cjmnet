@@ -13,6 +13,11 @@ def arms(job, scope):
     return FULL[job] if scope == "full" else ("Full",)
 
 
+def response_control(job):
+    """Compare Full with all of this group's detection geometry disabled."""
+    return {"H0": None, "H1": "GeoOff", "H2": "GeoOff", "H3": "AttentionOff"}[job]
+
+
 def switches(job, epoch, arm):
     if arm not in FULL[job]:
         raise ValueError(f"Invalid intervention {job}/{arm}")
