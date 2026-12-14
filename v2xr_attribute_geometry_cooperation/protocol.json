@@ -1,0 +1,13 @@
+{
+  "attribute_gain_pp": 0.5,
+  "combined_gain_pp": 0.5,
+  "clean_risk_pp": 0.5,
+  "adverse_risk_pp": 1.0,
+  "sparse_recall_risk_pp": 1.0,
+  "bootstrap_samples": 10000,
+  "saturation_absolute_delta": 0.95,
+  "dominance_weight": 0.9,
+  "distinct_weight_l1": 0.0001,
+  "warmup_value_atol": 0.00002,
+  "d1_sha256": "cdae374b7619bc77636d4c40aad2d5d9de8f59e892b3fe906a57830421493a65"
+}

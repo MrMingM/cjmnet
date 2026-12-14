@@ -1,0 +1,20 @@
+{
+  "seed": 20261017,
+  "batch_size": 8,
+  "workers": 16,
+  "epochs": 6,
+  "updates_per_epoch": 1010,
+  "shared_lr": 0.0002,
+  "extra_lr": 0.002,
+  "weight_decay": 0.0001,
+  "adam_eps": 1e-10,
+  "lr_drop_epoch": 5,
+  "min_train_support_fraction": 0.99,
+  "clean_risk_pp": 0.5,
+  "weather_risk_pp": 1.0,
+  "weather_gain_pp": 1.0,
+  "distribution_gain_pp": 0.5,
+  "range_half_widths": [2.0, 2.0, 1.0, 1.0],
+  "radar_support": 0.5,
+  "lidar_support_threshold": 0.20
+}
