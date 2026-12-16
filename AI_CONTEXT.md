@@ -3580,3 +3580,10 @@ R2 在本轮四组中取得最高的晴、雾、雪三种天气主指标，且�
 - 四组训练、评测与机制审计均已完成。I0 与历史 G3 的固定真值评测结果一致。I2 的雾雪平均 AP70 为 55.501%，较 I0 高 0.113 个百分点。I1 低 0.243，I3 高 0.036。四组均未通过 20 轮筛选。 [完整结果](results/v2xr-attribute-geometry-cooperation/I_SERIES_RESULTS.md)
 - I2 同权重、等能量对照收益为 +0.166 个百分点，雪天单车雷达目标召回下降 1.136 个百分点。I3 的组合交互为 +0.166 个百分点，六场景配对区间 [+0.006, +1.794]。报告记录了属性权重自动判定的行数问题和归档校验结果。
 - 回传的大包和汇总小包保存在本地 `HG/`。实际训练和评测版本按原清单保存。 [实验源码](v2xr_attribute_geometry_cooperation/) · [部署源码包](v2xr_attribute_geometry_cooperation.tar.gz) · [报告与打包恢复脚本](delivery_tools/recover_i_report.py)
+
+## Formal20 第一批（2026-12-15 完成）
+
+- D0、G0、H0、G3 使用种子 `20261017` 从头训练 20 轮。逐轮输入对账通过，四组各完成 20,200 次更新。第 20 轮按三种天气各 829 帧、6,235 个固定真值评测。从回传包逐帧核对了 14,268 条记录并复算 540 项平均精度。 [结果报告](results/v2xr-formal20-geometry-cooperation/BATCH1_RESULTS.md) · [全量分数](results/v2xr-formal20-geometry-cooperation/BATCH1_AP.csv) · [配对审计](results/v2xr-formal20-geometry-cooperation/BATCH1_AUDIT.json)
+- 固定帧序主口径的雾雪平均 AP70 为 D0 54.384%、G0 56.426%、H0 55.533%、G3 53.480%。G0 相对 D0 增加 2.042 个百分点。H0 相对 D0 增加 1.149，相对 G0 下降 0.894。G3 相对 D0 的主口径下降 0.904，按预测分数全局排序时增加 0.245。G3 相对 H0 主口径下降 2.053，已低于预定双种子判据的种子 a 正收益条件。
+- G3 同权重关闭嵌入后，雾雪平均 AP70 下降 28.777 个百分点，显示已训练模型强烈依赖嵌入。保持嵌入时，开启注意力的雾雪差值为 −0.138 个百分点，六场景区间跨零。第二种子、D5 以及分类与框回归的交叉重放和注意力分层置换均待回传。
+- 服务器结果目录为 `/home/cjm/cjm_logs/v2xr_formal20_geometry_cooperation_shared_gpu`，本地原始回传包为 `HG/formal20_batch1_results.tar.gz`。最终版海光显存和进程占用只记录，单卡真实预检通过后按物理卡 4–7 启动。 [运行源码](v2xr_formal20_geometry_cooperation/) · [封存部署包](v2xr_formal20_geometry_cooperation/formal20_source_shared_gpu.tar.gz) · [结果复核脚本](delivery_tools/analyze_formal20_batch1.py)

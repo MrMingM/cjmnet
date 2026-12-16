@@ -1,0 +1,32 @@
+{
+  "batch_size": 8,
+  "workers": 16,
+  "epochs": 20,
+  "updates": 1010,
+  "train_frames": 8083,
+  "validation_frames": 829,
+  "validation_targets": 6235,
+  "keep": [
+    1,
+    2,
+    10,
+    15,
+    20
+  ],
+  "health": [
+    2,
+    10
+  ],
+  "seeds": {
+    "a": 20261017,
+    "b": 20261018
+  },
+  "range_half_widths": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "radar_support": 0.5,
+  "lidar_support_threshold": 0.2
+}
