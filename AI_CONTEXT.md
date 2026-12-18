@@ -3635,3 +3635,9 @@ D1 的雾雪平均分别高于 L4DR 和 MDD 1.627、3.263 个百分点。L4DR �
 - MDD 归档目录为 `/home/cjm/cjm_logs/v2xr-mdd-t2-fair-v1/`，第 20 轮权重为 `epochs/20/weights.pth`，SHA-256 为 `657e015dc88de649f6d22b2669665cc1cb635785d1ba0483cec1b5ad8e645922`，实算与 `selected.json` 一致。逐帧输入核对见 `EVAL_INPUT_PARITY.json`。
 - L4DR 归档目录为 `/data/new_disk/cjm_logs/v2xr-l4dr-t2-fair-v1/`，第 20 轮权重为 `train/L4DR-T2-Fair/epochs/20/weights.pth`，SHA-256 为 `c12a575757e00fe8bd19cffbd89302933644174a205b64145c7fee34e80f7d86`，实算与 `selected.json` 一致。逐轮和逐帧输入核对见 `FINAL_RESULTS.json`。
 - 两组各自的完整报告为 `RESULTS.md`，第 20 轮预测框和置信度在 `evaluation/<方法>/20/full20/<天气>/frames/`。L4DR 的原报告生成时 MDD 尚未归档，本节已合并两份完成报告。D0/D1 的全量细项见第 89 节所引报告。
+
+## Formal20 证据前端 Phase 2 · AttFuse 两组完成（2026-12-18）
+
+- 新增 `G0_norecenter_b` 与 `G0_ego_norecenter_a` 完成 20 轮和三天气全量评测。保留采集坐标、关闭柱心纠偏的 G0 相对各自 D0，雾雪平均 F AP70 在种子 a、b 分别增加 2.566、3.883 个百分点，两种子平均 +3.225，主线判定通过。全局分数排序下两种子也均为正。 [结果与分析](results/v2xr-formal20-evidential-phase2/ATT_FUSE_RESULTS.md)
+- 种子 a 的四格显示，采集坐标修正在有、无柱心纠偏时分别带来 +1.816、+1.353 个百分点，六场景等权区间均在零以上。保留采集坐标时，仅关闭柱心纠偏在 a 为 +0.524，在 b 为 −0.573，两个场景区间均跨零。简化前端通过了相对 D0 的门槛，柱心纠偏的独立收益随种子变化。 [精度表](results/v2xr-formal20-evidential-phase2/AP_COMPARISON.csv) · [审计数据](results/v2xr-formal20-evidential-phase2/ATT_FUSE_AUDIT.json)
+- 两组新增任务的 40 份轮次回执与历史输入及采样计划核对一致。审计快照中 L4DR 配对仍在运行，A1 尚未运行。原始回传包在本地 `HG/formal20-phase2-audit.tar.gz`。 [实际运行源码](v2xr_formal20_evidential_phase2/) · [封存部署包](v2xr_formal20_evidential_phase2/formal20_evidential_phase2_source.tar.gz)

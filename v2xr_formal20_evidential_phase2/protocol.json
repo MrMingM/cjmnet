@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "phase1_source": "e3597241cec96995abe42209e284227481dd5958aec4ec61bc1a74697b2709d2",
+  "batch1_source": "8c3590caaca114ec4bd1f1778bc1f2480f14c7cd3abc2855be56333bb4d94931",
+  "seeds": {"a": 20261017, "b": 20261018},
+  "epochs": 20,
+  "updates": 1010,
+  "batch_size": 8,
+  "workers": 16,
+  "train_frames": 8083,
+  "validation_frames": 829,
+  "validation_targets": 6235,
+  "validation_seed": 20261016,
+  "weather_weights": [3, 2, 2],
+  "keep": [1, 2, 10, 15, 20],
+  "health": [2, 10],
+  "adam": {"lr": 0.002, "weight_decay": 0.0001, "eps": 1e-10},
+  "milestones": [10, 15],
+  "gamma": 0.1,
+  "a1": {"mixed_frames_per_weather": 12, "dense_frames": 6, "warmup_per_weather": 2,
+         "train_steps": 8, "repeat_atol": 0, "repeat_rtol": 0,
+         "p50_ratio": 1.35, "dense_p95_ratio": 1.5, "max_hours": 26, "free_fraction": 0.15},
+  "jobs": {
+    "G0_norecenter_b": {"scope": "attfuse", "domain": "norecenter_b", "seed": "b", "gpu": 4, "gspr": true, "sensor": true},
+    "L4DR_a": {"scope": "l4dr", "domain": "l4dr", "seed": "a", "gpu": 5, "gspr": false, "sensor": false},
+    "L4DR+G0_norecenter_a": {"scope": "l4dr", "domain": "l4dr", "seed": "a", "gpu": 6, "gspr": true, "sensor": true},
+    "G0_ego_norecenter_a": {"scope": "attfuse", "domain": "ego_norecenter_a", "seed": "a", "gpu": 7, "gspr": true, "sensor": false},
+    "G0_norecenter+A1_a": {"scope": "a1", "domain": "a1_a", "seed": "a", "gspr": true, "sensor": true},
+    "G0_norecenter+A1_b": {"scope": "a1", "domain": "a1_b", "seed": "b", "gspr": true, "sensor": true}
+  }
+}
