@@ -3642,6 +3642,12 @@ D1 的雾雪平均分别高于 L4DR 和 MDD 1.627、3.263 个百分点。L4DR �
 - 种子 a 的四格显示，采集坐标修正在有、无柱心纠偏时分别带来 +1.816、+1.353 个百分点，六场景等权区间均在零以上。保留采集坐标时，仅关闭柱心纠偏在 a 为 +0.524，在 b 为 −0.573，两个场景区间均跨零。简化前端通过了相对 D0 的门槛，柱心纠偏的独立收益随种子变化。 [精度表](results/v2xr-formal20-evidential-phase2/AP_COMPARISON.csv) · [审计数据](results/v2xr-formal20-evidential-phase2/ATT_FUSE_AUDIT.json)
 - 两组新增任务的 40 份轮次回执与历史输入及采样计划核对一致。审计快照中 L4DR 配对仍在运行，A1 尚未运行。原始回传包在本地 `HG/formal20-phase2-audit.tar.gz`。 [实际运行源码](v2xr_formal20_evidential_phase2/) · [封存部署包](v2xr_formal20_evidential_phase2/formal20_evidential_phase2_source.tar.gz)
 
+## Formal20 证据前端 Phase 2 · 四组主线完成（2026-12-19）
+
+- L4DR 迁移配对完成 20 轮和三天气全量评测。加入带采集坐标修正、关闭柱心纠偏的前端后，L4DR 的雾雪 F AP70 从 49.398% 提高到 53.073%（+3.675 个百分点）。晴、雾、雪分别增加 +2.428、+3.773、+3.578，全局排序下雾雪平均 +2.799。六场景雾雪差均为正，等权场景重采样区间 [+3.298, +8.642]。 [主线最终报告](results/v2xr-formal20-evidential-phase2/PHASE2_RESULTS.md)
+- 雾、雪分别净多检出 208、130 个，净误检减少 20、153 个。训练循环耗时 16.13→23.59 小时，峰值已分配显存 29.89→36.34 GiB。模型分别在物理卡 5、6 运行，同卡测速待验证。AttFuse 两种子主线判定保持 PASS。L4DR 迁移结果来自种子 a，A1 未运行。
+- 四组新任务共 80 份轮次回执已复核。L4DR 配对的逐轮训练输入、传感器坐标、采样计划及天气与替补记录摘要一致。完整回传包保留在本地 HG/formal20-phase2-audit.tar.gz。 [全量精度](results/v2xr-formal20-evidential-phase2/FULL_AP_COMPARISON.csv) · [配对与运行审计](results/v2xr-formal20-evidential-phase2/FULL_AUDIT.json) · [封存实验源码](v2xr_formal20_evidential_phase2/)
+
 ## Formal20 零号全链路冻结诊断 · Q0 完成（2026-12-19）
 
 - 冻结 Phase 1 的 `G0_norecenter_a` 和 Phase 2 的 `G0_norecenter_b` 第 20 轮权重。三种天气每组各 829 帧，累计 4,974 帧的原生平均精度对账通过。全量回放后的场景索引报错已通过单独恢复报告阶段解决，沿用原封存结果。 [分析报告](results/v2xr-formal20-evidential-q0/Q0_RESULTS.md)
