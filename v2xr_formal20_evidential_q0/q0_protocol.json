@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "phase2_source": "87e1ca87966ddb9bc01ab24d950cc13c35143025651ec2daa4a5ee3c8a97d52a",
+  "phase2_archive_sha256": "6b503223aff7b62f585807cb34bac0126d55bfd92ee47edfbd12bfa2f82ee7d7",
+  "gpu": 7,
+  "seeds": {"a": 20261017, "b": 20261018},
+  "weathers": ["clean", "fog", "snow"],
+  "frames": 829,
+  "fixed_gt": 6235,
+  "pilot_per_weather": 12,
+  "score_gate": 0.20,
+  "nms_iou": 0.15,
+  "topk": 1000,
+  "geometry_iou": 0.70,
+  "ap_tolerance": 1e-12,
+  "room_pp": 0.50,
+  "deletion_budgets": [5, 10, 20, 100]
+}

@@ -3641,3 +3641,9 @@ D1 的雾雪平均分别高于 L4DR 和 MDD 1.627、3.263 个百分点。L4DR �
 - 新增 `G0_norecenter_b` 与 `G0_ego_norecenter_a` 完成 20 轮和三天气全量评测。保留采集坐标、关闭柱心纠偏的 G0 相对各自 D0，雾雪平均 F AP70 在种子 a、b 分别增加 2.566、3.883 个百分点，两种子平均 +3.225，主线判定通过。全局分数排序下两种子也均为正。 [结果与分析](results/v2xr-formal20-evidential-phase2/ATT_FUSE_RESULTS.md)
 - 种子 a 的四格显示，采集坐标修正在有、无柱心纠偏时分别带来 +1.816、+1.353 个百分点，六场景等权区间均在零以上。保留采集坐标时，仅关闭柱心纠偏在 a 为 +0.524，在 b 为 −0.573，两个场景区间均跨零。简化前端通过了相对 D0 的门槛，柱心纠偏的独立收益随种子变化。 [精度表](results/v2xr-formal20-evidential-phase2/AP_COMPARISON.csv) · [审计数据](results/v2xr-formal20-evidential-phase2/ATT_FUSE_AUDIT.json)
 - 两组新增任务的 40 份轮次回执与历史输入及采样计划核对一致。审计快照中 L4DR 配对仍在运行，A1 尚未运行。原始回传包在本地 `HG/formal20-phase2-audit.tar.gz`。 [实际运行源码](v2xr_formal20_evidential_phase2/) · [封存部署包](v2xr_formal20_evidential_phase2/formal20_evidential_phase2_source.tar.gz)
+
+## Formal20 零号全链路冻结诊断 · Q0 完成（2026-12-19）
+
+- 冻结 Phase 1 的 `G0_norecenter_a` 和 Phase 2 的 `G0_norecenter_b` 第 20 轮权重。三种天气每组各 829 帧，累计 4,974 帧的原生平均精度对账通过。全量回放后的场景索引报错已通过单独恢复报告阶段解决，沿用原封存结果。 [分析报告](results/v2xr-formal20-evidential-q0/Q0_RESULTS.md)
+- 用真值调整重叠候选的去重顺序后，a、b 雾雪平均 F AP70 分别增加 11.559、11.083 个百分点，六场景均为正。雾、雪在 40% 和 50% 召回率下的每帧误检均增加，预设继续线未通过，裁决为 `NO_STABLE_ROOM`。原生输出中，雾雪只达到较宽松重合标准的 2,791 个目标里，1,601 个在候选去重时丢失了更贴合的框。质量分阈值、改框上界和 A1 训练未执行。 [指标表](results/v2xr-formal20-evidential-q0/AP_MATRIX.csv) · [审计数据](results/v2xr-formal20-evidential-q0/Q0_AUDIT.json)
+- 回传包位于本地 `HG/formal20_q0_audit.tar.gz`。历史回执绑定原运行部署包。仓库源码与新封存包包含场景索引修复，源码身份在报告中分别记录。 [原运行部署包](results/v2xr-formal20-evidential-q0/formal20_q0_source_deployed.tar.gz) · [源码与报告修复版](v2xr_formal20_evidential_q0/)
